@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2dd915035160ec12a263"
   },
   {
    "id": "uk-radar-bexblu-paul-stephan-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇬🇧 — BexBlu & Paul Stephan\n\nSouth-East London producer BexBlu and rapper Paul Stephan have three songs in this week's Official UK Rap Chart top 20. \"Sound of the South\" holds #5 in its fourth week after peaking at #4, while \"THEY KNOW\" with Unknown T (#14) and \"WHAT\" (#19) arrive straight from ALWAYS MOVING, their 15-track debut album, out 20 Nov via EMPIRE.\n\n🎧 Track: Sound of the South – BexBlu & Paul Stephan\n\nWho's next? Drop a name in the comments.\n\nData: Official UK Rap Chart, 6 Nov – 3 Dec 2026\n\n#RADAR808 #TheRadar #UKRap #Grime #BexBlu #PaulStephan #AlwaysMoving",
@@ -97,7 +98,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2dda15035160ec12a2b0"
   },
   {
    "id": "uk-radar-bexblu-paul-stephan-tt",
@@ -106,7 +108,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇬🇧 — BexBlu & Paul Stephan\n\nSouth-East London producer BexBlu and rapper Paul Stephan have three songs in this week's Official UK Rap Chart top 20. \"Sound of the South\" holds #5 in its fourth week after peaking at #4, while \"THEY KNOW\" with Unknown T (#14) and \"WHAT\" (#19) arrive straight from ALWAYS MOVING, their 15-track debut album, out 20 Nov via EMPIRE.\n\n🎧 Track: Sound of the South – BexBlu & Paul Stephan\n\nWho's next? Drop a name in the comments.\n\nData: Official UK Rap Chart, 6 Nov – 3 Dec 2026\n\n#RADAR808 #TheRadar #UKRap #Grime #BexBlu #PaulStephan #AlwaysMoving",
@@ -165,7 +167,8 @@
       "title": "BexBlu & Paul Stephan: three songs in the UK Rap Chart top 20"
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2ddb11708d9fc88ea2f9"
   },
   {
    "id": "uk-radar-bexblu-paul-stephan-story-newpost",
@@ -174,7 +177,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -193,7 +196,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2ddb5f81e331a98b8eeb"
   },
   {
    "id": "de-market-kw48-ig",
@@ -202,7 +206,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "MARKET CHECK 🇩🇪 — Christmas takes the chart, Sampagne climbs\n\nWham!'s \"Last Christmas\" is back at #1 on the Offizielle Deutsche Single-Charts (27 Nov – 3 Dec), and Christmas songs hold 4 of the top 7. The highest rap song is Sampagne's \"365\", up 37→8 in its second week, with four days at #1 on Spotify Germany's daily chart. Last week's #1, \"Verschwommen\" by Ski Aggu & Ericson, slips to #10.\n\n🎧 Track: 365 – Sampagne\n\nCan \"365\" reach #1 before Christmas? Comment 1 for yes, 2 for no.\n\nData: Offizielle Deutsche Single-Charts (27.11–03.12.2026); Spotify Weekly Germany, week to 26.11 (via kworb)\n\n#RADAR808 #MarketCheck #Deutschrap #GermanRap #Sampagne #SkiAggu #Charts",
@@ -254,7 +258,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2df2e88bd9210b3262f1"
   },
   {
    "id": "de-market-kw48-tt",
@@ -263,7 +268,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "MARKET CHECK 🇩🇪 — Christmas takes the chart, Sampagne climbs\n\nWham!'s \"Last Christmas\" is back at #1 on the Offizielle Deutsche Single-Charts (27 Nov – 3 Dec), and Christmas songs hold 4 of the top 7. The highest rap song is Sampagne's \"365\", up 37→8 in its second week, with four days at #1 on Spotify Germany's daily chart. Last week's #1, \"Verschwommen\" by Ski Aggu & Ericson, slips to #10.\n\n🎧 Track: 365 – Sampagne\n\nCan \"365\" reach #1 before Christmas? Comment 1 for yes, 2 for no.\n\nData: Offizielle Deutsche Single-Charts (27.11–03.12.2026); Spotify Weekly Germany, week to 26.11 (via kworb)\n\n#RADAR808 #MarketCheck #Deutschrap #GermanRap #Sampagne #SkiAggu #Charts",
@@ -314,7 +319,8 @@
       "title": "Christmas took Germany's chart. Can Sampagne's 365 hit #1?"
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2df3c1f25bc86530a801"
   },
   {
    "id": "de-market-kw48-story-newpost",
@@ -323,7 +329,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -342,7 +348,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2df4e88bd9210b3263ce"
   },
   {
    "id": "de-market-kw48-story-vote",
@@ -351,7 +358,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -370,7 +377,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b0d2df415035160ec12b7cf"
   }
  ]
 }
