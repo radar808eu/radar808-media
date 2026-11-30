@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-01",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: 18:00 The Radar UK, fakemink"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-fakemink-ig",
+   "post": "uk-radar-fakemink",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇬🇧 — fakemink\n\n21-year-old London rapper fakemink opened at #2 on the Official UK Rap Chart with \"Chiltern Firehouse .\" alongside Skepta, and four weeks later it's still #3 (run: 2 → 6 → 3 → 3). He co-produced the track himself with Angelus and Musa; the Dexter Navy-directed video dropped on 10 November. Self-styled \"London's Saviour\", now with the chart run to match.\n\n🎧 Track: Chiltern Firehouse . – fakemink & Skepta\n\nWho's next? Drop a name in the comments.\n\nData: Official UK Rap Chart, chart weeks 6 Nov – 3 Dec 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #fakemink #ChilternFirehouse",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar UK cover: fakemink, London, 21, top-3 regular on the Official UK Rap Chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/IG_02.jpg",
+       "metadata": {
+        "altText": "Who: fakemink, 21, London, album Terrified . (2026), brought on stage by Drake in 2025"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/IG_03.jpg",
+       "metadata": {
+        "altText": "Chart run of Chiltern Firehouse . on the Official UK Rap Chart: 2, 6, 3, 3"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Chiltern Firehouse . by fakemink and Skepta, out 16 October 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and a call to comment with the next name"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-fakemink-tt",
+   "post": "uk-radar-fakemink",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇬🇧 — fakemink\n\n21-year-old London rapper fakemink opened at #2 on the Official UK Rap Chart with \"Chiltern Firehouse .\" alongside Skepta, and four weeks later it's still #3 (run: 2 → 6 → 3 → 3). He co-produced the track himself with Angelus and Musa; the Dexter Navy-directed video dropped on 10 November. Self-styled \"London's Saviour\", now with the chart run to match.\n\n🎧 Track: Chiltern Firehouse . – fakemink & Skepta\n\nWho's next? Drop a name in the comments.\n\nData: Official UK Rap Chart, chart weeks 6 Nov – 3 Dec 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #fakemink #ChilternFirehouse",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar UK cover: fakemink, London, 21, top-3 regular on the Official UK Rap Chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/TT_02.jpg",
+       "metadata": {
+        "altText": "Who: fakemink, 21, London, album Terrified . (2026), brought on stage by Drake in 2025"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/TT_03.jpg",
+       "metadata": {
+        "altText": "Chart run of Chiltern Firehouse . on the Official UK Rap Chart: 2, 6, 3, 3"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Chiltern Firehouse . by fakemink and Skepta, out 16 October 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and a call to comment with the next name"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "21, from London, top 3 on the UK Rap Chart: meet fakemink"
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-fakemink-story-newpost",
+   "post": "uk-radar-fakemink",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/uk-radar-fakemink/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post on the feed: The Radar UK cover: fakemink, London, 21, top-3 regular on the Official UK Rap Chart"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "be-radar-teddybear-ig",
+   "post": "be-radar-teddybear",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇧🇪 — TeddyBear\n\nFrom Mons, 24-year-old Jules Scinta (aka TeddyBear) sits between rap flow and chanson, and France is catching on: \"Chaussures Roses\" climbed 27 → 22 on Spotify France's weekly chart, a new peak in its 10th week. His debut album \"Le plus beau\" (11 tracks, Naïve/Believe) landed on 30 October, and the NRJ Music Awards named him Belgian breakthrough of the year. Before that: opening slots for Orelsan, Julien Doré and Clara Luciani.\n\n🎧 Track: Chaussures Roses – TeddyBear\n\nRap, chanson or both? Tell us in the comments.\n\nData: Spotify Weekly Chart France (via kworb.net), week ending 26 Nov 2026\n\n#RADAR808 #TheRadar #BelgianRap #RapFR #TeddyBear #ChaussuresRoses",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Belgium cover: TeddyBear, Mons, 24, climbing in France"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/IG_02.jpg",
+       "metadata": {
+        "altText": "Who: TeddyBear, real name Jules Scinta, from Mons, debut album Le plus beau on Naive (Believe)"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: Chaussures Roses, opening slots, debut album, number 22 on Spotify France weekly"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Chaussures Roses by TeddyBear, number 22 on Spotify France weekly"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and a call to comment with the next name"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "be-radar-teddybear-tt",
+   "post": "be-radar-teddybear",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇧🇪 — TeddyBear\n\nFrom Mons, 24-year-old Jules Scinta (aka TeddyBear) sits between rap flow and chanson, and France is catching on: \"Chaussures Roses\" climbed 27 → 22 on Spotify France's weekly chart, a new peak in its 10th week. His debut album \"Le plus beau\" (11 tracks, Naïve/Believe) landed on 30 October, and the NRJ Music Awards named him Belgian breakthrough of the year. Before that: opening slots for Orelsan, Julien Doré and Clara Luciani.\n\n🎧 Track: Chaussures Roses – TeddyBear\n\nRap, chanson or both? Tell us in the comments.\n\nData: Spotify Weekly Chart France (via kworb.net), week ending 26 Nov 2026\n\n#RADAR808 #TheRadar #BelgianRap #RapFR #TeddyBear #ChaussuresRoses",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Belgium cover: TeddyBear, Mons, 24, climbing in France"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/TT_02.jpg",
+       "metadata": {
+        "altText": "Who: TeddyBear, real name Jules Scinta, from Mons, debut album Le plus beau on Naive (Believe)"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: Chaussures Roses, opening slots, debut album, number 22 on Spotify France weekly"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Chaussures Roses by TeddyBear, number 22 on Spotify France weekly"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and a call to comment with the next name"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Pink shoes, rap flow: TeddyBear is Belgium's breakthrough"
+     }
+    }
+   }
+  },
+  {
+   "id": "be-radar-teddybear-story-newpost",
+   "post": "be-radar-teddybear",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-01/be-radar-teddybear/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post on the feed: The Radar Belgium cover: TeddyBear, Mons, 24, climbing in France"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
