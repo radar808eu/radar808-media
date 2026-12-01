@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b0e161456eae3eece54bc82"
   },
   {
    "id": "uk-radar-fakemink-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇬🇧 — fakemink\n\n21-year-old London rapper fakemink opened at #2 on the Official UK Rap Chart with \"Chiltern Firehouse .\" alongside Skepta, and four weeks later it's still #3 (run: 2 → 6 → 3 → 3). He co-produced the track himself with Angelus and Musa; the Dexter Navy-directed video dropped on 10 November. Self-styled \"London's Saviour\", now with the chart run to match.\n\n🎧 Track: Chiltern Firehouse . – fakemink & Skepta\n\nWho's next? Drop a name in the comments.\n\nData: Official UK Rap Chart, chart weeks 6 Nov – 3 Dec 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #fakemink #ChilternFirehouse",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b0e161456eae3eece54bcbc"
   },
   {
    "id": "uk-radar-fakemink-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇬🇧 — fakemink\n\n21-year-old London rapper fakemink opened at #2 on the Official UK Rap Chart with \"Chiltern Firehouse .\" alongside Skepta, and four weeks later it's still #3 (run: 2 → 6 → 3 → 3). He co-produced the track himself with Angelus and Musa; the Dexter Navy-directed video dropped on 10 November. Self-styled \"London's Saviour\", now with the chart run to match.\n\n🎧 Track: Chiltern Firehouse . – fakemink & Skepta\n\nWho's next? Drop a name in the comments.\n\nData: Official UK Rap Chart, chart weeks 6 Nov – 3 Dec 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #fakemink #ChilternFirehouse",
@@ -149,7 +151,8 @@
       "title": "21, from London, top 3 on the UK Rap Chart: meet fakemink"
      }
     }
-   }
+   },
+   "buffer_id": "6b0e161556eae3eece54bd11"
   },
   {
    "id": "uk-radar-fakemink-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b0e161656eae3eece54bd50"
   },
   {
    "id": "be-radar-teddybear-ig",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": true,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇧🇪 — TeddyBear\n\nFrom Mons, 24-year-old Jules Scinta (aka TeddyBear) sits between rap flow and chanson, and France is catching on: \"Chaussures Roses\" climbed 27 → 22 on Spotify France's weekly chart, a new peak in its 10th week. His debut album \"Le plus beau\" (11 tracks, Naïve/Believe) landed on 30 October, and the NRJ Music Awards named him Belgian breakthrough of the year. Before that: opening slots for Orelsan, Julien Doré and Clara Luciani.\n\n🎧 Track: Chaussures Roses – TeddyBear\n\nRap, chanson or both? Tell us in the comments.\n\nData: Spotify Weekly Chart France (via kworb.net), week ending 26 Nov 2026\n\n#RADAR808 #TheRadar #BelgianRap #RapFR #TeddyBear #ChaussuresRoses",
@@ -238,7 +242,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b0e161672c127ea560531d8"
   },
   {
    "id": "be-radar-teddybear-tt",
@@ -247,7 +252,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": true,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇧🇪 — TeddyBear\n\nFrom Mons, 24-year-old Jules Scinta (aka TeddyBear) sits between rap flow and chanson, and France is catching on: \"Chaussures Roses\" climbed 27 → 22 on Spotify France's weekly chart, a new peak in its 10th week. His debut album \"Le plus beau\" (11 tracks, Naïve/Believe) landed on 30 October, and the NRJ Music Awards named him Belgian breakthrough of the year. Before that: opening slots for Orelsan, Julien Doré and Clara Luciani.\n\n🎧 Track: Chaussures Roses – TeddyBear\n\nRap, chanson or both? Tell us in the comments.\n\nData: Spotify Weekly Chart France (via kworb.net), week ending 26 Nov 2026\n\n#RADAR808 #TheRadar #BelgianRap #RapFR #TeddyBear #ChaussuresRoses",
@@ -298,7 +303,8 @@
       "title": "Pink shoes, rap flow: TeddyBear is Belgium's breakthrough"
      }
     }
-   }
+   },
+   "buffer_id": "6b0e161756eae3eece54bda0"
   },
   {
    "id": "be-radar-teddybear-story-newpost",
@@ -307,7 +313,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": true,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -326,7 +332,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b0e161828d82d57f6a4e1ee"
   }
  ]
 }
