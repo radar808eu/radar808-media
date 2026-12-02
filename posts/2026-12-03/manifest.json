@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-03",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: lineup"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-wrapped-2026-ig",
+   "post": "eu-market-wrapped-2026",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "MARKET CHECK 🇪🇺 — Wrapped 2026: who raps Europe?\nSpotify's 2026 lists are out and the map is clear. In Poland all ten of the top 10 artists are rappers, with Malik Montana at No.1. Italy has nine (Geolier No.1), France nine (Jul No.1). In Germany Pashanim is the top German act at No.3. In the UK: Drake No.1 and zero UK rappers in the top 10.\n🎧 Track: melodrama – Disiz, Theodora\nEurope's rap country of 2026? Comment 1 (Poland) or 2 (Italy).\nData: Spotify Wrapped 2026, top artists by country (published 2 Dec 2026); rappers counted by RADAR 808.\n#RADAR808 #MarketCheck #SpotifyWrapped #EuroRap #PolskiRap #RapItaliano #RapFR #Deutschrap",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_01.jpg",
+       "metadata": {
+        "altText": "Cover: Wrapped 2026, who raps Europe? Poland all 10 top artists are rappers"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_02.jpg",
+       "metadata": {
+        "altText": "Bar chart: rappers in each country's Spotify top 10 artists 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_03.jpg",
+       "metadata": {
+        "altText": "Poland 10 of 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_04.jpg",
+       "metadata": {
+        "altText": "Italy 9 of 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_05.jpg",
+       "metadata": {
+        "altText": "France: Jul No.1 artist"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_06.jpg",
+       "metadata": {
+        "altText": "Germany: Pashanim No.3"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_07.jpg",
+       "metadata": {
+        "altText": "UK: zero UK rappers in the top 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/IG_08.jpg",
+       "metadata": {
+        "altText": "The take and comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-wrapped-2026-tt",
+   "post": "eu-market-wrapped-2026",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "MARKET CHECK 🇪🇺 — Wrapped 2026: who raps Europe?\nSpotify's 2026 lists are out and the map is clear. In Poland all ten of the top 10 artists are rappers, with Malik Montana at No.1. Italy has nine (Geolier No.1), France nine (Jul No.1). In Germany Pashanim is the top German act at No.3. In the UK: Drake No.1 and zero UK rappers in the top 10.\n🎧 Track: melodrama – Disiz, Theodora\nEurope's rap country of 2026? Comment 1 (Poland) or 2 (Italy).\nData: Spotify Wrapped 2026, top artists by country (published 2 Dec 2026); rappers counted by RADAR 808.\n#RADAR808 #MarketCheck #SpotifyWrapped #EuroRap #PolskiRap #RapItaliano #RapFR #Deutschrap",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_01.jpg",
+       "metadata": {
+        "altText": "Cover: Wrapped 2026, who raps Europe? Poland all 10 top artists are rappers"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_02.jpg",
+       "metadata": {
+        "altText": "Bar chart: rappers in each country's Spotify top 10 artists 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_03.jpg",
+       "metadata": {
+        "altText": "Poland 10 of 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_04.jpg",
+       "metadata": {
+        "altText": "Italy 9 of 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_05.jpg",
+       "metadata": {
+        "altText": "France: Jul No.1 artist"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_06.jpg",
+       "metadata": {
+        "altText": "Germany: Pashanim No.3"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_07.jpg",
+       "metadata": {
+        "altText": "UK: zero UK rappers in the top 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/TT_08.jpg",
+       "metadata": {
+        "altText": "The take and comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Wrapped 2026: Poland, Italy, France crown rap. The UK doesn't."
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-wrapped-2026-story-newpost",
+   "post": "eu-market-wrapped-2026",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Wrapped 2026, who raps Europe?"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-wrapped-2026-story-vote",
+   "post": "eu-market-wrapped-2026",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/eu-market-wrapped-2026/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: Europe's rap country of 2026, 1 Poland or 2 Italy"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "it-market-wrapped-2026-ig",
+   "post": "it-market-wrapped-2026",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "MARKET CHECK 🇮🇹 — Italy Wrapped 2026\nGeolier is Italy's No.1 artist on Spotify in 2026 and owns the No.1 album, TUTTO È POSSIBILE – ATTO II. Behind him: Sfera Ebbasta, Shiva, Kid Yugi, Tony Boy. Nine of the top 10 artists are Italian rappers, Bad Bunny is the only outsider, and there's no woman in the list. Song of the year: OSSESSIONE by Samurai Jay & Vito Salamanca.\n🎧 Track: OSSESSIONE – Samurai Jay, Vito Salamanca\nYour Italian album of the year? Comment 1 (Geolier) or 2 (Kid Yugi).\nData: Spotify Wrapped 2026, Italy (published 2 Dec 2026).\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #SpotifyWrapped #Geolier #KidYugi",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/IG_01.jpg",
+       "metadata": {
+        "altText": "Cover: Italy Wrapped 2026, rap republic"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/IG_02.jpg",
+       "metadata": {
+        "altText": "Italy top 10 artists 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/IG_03.jpg",
+       "metadata": {
+        "altText": "Italy top 5 songs 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/IG_04.jpg",
+       "metadata": {
+        "altText": "Italy top 5 albums 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/IG_05.jpg",
+       "metadata": {
+        "altText": "Song of the year: OSSESSIONE"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/IG_06.jpg",
+       "metadata": {
+        "altText": "The take and comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "it-market-wrapped-2026-tt",
+   "post": "it-market-wrapped-2026",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "MARKET CHECK 🇮🇹 — Italy Wrapped 2026\nGeolier is Italy's No.1 artist on Spotify in 2026 and owns the No.1 album, TUTTO È POSSIBILE – ATTO II. Behind him: Sfera Ebbasta, Shiva, Kid Yugi, Tony Boy. Nine of the top 10 artists are Italian rappers, Bad Bunny is the only outsider, and there's no woman in the list. Song of the year: OSSESSIONE by Samurai Jay & Vito Salamanca.\n🎧 Track: OSSESSIONE – Samurai Jay, Vito Salamanca\nYour Italian album of the year? Comment 1 (Geolier) or 2 (Kid Yugi).\nData: Spotify Wrapped 2026, Italy (published 2 Dec 2026).\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #SpotifyWrapped #Geolier #KidYugi",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/TT_01.jpg",
+       "metadata": {
+        "altText": "Cover: Italy Wrapped 2026, rap republic"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/TT_02.jpg",
+       "metadata": {
+        "altText": "Italy top 10 artists 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/TT_03.jpg",
+       "metadata": {
+        "altText": "Italy top 5 songs 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/TT_04.jpg",
+       "metadata": {
+        "altText": "Italy top 5 albums 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/TT_05.jpg",
+       "metadata": {
+        "altText": "Song of the year: OSSESSIONE"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/TT_06.jpg",
+       "metadata": {
+        "altText": "The take and comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Italy Wrapped 2026: 9 of the top 10 artists are rappers"
+     }
+    }
+   }
+  },
+  {
+   "id": "it-market-wrapped-2026-story-newpost",
+   "post": "it-market-wrapped-2026",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Italy Wrapped 2026"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "it-market-wrapped-2026-story-vote",
+   "post": "it-market-wrapped-2026",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-03/it-market-wrapped-2026/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: album of the year, 1 Geolier or 2 Kid Yugi"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
