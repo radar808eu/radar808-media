@@ -1,0 +1,227 @@
+{
+ "date": "2026-12-04",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: 18:00 Release Friday FR, Laylow vs Jul"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-laylow-jul-ig",
+   "post": "fr-friday-laylow-jul",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "RELEASE FRIDAY 🇫🇷 — Laylow vs Jul\n\nTwo French rap albums, one Friday. Laylow drops INTENSE, his third studio album and his first since L'Étrange Histoire de Mr. Anderson (2021), after a one-take live show on Twitch with five unreleased songs. Jul answers with Rien à prouver: 23 tracks on his own label D'Or et de Platine, with J Balvin, Morad, Houari and Nada on board. Also out today: Timar's NO SYSTEM (his first Olympia, Jan 30, 2027, is already sold out), Mous-K's Mode de vie and twinsmatic's ATLAS 2.\n\n🎧 Track: Ma préférée – JuL, J Balvin\n\nWhich one are you running first? Comment 1 (INTENSE) or 2 (Rien à prouver).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #Laylow #Jul #Timar",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/IG_01.jpg",
+       "metadata": {
+        "altText": "Release Friday cover: Laylow vs Jul, 1 or 2? INTENSE vs Rien à prouver"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/IG_02.jpg",
+       "metadata": {
+        "altText": "Laylow INTENSE: third studio album, first since 2021"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/IG_03.jpg",
+       "metadata": {
+        "altText": "Jul Rien à prouver: 23 tracks, guests J Balvin, Morad, Houari, Nada"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Ma préférée, Jul x J Balvin"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/IG_05.jpg",
+       "metadata": {
+        "altText": "Also out today: Timar NO SYSTEM, Mous-K Mode de vie, twinsmatic ATLAS 2"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/IG_06.jpg",
+       "metadata": {
+        "altText": "Your call: comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-laylow-jul-tt",
+   "post": "fr-friday-laylow-jul",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "RELEASE FRIDAY 🇫🇷 — Laylow vs Jul\n\nTwo French rap albums, one Friday. Laylow drops INTENSE, his third studio album and his first since L'Étrange Histoire de Mr. Anderson (2021), after a one-take live show on Twitch with five unreleased songs. Jul answers with Rien à prouver: 23 tracks on his own label D'Or et de Platine, with J Balvin, Morad, Houari and Nada on board. Also out today: Timar's NO SYSTEM (his first Olympia, Jan 30, 2027, is already sold out), Mous-K's Mode de vie and twinsmatic's ATLAS 2.\n\n🎧 Track: Ma préférée – JuL, J Balvin\n\nWhich one are you running first? Comment 1 (INTENSE) or 2 (Rien à prouver).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #Laylow #Jul #Timar",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/TT_01.jpg",
+       "metadata": {
+        "altText": "Release Friday cover: Laylow vs Jul, 1 or 2? INTENSE vs Rien à prouver"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/TT_02.jpg",
+       "metadata": {
+        "altText": "Laylow INTENSE: third studio album, first since 2021"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/TT_03.jpg",
+       "metadata": {
+        "altText": "Jul Rien à prouver: 23 tracks, guests J Balvin, Morad, Houari, Nada"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Ma préférée, Jul x J Balvin"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/TT_05.jpg",
+       "metadata": {
+        "altText": "Also out today: Timar NO SYSTEM, Mous-K Mode de vie, twinsmatic ATLAS 2"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/TT_06.jpg",
+       "metadata": {
+        "altText": "Your call: comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Laylow vs Jul: two French rap albums, one Friday. 1 or 2?"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-laylow-jul-story-newpost",
+   "post": "fr-friday-laylow-jul",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Laylow vs Jul, 1 or 2?"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-laylow-jul-story-vote",
+   "post": "fr-friday-laylow-jul",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-04/fr-friday-laylow-jul/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: 1 Laylow INTENSE or 2 Jul Rien à prouver"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
