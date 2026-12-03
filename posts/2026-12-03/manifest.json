@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0d6248424e9d34e7736"
   },
   {
    "id": "eu-market-wrapped-2026-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "MARKET CHECK 🇪🇺 — Wrapped 2026: who raps Europe?\nSpotify's 2026 lists are out and the map is clear. In Poland all ten of the top 10 artists are rappers, with Malik Montana at No.1. Italy has nine (Geolier No.1), France nine (Jul No.1). In Germany Pashanim is the top German act at No.3. In the UK: Drake No.1 and zero UK rappers in the top 10.\n🎧 Track: melodrama – Disiz, Theodora\nEurope's rap country of 2026? Comment 1 (Poland) or 2 (Italy).\nData: Spotify Wrapped 2026, top artists by country (published 2 Dec 2026); rappers counted by RADAR 808.\n#RADAR808 #MarketCheck #SpotifyWrapped #EuroRap #PolskiRap #RapItaliano #RapFR #Deutschrap",
@@ -113,7 +114,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0d729c7a3183cb8c00a"
   },
   {
    "id": "eu-market-wrapped-2026-tt",
@@ -122,7 +124,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "MARKET CHECK 🇪🇺 — Wrapped 2026: who raps Europe?\nSpotify's 2026 lists are out and the map is clear. In Poland all ten of the top 10 artists are rappers, with Malik Montana at No.1. Italy has nine (Geolier No.1), France nine (Jul No.1). In Germany Pashanim is the top German act at No.3. In the UK: Drake No.1 and zero UK rappers in the top 10.\n🎧 Track: melodrama – Disiz, Theodora\nEurope's rap country of 2026? Comment 1 (Poland) or 2 (Italy).\nData: Spotify Wrapped 2026, top artists by country (published 2 Dec 2026); rappers counted by RADAR 808.\n#RADAR808 #MarketCheck #SpotifyWrapped #EuroRap #PolskiRap #RapItaliano #RapFR #Deutschrap",
@@ -197,7 +199,8 @@
       "title": "Wrapped 2026: Poland, Italy, France crown rap. The UK doesn't."
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0d8ed0f95bcaf5ec801"
   },
   {
    "id": "eu-market-wrapped-2026-story-newpost",
@@ -206,7 +209,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -225,7 +228,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0d8248424e9d34e77df"
   },
   {
    "id": "eu-market-wrapped-2026-story-vote",
@@ -234,7 +238,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -253,7 +257,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0d96393f7b525c977d7"
   },
   {
    "id": "it-market-wrapped-2026-ig",
@@ -262,7 +267,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "MARKET CHECK 🇮🇹 — Italy Wrapped 2026\nGeolier is Italy's No.1 artist on Spotify in 2026 and owns the No.1 album, TUTTO È POSSIBILE – ATTO II. Behind him: Sfera Ebbasta, Shiva, Kid Yugi, Tony Boy. Nine of the top 10 artists are Italian rappers, Bad Bunny is the only outsider, and there's no woman in the list. Song of the year: OSSESSIONE by Samurai Jay & Vito Salamanca.\n🎧 Track: OSSESSIONE – Samurai Jay, Vito Salamanca\nYour Italian album of the year? Comment 1 (Geolier) or 2 (Kid Yugi).\nData: Spotify Wrapped 2026, Italy (published 2 Dec 2026).\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #SpotifyWrapped #Geolier #KidYugi",
@@ -322,7 +327,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0d96393f7b525c97806"
   },
   {
    "id": "it-market-wrapped-2026-tt",
@@ -331,7 +337,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "MARKET CHECK 🇮🇹 — Italy Wrapped 2026\nGeolier is Italy's No.1 artist on Spotify in 2026 and owns the No.1 album, TUTTO È POSSIBILE – ATTO II. Behind him: Sfera Ebbasta, Shiva, Kid Yugi, Tony Boy. Nine of the top 10 artists are Italian rappers, Bad Bunny is the only outsider, and there's no woman in the list. Song of the year: OSSESSIONE by Samurai Jay & Vito Salamanca.\n🎧 Track: OSSESSIONE – Samurai Jay, Vito Salamanca\nYour Italian album of the year? Comment 1 (Geolier) or 2 (Kid Yugi).\nData: Spotify Wrapped 2026, Italy (published 2 Dec 2026).\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #SpotifyWrapped #Geolier #KidYugi",
@@ -390,7 +396,8 @@
       "title": "Italy Wrapped 2026: 9 of the top 10 artists are rappers"
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0da29c7a3183cb8c0ac"
   },
   {
    "id": "it-market-wrapped-2026-story-newpost",
@@ -399,7 +406,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -418,7 +425,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0dbf2ff418fa898e24d"
   },
   {
    "id": "it-market-wrapped-2026-story-vote",
@@ -427,7 +435,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -446,7 +454,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b10c0dbf2ff418fa898e282"
   }
  ]
 }
