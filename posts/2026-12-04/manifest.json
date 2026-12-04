@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1273c9d6295805229c6d49"
   },
   {
    "id": "fr-friday-laylow-jul-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "RELEASE FRIDAY 🇫🇷 — Laylow vs Jul\n\nTwo French rap albums, one Friday. Laylow drops INTENSE, his third studio album and his first since L'Étrange Histoire de Mr. Anderson (2021), after a one-take live show on Twitch with five unreleased songs. Jul answers with Rien à prouver: 23 tracks on his own label D'Or et de Platine, with J Balvin, Morad, Houari and Nada on board. Also out today: Timar's NO SYSTEM (his first Olympia, Jan 30, 2027, is already sold out), Mous-K's Mode de vie and twinsmatic's ATLAS 2.\n\n🎧 Track: Ma préférée – JuL, J Balvin\n\nWhich one are you running first? Comment 1 (INTENSE) or 2 (Rien à prouver).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #Laylow #Jul #Timar",
@@ -97,7 +98,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b1273cabfab66921bd5835f"
   },
   {
    "id": "fr-friday-laylow-jul-tt",
@@ -106,7 +108,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "RELEASE FRIDAY 🇫🇷 — Laylow vs Jul\n\nTwo French rap albums, one Friday. Laylow drops INTENSE, his third studio album and his first since L'Étrange Histoire de Mr. Anderson (2021), after a one-take live show on Twitch with five unreleased songs. Jul answers with Rien à prouver: 23 tracks on his own label D'Or et de Platine, with J Balvin, Morad, Houari and Nada on board. Also out today: Timar's NO SYSTEM (his first Olympia, Jan 30, 2027, is already sold out), Mous-K's Mode de vie and twinsmatic's ATLAS 2.\n\n🎧 Track: Ma préférée – JuL, J Balvin\n\nWhich one are you running first? Comment 1 (INTENSE) or 2 (Rien à prouver).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #Laylow #Jul #Timar",
@@ -165,7 +167,8 @@
       "title": "Laylow vs Jul: two French rap albums, one Friday. 1 or 2?"
      }
     }
-   }
+   },
+   "buffer_id": "6b1273cbd6295805229c6ea0"
   },
   {
    "id": "fr-friday-laylow-jul-story-newpost",
@@ -174,7 +177,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -193,7 +196,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1273cbd6295805229c6f20"
   },
   {
    "id": "fr-friday-laylow-jul-story-vote",
@@ -202,7 +206,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -221,7 +225,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1273ccbfab66921bd583cf"
   }
  ]
 }
