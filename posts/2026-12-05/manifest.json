@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "eu-euro10-wk49-ig",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "13:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "EURO 10 🇪🇺 — Week 49\n\nSecond week at #1 for Season 25's \"SHOTTA'S.\": #41 in the UK, #52 in Germany, and still the only European rap song in two national charts. Its 109 points beat Sfera Ebbasta's \"Victory Lap\" with Shiva and Geolier (#1 in Italy, 100). Sfera is on 7 of Italy's top 8 singles; in Germany, Sampagne's \"365\" (#5) is the only rap song in a top 20 with 17 holiday songs. Last week we asked: Season 25 or SDM? Answer: Season 25.\n\n🎧 Track: SHOTTA'S. – Season 25\n\nNext week's #1: Season 25 or Sfera Ebbasta? Comment 1 or 2.\n\nData: FIMI wk 49, Offizielle Deutsche Charts, Official Singles Chart UK (27 Nov–3 Dec 2026); SNEP wk 48 (20–26 Nov 2026, latest available). European rap only, 101 points minus chart position.\n\n#RADAR808 #Euro10 #EuropeanRap #UKRap #RapItaliano #Deutschrap #RapFrançais #Season25",
@@ -61,7 +61,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b136ef3791eaf0af2404685"
   },
   {
    "id": "eu-euro10-wk49-tt",
@@ -70,7 +71,7 @@
    "network": "tiktok",
    "time": "13:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "EURO 10 🇪🇺 — Week 49\n\nSecond week at #1 for Season 25's \"SHOTTA'S.\": #41 in the UK, #52 in Germany, and still the only European rap song in two national charts. Its 109 points beat Sfera Ebbasta's \"Victory Lap\" with Shiva and Geolier (#1 in Italy, 100). Sfera is on 7 of Italy's top 8 singles; in Germany, Sampagne's \"365\" (#5) is the only rap song in a top 20 with 17 holiday songs. Last week we asked: Season 25 or SDM? Answer: Season 25.\n\n🎧 Track: SHOTTA'S. – Season 25\n\nNext week's #1: Season 25 or Sfera Ebbasta? Comment 1 or 2.\n\nData: FIMI wk 49, Offizielle Deutsche Charts, Official Singles Chart UK (27 Nov–3 Dec 2026); SNEP wk 48 (20–26 Nov 2026, latest available). European rap only, 101 points minus chart position.\n\n#RADAR808 #Euro10 #EuropeanRap #UKRap #RapItaliano #Deutschrap #RapFrançais #Season25",
@@ -121,7 +122,8 @@
       "title": "Euro 10: Season 25 holds #1 as Sfera Ebbasta takes over Italy"
      }
     }
-   }
+   },
+   "buffer_id": "6b136ef4791eaf0af24046d1"
   },
   {
    "id": "eu-euro10-wk49-story-newpost",
@@ -130,7 +132,7 @@
    "network": "instagram",
    "time": "13:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -149,7 +151,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b136ef4553e4aa09cdaea5d"
   },
   {
    "id": "eu-euro10-wk49-story-vote",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "15:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b136ef57dfe7571aa1b3810"
   }
  ]
 }
