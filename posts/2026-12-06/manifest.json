@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "eu-week-wk49-ig",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE WEEK 🇪🇺 — 30 Nov–6 Dec 2026\n\nFive stories that moved European rap this week. Triangle des Bermudes booked their first-ever Stade de France for 26 August 2028, with tickets out on 4 December, right after two sold-out Accor Arena nights. Marracash is working on a new album and announced six Italian arenas for autumn 2027, with stadiums to follow in 2028. Sido's Frieden debuted at #1 in Germany, his sixth chart-topping album, and in the Netherlands Lil Kleine, Frenna and Ronnie Flex took the top three artist spots of Spotify Wrapped 2026. And Italian hip hop lost a pioneer: Ice One, co-founder of Colle der Fomento, has died at 60.\n\n🎧 Track: Charger – TRIANGLE DES BERMUDES\n\nWhich one was the biggest? Comment below.\n\nData: Offizielle Deutsche Charts (albums, chart of 4 Dec 2026), Spotify Wrapped 2026 Netherlands\n\n#RADAR808 #TheWeek #EuropeanRap #TriangleDesBermudes #Marracash #Sido #LilKleine #IceOne",
@@ -77,7 +77,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b1516bd1c202fc1dc6750d9"
   },
   {
    "id": "eu-week-wk49-tt",
@@ -86,7 +87,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE WEEK 🇪🇺 — 30 Nov–6 Dec 2026\n\nFive stories that moved European rap this week. Triangle des Bermudes booked their first-ever Stade de France for 26 August 2028, with tickets out on 4 December, right after two sold-out Accor Arena nights. Marracash is working on a new album and announced six Italian arenas for autumn 2027, with stadiums to follow in 2028. Sido's Frieden debuted at #1 in Germany, his sixth chart-topping album, and in the Netherlands Lil Kleine, Frenna and Ronnie Flex took the top three artist spots of Spotify Wrapped 2026. And Italian hip hop lost a pioneer: Ice One, co-founder of Colle der Fomento, has died at 60.\n\n🎧 Track: Charger – TRIANGLE DES BERMUDES\n\nWhich one was the biggest? Comment below.\n\nData: Offizielle Deutsche Charts (albums, chart of 4 Dec 2026), Spotify Wrapped 2026 Netherlands\n\n#RADAR808 #TheWeek #EuropeanRap #TriangleDesBermudes #Marracash #Sido #LilKleine #IceOne",
@@ -153,7 +154,8 @@
       "title": "The Week in European rap: a stadium, Marracash, Sido and Dutch Wrapped"
      }
     }
-   }
+   },
+   "buffer_id": "6b1516beb4760ec00e5ad273"
   },
   {
    "id": "eu-week-wk49-story-newpost",
@@ -162,7 +164,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -181,7 +183,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1516bf6f7991d6c525511d"
   }
  ]
 }
