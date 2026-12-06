@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-07",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: 18:00 Viral Check DE, 21:00 The Radar IT Latrelle"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-tiktok-kw49-ig",
+   "post": "de-viral-tiktok-kw49",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "VIRAL CHECK 🇩🇪 — Sampagne\n\nA rapper just took #1 on TikTok Germany. Sampagne's \"365\" pushes Helene Fischer down to #2 in the TikTok DE Hot 50 (KW49): his first time at the top, and TikTok's Hot Artist of the Week. Meme or music? Music: \"365\" is also #1 on Spotify Germany's daily chart, the only non-Christmas song in the top 10. One to watch: Austrian rapper FEDX, new in the TikTok top 10 at #10 with \"Lass mich frei\".\n\n🎧 Track: Lass mich frei – FEDX\n\nRap vs Schlager: which sound wins December? Comment 1 (365) or 2 (WAS HAST DU MIT MIR GEMACHT).\n\nData: TikTok DE Hot 50 KW49 via MusikWoche (03.12.2026); Spotify Germany daily chart, 04.12.2026, via kworb.\n\n#RADAR808 #ViralCheck #Deutschrap #TikTokCharts #Sampagne #FEDX #AustrianRap",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/IG_01.jpg",
+       "metadata": {
+        "altText": "Viral Check cover: new #1 on TikTok DE Hot 50 KW49, 365 by Sampagne"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/IG_02.jpg",
+       "metadata": {
+        "altText": "Sound to streams: four TikTok DE KW49 rap sounds with their Spotify Germany daily positions"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/IG_03.jpg",
+       "metadata": {
+        "altText": "Meme or music? 365 is #1 on Spotify Germany daily, 9 days at the top"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/IG_04.jpg",
+       "metadata": {
+        "altText": "The one to watch: Austrian rapper FEDX, Lass mich frei, #10 on TikTok DE"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/IG_05.jpg",
+       "metadata": {
+        "altText": "Challenge: comment 1 for 365 by Sampagne or 2 for Helene Fischer"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-tiktok-kw49-tt",
+   "post": "de-viral-tiktok-kw49",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "VIRAL CHECK 🇩🇪 — Sampagne\n\nA rapper just took #1 on TikTok Germany. Sampagne's \"365\" pushes Helene Fischer down to #2 in the TikTok DE Hot 50 (KW49): his first time at the top, and TikTok's Hot Artist of the Week. Meme or music? Music: \"365\" is also #1 on Spotify Germany's daily chart, the only non-Christmas song in the top 10. One to watch: Austrian rapper FEDX, new in the TikTok top 10 at #10 with \"Lass mich frei\".\n\n🎧 Track: Lass mich frei – FEDX\n\nRap vs Schlager: which sound wins December? Comment 1 (365) or 2 (WAS HAST DU MIT MIR GEMACHT).\n\nData: TikTok DE Hot 50 KW49 via MusikWoche (03.12.2026); Spotify Germany daily chart, 04.12.2026, via kworb.\n\n#RADAR808 #ViralCheck #Deutschrap #TikTokCharts #Sampagne #FEDX #AustrianRap",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/TT_01.jpg",
+       "metadata": {
+        "altText": "Viral Check cover: new #1 on TikTok DE Hot 50 KW49, 365 by Sampagne"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/TT_02.jpg",
+       "metadata": {
+        "altText": "Sound to streams: four TikTok DE KW49 rap sounds with their Spotify Germany daily positions"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/TT_03.jpg",
+       "metadata": {
+        "altText": "Meme or music? 365 is #1 on Spotify Germany daily, 9 days at the top"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/TT_04.jpg",
+       "metadata": {
+        "altText": "The one to watch: Austrian rapper FEDX, Lass mich frei, #10 on TikTok DE"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/TT_05.jpg",
+       "metadata": {
+        "altText": "Challenge: comment 1 for 365 by Sampagne or 2 for Helene Fischer"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Rap just took #1 on TikTok Germany: Sampagne's 365 beats Helene Fischer"
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-tiktok-kw49-story-newpost",
+   "post": "de-viral-tiktok-kw49",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: a rapper just took #1 on TikTok Germany"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-tiktok-kw49-story-vote",
+   "post": "de-viral-tiktok-kw49",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/de-viral-tiktok-kw49/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: 1 365 by Sampagne or 2 WAS HAST DU MIT MIR GEMACHT by Helene Fischer"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-latrelle-ig",
+   "post": "it-radar-latrelle",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇮🇹 — Latrelle\n\nTedua put him on twice: two features on the Ryan Ted Mixtape (the only guest who appears twice), then the first guest at Tedua's first San Siro show. Now Latrelle (Umberto Rattini, born in Milan in 2002) has dropped his debut album \"Silenzio Assordante\": 14 tracks on K100 Ent with Atlantic Records Italy / Warner Music Italy, all produced by his longtime studio partner N'.\n\n🎧 Track: Sul Ciglio – Latrelle\n\nWho's next? Drop a name in the comments.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Latrelle #Tedua #SilenzioAssordante",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar cover: Latrelle, debut album out now"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/IG_02.jpg",
+       "metadata": {
+        "altText": "Who: Latrelle, real name Umberto Rattini, born in Milan 24.10.2002, K100 Ent and Atlantic Records Italy"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: Players Club 2025, Tedua's Ryan Ted Mixtape, San Siro, debut album Silenzio Assordante"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Sul Ciglio, track 1 of Silenzio Assordante"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: Tedua, a major-label debut, one producer N'"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-latrelle-tt",
+   "post": "it-radar-latrelle",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇮🇹 — Latrelle\n\nTedua put him on twice: two features on the Ryan Ted Mixtape (the only guest who appears twice), then the first guest at Tedua's first San Siro show. Now Latrelle (Umberto Rattini, born in Milan in 2002) has dropped his debut album \"Silenzio Assordante\": 14 tracks on K100 Ent with Atlantic Records Italy / Warner Music Italy, all produced by his longtime studio partner N'.\n\n🎧 Track: Sul Ciglio – Latrelle\n\nWho's next? Drop a name in the comments.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Latrelle #Tedua #SilenzioAssordante",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar cover: Latrelle, debut album out now"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/TT_02.jpg",
+       "metadata": {
+        "altText": "Who: Latrelle, real name Umberto Rattini, born in Milan 24.10.2002, K100 Ent and Atlantic Records Italy"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: Players Club 2025, Tedua's Ryan Ted Mixtape, San Siro, debut album Silenzio Assordante"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Sul Ciglio, track 1 of Silenzio Assordante"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: Tedua, a major-label debut, one producer N'"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Tedua's guest, now a debut album: meet Latrelle"
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-latrelle-story-newpost",
+   "post": "it-radar-latrelle",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-07/it-radar-latrelle/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: meet Latrelle"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
