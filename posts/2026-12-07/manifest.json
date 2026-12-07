@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1629d133eb5c4cdc6b7ebf"
   },
   {
    "id": "de-viral-tiktok-kw49-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "VIRAL CHECK 🇩🇪 — Sampagne\n\nA rapper just took #1 on TikTok Germany. Sampagne's \"365\" pushes Helene Fischer down to #2 in the TikTok DE Hot 50 (KW49): his first time at the top, and TikTok's Hot Artist of the Week. Meme or music? Music: \"365\" is also #1 on Spotify Germany's daily chart, the only non-Christmas song in the top 10. One to watch: Austrian rapper FEDX, new in the TikTok top 10 at #10 with \"Lass mich frei\".\n\n🎧 Track: Lass mich frei – FEDX\n\nRap vs Schlager: which sound wins December? Comment 1 (365) or 2 (WAS HAST DU MIT MIR GEMACHT).\n\nData: TikTok DE Hot 50 KW49 via MusikWoche (03.12.2026); Spotify Germany daily chart, 04.12.2026, via kworb.\n\n#RADAR808 #ViralCheck #Deutschrap #TikTokCharts #Sampagne #FEDX #AustrianRap",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b1629f6c54b0ff2c97eec2e"
   },
   {
    "id": "de-viral-tiktok-kw49-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "VIRAL CHECK 🇩🇪 — Sampagne\n\nA rapper just took #1 on TikTok Germany. Sampagne's \"365\" pushes Helene Fischer down to #2 in the TikTok DE Hot 50 (KW49): his first time at the top, and TikTok's Hot Artist of the Week. Meme or music? Music: \"365\" is also #1 on Spotify Germany's daily chart, the only non-Christmas song in the top 10. One to watch: Austrian rapper FEDX, new in the TikTok top 10 at #10 with \"Lass mich frei\".\n\n🎧 Track: Lass mich frei – FEDX\n\nRap vs Schlager: which sound wins December? Comment 1 (365) or 2 (WAS HAST DU MIT MIR GEMACHT).\n\nData: TikTok DE Hot 50 KW49 via MusikWoche (03.12.2026); Spotify Germany daily chart, 04.12.2026, via kworb.\n\n#RADAR808 #ViralCheck #Deutschrap #TikTokCharts #Sampagne #FEDX #AustrianRap",
@@ -149,7 +151,8 @@
       "title": "Rap just took #1 on TikTok Germany: Sampagne's 365 beats Helene Fischer"
      }
     }
-   }
+   },
+   "buffer_id": "6b1629f7e32eb2caf20ec1ac"
   },
   {
    "id": "de-viral-tiktok-kw49-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1629f81a952c2c3847a1ce"
   },
   {
    "id": "de-viral-tiktok-kw49-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1629f8214dac0209368bdc"
   },
   {
    "id": "it-radar-latrelle-ig",
@@ -214,7 +219,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇮🇹 — Latrelle\n\nTedua put him on twice: two features on the Ryan Ted Mixtape (the only guest who appears twice), then the first guest at Tedua's first San Siro show. Now Latrelle (Umberto Rattini, born in Milan in 2002) has dropped his debut album \"Silenzio Assordante\": 14 tracks on K100 Ent with Atlantic Records Italy / Warner Music Italy, all produced by his longtime studio partner N'.\n\n🎧 Track: Sul Ciglio – Latrelle\n\nWho's next? Drop a name in the comments.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Latrelle #Tedua #SilenzioAssordante",
@@ -266,7 +271,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b1629f9214dac0209368c1c"
   },
   {
    "id": "it-radar-latrelle-tt",
@@ -275,7 +281,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇮🇹 — Latrelle\n\nTedua put him on twice: two features on the Ryan Ted Mixtape (the only guest who appears twice), then the first guest at Tedua's first San Siro show. Now Latrelle (Umberto Rattini, born in Milan in 2002) has dropped his debut album \"Silenzio Assordante\": 14 tracks on K100 Ent with Atlantic Records Italy / Warner Music Italy, all produced by his longtime studio partner N'.\n\n🎧 Track: Sul Ciglio – Latrelle\n\nWho's next? Drop a name in the comments.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Latrelle #Tedua #SilenzioAssordante",
@@ -326,7 +332,8 @@
       "title": "Tedua's guest, now a debut album: meet Latrelle"
      }
     }
-   }
+   },
+   "buffer_id": "6b1629fac706e62d562a92d6"
   },
   {
    "id": "it-radar-latrelle-story-newpost",
@@ -335,7 +342,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -354,7 +361,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1629fa1a952c2c3847a271"
   }
  ]
 }
