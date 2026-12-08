@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-09",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: 18:00 The Radar FR Lagui, 21:00 The Radar UK Suggz"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-radar-lagui-ig",
+   "post": "fr-radar-lagui",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇫🇷 — Lagui\n\nThirteen months after his first clip, Marseille's masked rookie has a new single straight in at #12 on France's official SNEP Top Singles (week 49, chart of 04.12.2026): the highest new entry in the top 50 this week. Lagui put six songs in the top 200 that same week, and on 08.12 the \"Roulette Russe\" video was #1 on YouTube's French music trending list. His debut album \"En Croix\" came out in June on Play Two, with Jul on \"Mandat de dépôt\".\n\n🎧 Track: Roulette Russe – Lagui\n\nWho's next? Drop a name in the comments.\n\nData: SNEP Top Singles, week 49 (04.12.2026); kworb.net YouTube trending France, 08.12.2026\n\n#RADAR808 #TheRadar #RapFrançais #FrenchRap #Marseille #Lagui #RouletteRusse",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar cover: Lagui, Marseille, new single straight in at #12 in France"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Lagui: from Marseille, always masked, first clip Ciro on 30.10.2025, debut album En Croix on 19.06.2026 with Jul"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: Roulette Russe out 26.11, #12 new on SNEP Top Singles week 49, six songs in the top 200, #1 YouTube music trending France on 08.12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Roulette Russe, #12, highest new entry in France's top 50 this week"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: 13 months from first clip to the top 15, six songs in the top 200, a Jul co-sign"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-radar-lagui-tt",
+   "post": "fr-radar-lagui",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇫🇷 — Lagui\n\nThirteen months after his first clip, Marseille's masked rookie has a new single straight in at #12 on France's official SNEP Top Singles (week 49, chart of 04.12.2026): the highest new entry in the top 50 this week. Lagui put six songs in the top 200 that same week, and on 08.12 the \"Roulette Russe\" video was #1 on YouTube's French music trending list. His debut album \"En Croix\" came out in June on Play Two, with Jul on \"Mandat de dépôt\".\n\n🎧 Track: Roulette Russe – Lagui\n\nWho's next? Drop a name in the comments.\n\nData: SNEP Top Singles, week 49 (04.12.2026); kworb.net YouTube trending France, 08.12.2026\n\n#RADAR808 #TheRadar #RapFrançais #FrenchRap #Marseille #Lagui #RouletteRusse",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar cover: Lagui, Marseille, new single straight in at #12 in France"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Lagui: from Marseille, always masked, first clip Ciro on 30.10.2025, debut album En Croix on 19.06.2026 with Jul"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: Roulette Russe out 26.11, #12 new on SNEP Top Singles week 49, six songs in the top 200, #1 YouTube music trending France on 08.12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Roulette Russe, #12, highest new entry in France's top 50 this week"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: 13 months from first clip to the top 15, six songs in the top 200, a Jul co-sign"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Masked, from Marseille, straight in at #12: meet Lagui"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-radar-lagui-story-newpost",
+   "post": "fr-radar-lagui",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/fr-radar-lagui/story_newpost.jpg",
+       "metadata": {
+        "altText": "Lagui: masked, from Marseille, #12 in France: new post on the feed"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-suggz-ig",
+   "post": "uk-radar-suggz",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇬🇧 — Suggz\n\nManchester's 0161 has a new name. Suggz dropped his debut EP \"No Sick Dayz\" on 06.11: eight tracks, one guest, Aitch, on \"Manny Made\". The Official UK Rap Chart launched that same week and Suggz has been on it ever since: \"Been Around\" (with Zeddy East & deed0t) has been top 10 in four of the chart's first five weeks, and \"Manny Made\" entered at #14 and is still in at #21 (chart of 04–10.12).\n\n🎧 Track: Manny Made – Suggz, Aitch\n\nBeen Around or Manny Made? Comment 1 or 2.\n\nData: Official UK Rap Chart, weeks of 06.11–10.12.2026\n\n#RADAR808 #TheRadar #UKRap #Manchester #Suggz #Aitch #NoSickDayz",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar cover: Suggz, Manchester, debut EP with Aitch and a top 10 spot on the UK Rap Chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Suggz: Manchester, NQ crew, debut EP No Sick Dayz out 06.11.2026 with 8 tracks, Aitch the only guest"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/IG_03.jpg",
+       "metadata": {
+        "altText": "The run on the Official UK Rap Chart: Been Around 8, 11, 9, 9, 9; Manny Made 14, 16, 16, 21"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Manny Made by Suggz and Aitch, UK Rap Chart peak #14 on 13.11.2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and the vote: comment 1 for Been Around or 2 for Manny Made"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-suggz-tt",
+   "post": "uk-radar-suggz",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇬🇧 — Suggz\n\nManchester's 0161 has a new name. Suggz dropped his debut EP \"No Sick Dayz\" on 06.11: eight tracks, one guest, Aitch, on \"Manny Made\". The Official UK Rap Chart launched that same week and Suggz has been on it ever since: \"Been Around\" (with Zeddy East & deed0t) has been top 10 in four of the chart's first five weeks, and \"Manny Made\" entered at #14 and is still in at #21 (chart of 04–10.12).\n\n🎧 Track: Manny Made – Suggz, Aitch\n\nBeen Around or Manny Made? Comment 1 or 2.\n\nData: Official UK Rap Chart, weeks of 06.11–10.12.2026\n\n#RADAR808 #TheRadar #UKRap #Manchester #Suggz #Aitch #NoSickDayz",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar cover: Suggz, Manchester, debut EP with Aitch and a top 10 spot on the UK Rap Chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Suggz: Manchester, NQ crew, debut EP No Sick Dayz out 06.11.2026 with 8 tracks, Aitch the only guest"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/TT_03.jpg",
+       "metadata": {
+        "altText": "The run on the Official UK Rap Chart: Been Around 8, 11, 9, 9, 9; Manny Made 14, 16, 16, 21"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Manny Made by Suggz and Aitch, UK Rap Chart peak #14 on 13.11.2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and the vote: comment 1 for Been Around or 2 for Manny Made"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Aitch is the only guest on his debut EP: meet Suggz"
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-suggz-story-newpost",
+   "post": "uk-radar-suggz",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/story_newpost.jpg",
+       "metadata": {
+        "altText": "Suggz: Aitch is the only guest on his debut EP: new post on the feed"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-suggz-story-vote",
+   "post": "uk-radar-suggz",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-09/uk-radar-suggz/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: 1 Been Around or 2 Manny Made, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
