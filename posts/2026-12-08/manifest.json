@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9bf5ad44baf0b30872d"
   },
   {
    "id": "uk-market-xmas-vs-rap-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "MARKET CHECK 🇬🇧 — Christmas vs UK rap\n\nAshe's \"Stop The Wedding!\" is the new No.1 on the Official Singles Chart (4–10 Dec), and four Christmas songs sit in the top 10. The highest rap single is Travis Scott's \"Burn This S**t Down\" at #29; the highest UK rap single is Season 25's \"SHOTTA'S.\" at #41, down from #15. On Spotify UK's weekly chart, only 3 rap songs make the top 50.\n\nThe scene lives on the Official UK Rap Chart: \"Broken Hearts\" by Skepta, Central Cee and Jorja Smith is No.1 for a third straight week, Nemzzz's \"GASS\" with Travis Scott hits a new peak at No.3, and Chip lands three new entries, led by \"Foot Prints in the Sand\" with Parker Ighile at No.13.\n\n🎧 Track: Broken Hearts – Skepta, Central Cee, Jorja Smith\n\nWho's No.1 on the Rap Chart next week? Comment 1 for Broken Hearts, 2 for GASS.\n\nData: Official Singles Chart & Official UK Rap Chart, 4–10 Dec 2026 · Spotify Weekly UK, week to 3 Dec 2026 (via Soundcharts)\n\n#RADAR808 #MarketCheck #UKRap #Grime #Skepta #Nemzzz #OfficialCharts",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9c09f970713727a1a03"
   },
   {
    "id": "uk-market-xmas-vs-rap-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "MARKET CHECK 🇬🇧 — Christmas vs UK rap\n\nAshe's \"Stop The Wedding!\" is the new No.1 on the Official Singles Chart (4–10 Dec), and four Christmas songs sit in the top 10. The highest rap single is Travis Scott's \"Burn This S**t Down\" at #29; the highest UK rap single is Season 25's \"SHOTTA'S.\" at #41, down from #15. On Spotify UK's weekly chart, only 3 rap songs make the top 50.\n\nThe scene lives on the Official UK Rap Chart: \"Broken Hearts\" by Skepta, Central Cee and Jorja Smith is No.1 for a third straight week, Nemzzz's \"GASS\" with Travis Scott hits a new peak at No.3, and Chip lands three new entries, led by \"Foot Prints in the Sand\" with Parker Ighile at No.13.\n\n🎧 Track: Broken Hearts – Skepta, Central Cee, Jorja Smith\n\nWho's No.1 on the Rap Chart next week? Comment 1 for Broken Hearts, 2 for GASS.\n\nData: Official Singles Chart & Official UK Rap Chart, 4–10 Dec 2026 · Spotify Weekly UK, week to 3 Dec 2026 (via Soundcharts)\n\n#RADAR808 #MarketCheck #UKRap #Grime #Skepta #Nemzzz #OfficialCharts",
@@ -149,7 +151,8 @@
       "title": "Christmas vs UK rap: who's winning the charts this week?"
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9c15ad44baf0b3087a9"
   },
   {
    "id": "uk-market-xmas-vs-rap-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9c26c663397ef2a5a65"
   },
   {
    "id": "uk-market-xmas-vs-rap-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9d7c8c88b0e2862f8a4"
   },
   {
    "id": "pl-beat-lohleq-ig",
@@ -214,7 +219,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "BEHIND THE BEAT 🇵🇱 — lohleq\n\nPoland's No.1 song this week carries two names. \"NIENAWIDZĘ WARSZAWY\" by Otsochodzi & lohleq tops Spotify's weekly chart in Poland (week to 3 Dec, 1.9M streams), and the pair have four songs in the top 35, with OKI on \"WIĘCEJ NIEBA\" (#8) and AG on \"SŁOWA BOLĄ\" (#15). lohleq, real name Karol Żmijewski, from Warsaw, produced Otsochodzi's album RIOTT (out 18 September) and most of the earlier TTHE GRIND. He started on drums, learned Ableton on his sister's computer, and builds every beat from scratch: no beat packs.\n\n🎧 Track: NIENAWIDZĘ WARSZAWY – Otsochodzi & lohleq\n\nWhich producer should we put behind the beat next? Drop a name.\n\nData: Spotify Weekly Poland, week to 3 Dec 2026 (via Soundcharts)\n\n#RADAR808 #BehindTheBeat #PolskiRap #PolishRap #Producer #lohleq #Otsochodzi",
@@ -266,7 +271,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9d76b08eb5005fb03db"
   },
   {
    "id": "pl-beat-lohleq-tt",
@@ -275,7 +281,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "BEHIND THE BEAT 🇵🇱 — lohleq\n\nPoland's No.1 song this week carries two names. \"NIENAWIDZĘ WARSZAWY\" by Otsochodzi & lohleq tops Spotify's weekly chart in Poland (week to 3 Dec, 1.9M streams), and the pair have four songs in the top 35, with OKI on \"WIĘCEJ NIEBA\" (#8) and AG on \"SŁOWA BOLĄ\" (#15). lohleq, real name Karol Żmijewski, from Warsaw, produced Otsochodzi's album RIOTT (out 18 September) and most of the earlier TTHE GRIND. He started on drums, learned Ableton on his sister's computer, and builds every beat from scratch: no beat packs.\n\n🎧 Track: NIENAWIDZĘ WARSZAWY – Otsochodzi & lohleq\n\nWhich producer should we put behind the beat next? Drop a name.\n\nData: Spotify Weekly Poland, week to 3 Dec 2026 (via Soundcharts)\n\n#RADAR808 #BehindTheBeat #PolskiRap #PolishRap #Producer #lohleq #Otsochodzi",
@@ -326,7 +332,8 @@
       "title": "lohleq: the producer behind Poland's No.1 song"
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9d8c8c88b0e2862f9a1"
   },
   {
    "id": "pl-beat-lohleq-story-newpost",
@@ -335,7 +342,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -354,7 +361,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b17b9d96b08eb5005fb0450"
   }
  ]
 }
