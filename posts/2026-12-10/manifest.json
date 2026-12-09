@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-10",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: 18:00 THE RADAR Poland, SVM!R"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-radar-svmir-ig",
+   "post": "pl-radar-svmir",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇵🇱 — SVM!R\n\nPolish rapper SVM!R dropped his debut album NO COMPETITION on Dec 4: 14 tracks, a video for every one, and Offset on ATLANTA. Lead-in single GATSBY with OKI peaked at #3 on the Spotify Poland weekly chart and was still #6 in the week to Dec 3 (1.06M streams), with DWIE BLONDYNKI new at #14. On Dec 7's daily chart GATSBY sat at #9, surrounded by Christmas songs.\n\n🎧 Track: GATSBY – SVM!R, OKI\n\nComment 1 or 2: GATSBY (feat. OKI) or ATLANTA (feat. Offset)? And who's next? Drop a name.\n\nData: Spotify Poland weekly chart, week to 03.12.26 (via kworb.net)\n\n#RADAR808 #TheRadar #PolskiRap #PolishRap #SVMIR #NoCompetition #Offset",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/IG_01.jpg",
+       "metadata": {
+        "altText": "THE RADAR Poland cover: SVM!R, debut album out, Offset on it, GATSBY peaked at #3 in Poland"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is SVM!R: Polish rapper, debut album NO COMPETITION 04.12.26, guests Offset, OKI, Amar"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: SWITCH peak #20, GATSBY peak #3, DWIE BLONDYNKI new at #14, NO COMPETITION out 04.12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: GATSBY by SVM!R feat. OKI, peak #3 on Spotify Poland weekly"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: Offset feature, three songs in the Spotify Poland top 200, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-radar-svmir-tt",
+   "post": "pl-radar-svmir",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇵🇱 — SVM!R\n\nPolish rapper SVM!R dropped his debut album NO COMPETITION on Dec 4: 14 tracks, a video for every one, and Offset on ATLANTA. Lead-in single GATSBY with OKI peaked at #3 on the Spotify Poland weekly chart and was still #6 in the week to Dec 3 (1.06M streams), with DWIE BLONDYNKI new at #14. On Dec 7's daily chart GATSBY sat at #9, surrounded by Christmas songs.\n\n🎧 Track: GATSBY – SVM!R, OKI\n\nComment 1 or 2: GATSBY (feat. OKI) or ATLANTA (feat. Offset)? And who's next? Drop a name.\n\nData: Spotify Poland weekly chart, week to 03.12.26 (via kworb.net)\n\n#RADAR808 #TheRadar #PolskiRap #PolishRap #SVMIR #NoCompetition #Offset",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/TT_01.jpg",
+       "metadata": {
+        "altText": "THE RADAR Poland cover: SVM!R, debut album out, Offset on it, GATSBY peaked at #3 in Poland"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is SVM!R: Polish rapper, debut album NO COMPETITION 04.12.26, guests Offset, OKI, Amar"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: SWITCH peak #20, GATSBY peak #3, DWIE BLONDYNKI new at #14, NO COMPETITION out 04.12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: GATSBY by SVM!R feat. OKI, peak #3 on Spotify Poland weekly"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: Offset feature, three songs in the Spotify Poland top 200, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "SVM!R: Offset on a Polish debut album"
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-radar-svmir-story-newpost",
+   "post": "pl-radar-svmir",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: THE RADAR Poland, SVM!R, Offset on a Polish debut album"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-radar-svmir-story-vote",
+   "post": "pl-radar-svmir",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/pl-radar-svmir/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: 1 GATSBY or 2 ATLANTA, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-kristina-ig",
+   "post": "es-radar-kristina",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇪🇸 — Kristina\n\nOut of Granada: Kristina's SOY MEJOR first dropped in February with producer Came Beats. The 2.0 version, out Nov 19 with new Quevedo verses, jumped 7→3 on the Spotify Spain weekly chart (week to Dec 3, 2.04M streams) and has peaked at #2 on the daily chart. She's the only woman leading a song in that top 10, and she's ahead of Quevedo's other top 10 feature, Clarent's Jukiar (#7).\n\n🎧 Track: SOY MEJOR 2.0 – Kristina, Quevedo, Came Beats\n\nComment 1 or 2: SOY MEJOR 2.0 or Jukiar? And who's next? Drop a name.\n\nData: Spotify Spain weekly chart, week to 03.12.26 (via kworb.net)\n\n#RADAR808 #TheRadar #UrbanoEspañol #Spain #Granada #Kristina #Quevedo",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/IG_01.jpg",
+       "metadata": {
+        "altText": "THE RADAR Spain cover: Kristina, SOY MEJOR, #3 on Spotify Spain"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Kristina: from Granada, old-school reggaeton, label Bendita Trinidad, producer Came Beats"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: SOY MEJOR 06.02.26, SOY MEJOR 2.0 with Quevedo 19.11.26, #3 Spotify Spain weekly, #6 daily"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: SOY MEJOR 2.0, the only top 10 song in Spotify Spain led by a woman"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/IG_05.jpg",
+       "metadata": {
+        "altText": "Why she's on the radar: Granada to the top 3, ahead of Jukiar, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-kristina-tt",
+   "post": "es-radar-kristina",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇪🇸 — Kristina\n\nOut of Granada: Kristina's SOY MEJOR first dropped in February with producer Came Beats. The 2.0 version, out Nov 19 with new Quevedo verses, jumped 7→3 on the Spotify Spain weekly chart (week to Dec 3, 2.04M streams) and has peaked at #2 on the daily chart. She's the only woman leading a song in that top 10, and she's ahead of Quevedo's other top 10 feature, Clarent's Jukiar (#7).\n\n🎧 Track: SOY MEJOR 2.0 – Kristina, Quevedo, Came Beats\n\nComment 1 or 2: SOY MEJOR 2.0 or Jukiar? And who's next? Drop a name.\n\nData: Spotify Spain weekly chart, week to 03.12.26 (via kworb.net)\n\n#RADAR808 #TheRadar #UrbanoEspañol #Spain #Granada #Kristina #Quevedo",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/TT_01.jpg",
+       "metadata": {
+        "altText": "THE RADAR Spain cover: Kristina, SOY MEJOR, #3 on Spotify Spain"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Kristina: from Granada, old-school reggaeton, label Bendita Trinidad, producer Came Beats"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: SOY MEJOR 06.02.26, SOY MEJOR 2.0 with Quevedo 19.11.26, #3 Spotify Spain weekly, #6 daily"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: SOY MEJOR 2.0, the only top 10 song in Spotify Spain led by a woman"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/TT_05.jpg",
+       "metadata": {
+        "altText": "Why she's on the radar: Granada to the top 3, ahead of Jukiar, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Kristina: from Granada to Spain's top 3 with Quevedo"
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-kristina-story-newpost",
+   "post": "es-radar-kristina",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: THE RADAR Spain, Kristina, Granada's new top 3 in Spain"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-kristina-story-vote",
+   "post": "es-radar-kristina",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-10/es-radar-kristina/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: 1 SOY MEJOR 2.0 or 2 Jukiar, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
