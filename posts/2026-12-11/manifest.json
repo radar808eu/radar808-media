@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-11",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: 18:00 Release Friday France, Alpha Wann; 21:00 Release Friday Italy, Night Skinny"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-alpha-wann-ig",
+   "post": "fr-friday-alpha-wann",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "RELEASE FRIDAY 🇫🇷 — Alpha Wann\n\nEight years after Une main lave l'autre (2018), Alpha Wann is back with Du pain et des jeux, his second studio album, out today on his own label Don Dada Records. The rollout took 18 days: solo single PLAN B (the clock in the video reads 11:12), the announcement on Nov 25, then SPLINTER CELL with TH, Stavo and Huntrill. The title? Juvenal's \"bread and circuses\".\n\n🎧 Track: PLAN B – Alpha Wann\n\nBest trailer: Comment 1 (PLAN B) or 2 (SPLINTER CELL).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #AlphaWann #DuPainEtDesJeux #DonDada",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/IG_01.jpg",
+       "metadata": {
+        "altText": "Release Friday cover: Alpha Wann, Du pain et des jeux, Don Dada Records, 11.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/IG_02.jpg",
+       "metadata": {
+        "altText": "The wait: 8 years since Une main lave l'autre (2018), second studio album out on Don Dada Records"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/IG_03.jpg",
+       "metadata": {
+        "altText": "The rollout in 18 days: PLAN B 23.11, announcement 25.11, SPLINTER CELL 03.12, cover 07.12, PALWOL freestyle 09.12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: PLAN B, solo single released 23.11.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/IG_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and the question: 1 PLAN B or 2 SPLINTER CELL?"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-alpha-wann-tt",
+   "post": "fr-friday-alpha-wann",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "RELEASE FRIDAY 🇫🇷 — Alpha Wann\n\nEight years after Une main lave l'autre (2018), Alpha Wann is back with Du pain et des jeux, his second studio album, out today on his own label Don Dada Records. The rollout took 18 days: solo single PLAN B (the clock in the video reads 11:12), the announcement on Nov 25, then SPLINTER CELL with TH, Stavo and Huntrill. The title? Juvenal's \"bread and circuses\".\n\n🎧 Track: PLAN B – Alpha Wann\n\nBest trailer: Comment 1 (PLAN B) or 2 (SPLINTER CELL).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #AlphaWann #DuPainEtDesJeux #DonDada",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/TT_01.jpg",
+       "metadata": {
+        "altText": "Release Friday cover: Alpha Wann, Du pain et des jeux, Don Dada Records, 11.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/TT_02.jpg",
+       "metadata": {
+        "altText": "The wait: 8 years since Une main lave l'autre (2018), second studio album out on Don Dada Records"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/TT_03.jpg",
+       "metadata": {
+        "altText": "The rollout in 18 days: PLAN B 23.11, announcement 25.11, SPLINTER CELL 03.12, cover 07.12, PALWOL freestyle 09.12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: PLAN B, solo single released 23.11.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/TT_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and the question: 1 PLAN B or 2 SPLINTER CELL?"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Alpha Wann is back: Du pain et des jeux, 8 years after UMLA"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-alpha-wann-story-newpost",
+   "post": "fr-friday-alpha-wann",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Release Friday cover: Alpha Wann, Du pain et des jeux, Don Dada Records, 11.12.26"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-alpha-wann-story-vote",
+   "post": "fr-friday-alpha-wann",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/fr-friday-alpha-wann/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: 1 PLAN B or 2 SPLINTER CELL, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "it-friday-night-skinny-silk-road-ig",
+   "post": "it-friday-night-skinny-silk-road",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "RELEASE FRIDAY 🇮🇹 — Night Skinny\n\nNight Skinny's new album Silk Road is out today on Island Records / Universal Music Italia, with 29 guests: from Guè, Geolier, Tedua, Madame and Noyz Narcos to Kid Yugi, Papa V, Nerissima Serpe and 22Simba. It lands two years after Containers, and the title plays on both the ancient trade route and the dark-web market of the same name. Physical drop too: CD, cassette and four signed colour vinyls.\n\n🎧 Track: Walzer – Night Skinny, Papa V, Nerissima Serpe, Fabri Fibra\n\nWhich guest steals the album? Drop one name in the comments.\n\n#RADAR808 #ReleaseFriday #RapItaliano #ItalianRap #NightSkinny #SilkRoad",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/IG_01.jpg",
+       "metadata": {
+        "altText": "Release Friday cover: Night Skinny, Silk Road, Island Records, 11.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/IG_02.jpg",
+       "metadata": {
+        "altText": "The guest list: 29 artists, from 18K to Tony Boy"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/IG_03.jpg",
+       "metadata": {
+        "altText": "The concept: from the Pezzi, Mattoni, Botox trilogy and Containers to Silk Road"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Walzer from Containers, with Papa V, Nerissima Serpe and Fabri Fibra"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/IG_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and the question: which guest steals the album?"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "it-friday-night-skinny-silk-road-tt",
+   "post": "it-friday-night-skinny-silk-road",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "RELEASE FRIDAY 🇮🇹 — Night Skinny\n\nNight Skinny's new album Silk Road is out today on Island Records / Universal Music Italia, with 29 guests: from Guè, Geolier, Tedua, Madame and Noyz Narcos to Kid Yugi, Papa V, Nerissima Serpe and 22Simba. It lands two years after Containers, and the title plays on both the ancient trade route and the dark-web market of the same name. Physical drop too: CD, cassette and four signed colour vinyls.\n\n🎧 Track: Walzer – Night Skinny, Papa V, Nerissima Serpe, Fabri Fibra\n\nWhich guest steals the album? Drop one name in the comments.\n\n#RADAR808 #ReleaseFriday #RapItaliano #ItalianRap #NightSkinny #SilkRoad",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/TT_01.jpg",
+       "metadata": {
+        "altText": "Release Friday cover: Night Skinny, Silk Road, Island Records, 11.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/TT_02.jpg",
+       "metadata": {
+        "altText": "The guest list: 29 artists, from 18K to Tony Boy"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/TT_03.jpg",
+       "metadata": {
+        "altText": "The concept: from the Pezzi, Mattoni, Botox trilogy and Containers to Silk Road"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Walzer from Containers, with Papa V, Nerissima Serpe and Fabri Fibra"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/TT_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and the question: which guest steals the album?"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Night Skinny drops Silk Road: 29 guests on one album"
+     }
+    }
+   }
+  },
+  {
+   "id": "it-friday-night-skinny-silk-road-story-newpost",
+   "post": "it-friday-night-skinny-silk-road",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-11/it-friday-night-skinny-silk-road/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Release Friday cover: Night Skinny, Silk Road, Island Records, 11.12.26"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
