@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e30b61813c3cb0f2b5"
   },
   {
    "id": "fr-friday-alpha-wann-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "RELEASE FRIDAY 🇫🇷 — Alpha Wann\n\nEight years after Une main lave l'autre (2018), Alpha Wann is back with Du pain et des jeux, his second studio album, out today on his own label Don Dada Records. The rollout took 18 days: solo single PLAN B (the clock in the video reads 11:12), the announcement on Nov 25, then SPLINTER CELL with TH, Stavo and Huntrill. The title? Juvenal's \"bread and circuses\".\n\n🎧 Track: PLAN B – Alpha Wann\n\nBest trailer: Comment 1 (PLAN B) or 2 (SPLINTER CELL).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #AlphaWann #DuPainEtDesJeux #DonDada",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e48c76380bdd9ea7a8"
   },
   {
    "id": "fr-friday-alpha-wann-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "RELEASE FRIDAY 🇫🇷 — Alpha Wann\n\nEight years after Une main lave l'autre (2018), Alpha Wann is back with Du pain et des jeux, his second studio album, out today on his own label Don Dada Records. The rollout took 18 days: solo single PLAN B (the clock in the video reads 11:12), the announcement on Nov 25, then SPLINTER CELL with TH, Stavo and Huntrill. The title? Juvenal's \"bread and circuses\".\n\n🎧 Track: PLAN B – Alpha Wann\n\nBest trailer: Comment 1 (PLAN B) or 2 (SPLINTER CELL).\n\n#RADAR808 #ReleaseFriday #FrenchRap #RapFrancais #AlphaWann #DuPainEtDesJeux #DonDada",
@@ -149,7 +151,8 @@
       "title": "Alpha Wann is back: Du pain et des jeux, 8 years after UMLA"
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e4ac1d802c2be1b5cd"
   },
   {
    "id": "fr-friday-alpha-wann-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e58c76380bdd9ea816"
   },
   {
    "id": "fr-friday-alpha-wann-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e6a46e408d2091dcce"
   },
   {
    "id": "it-friday-night-skinny-silk-road-ig",
@@ -214,7 +219,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "RELEASE FRIDAY 🇮🇹 — Night Skinny\n\nNight Skinny's new album Silk Road is out today on Island Records / Universal Music Italia, with 29 guests: from Guè, Geolier, Tedua, Madame and Noyz Narcos to Kid Yugi, Papa V, Nerissima Serpe and 22Simba. It lands two years after Containers, and the title plays on both the ancient trade route and the dark-web market of the same name. Physical drop too: CD, cassette and four signed colour vinyls.\n\n🎧 Track: Walzer – Night Skinny, Papa V, Nerissima Serpe, Fabri Fibra\n\nWhich guest steals the album? Drop one name in the comments.\n\n#RADAR808 #ReleaseFriday #RapItaliano #ItalianRap #NightSkinny #SilkRoad",
@@ -266,7 +271,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e6ac1d802c2be1b5cf"
   },
   {
    "id": "it-friday-night-skinny-silk-road-tt",
@@ -275,7 +281,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "RELEASE FRIDAY 🇮🇹 — Night Skinny\n\nNight Skinny's new album Silk Road is out today on Island Records / Universal Music Italia, with 29 guests: from Guè, Geolier, Tedua, Madame and Noyz Narcos to Kid Yugi, Papa V, Nerissima Serpe and 22Simba. It lands two years after Containers, and the title plays on both the ancient trade route and the dark-web market of the same name. Physical drop too: CD, cassette and four signed colour vinyls.\n\n🎧 Track: Walzer – Night Skinny, Papa V, Nerissima Serpe, Fabri Fibra\n\nWhich guest steals the album? Drop one name in the comments.\n\n#RADAR808 #ReleaseFriday #RapItaliano #ItalianRap #NightSkinny #SilkRoad",
@@ -326,7 +332,8 @@
       "title": "Night Skinny drops Silk Road: 29 guests on one album"
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e780989d4a16b386ed"
   },
   {
    "id": "it-friday-night-skinny-silk-road-story-newpost",
@@ -335,7 +342,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -354,7 +361,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b1b44e80b61813c3cb0f3d1"
   }
  ]
 }
