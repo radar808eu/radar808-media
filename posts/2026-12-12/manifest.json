@@ -1,0 +1,183 @@
+{
+ "date": "2026-12-12",
+ "status": "pending",
+ "items": [
+  {
+   "id": "eu-euro10-wk50-ig",
+   "post": "eu-euro10-wk50",
+   "kind": "post",
+   "network": "instagram",
+   "time": "13:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "EURO 10 🇪🇺 — Week 50\n\nShiva goes straight in at #1 in Italy with \"Acqua Santa\" (100 points), and he's also on #3: Sfera Ebbasta's \"Victory Lap\" with Geolier. France fills most of the rest: L2B's \"Dedans\" climbs to #2 in the SNEP chart, Vacra and La Rvfleuze's \"Fille à Papa\" sits at #3, and Tiakola has two songs in our top 6. Sampagne's \"365\" (#5 in Germany) is the only German rap song in the top 10. No song in this week's top 10 charts in more than one of our countries.\n\n🎧 Track: Acqua Santa – Shiva\n\nNext week's #1: Shiva or L2B? Comment 1 or 2.\n\nData: FIMI wk 50 (4–10 Dec 2026), Offizielle Deutsche Charts (chart of 11 Dec 2026), SNEP Top Singles wk 49 (latest available). UK not included this week. Rap only, 101 points minus chart position.\n\n#RADAR808 #Euro10 #EuropeanRap #RapItaliano #RapFrançais #Deutschrap #Shiva",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/IG_01.jpg",
+       "metadata": {
+        "altText": "Euro 10 week 50 cover: Shiva is the new number one with 100 points"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/IG_02.jpg",
+       "metadata": {
+        "altText": "Euro 10 positions 1 to 5 with points and national chart positions"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/IG_03.jpg",
+       "metadata": {
+        "altText": "Euro 10 positions 6 to 10, with ties at 6 and 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/IG_04.jpg",
+       "metadata": {
+        "altText": "Grid of the top 5 songs across Italy, France and Germany: each charts in one country only"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/IG_05.jpg",
+       "metadata": {
+        "altText": "The take and method: weekly singles charts of Italy, France and Germany, rap only, points by position"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-euro10-wk50-tt",
+   "post": "eu-euro10-wk50",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "13:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "EURO 10 🇪🇺 — Week 50\n\nShiva goes straight in at #1 in Italy with \"Acqua Santa\" (100 points), and he's also on #3: Sfera Ebbasta's \"Victory Lap\" with Geolier. France fills most of the rest: L2B's \"Dedans\" climbs to #2 in the SNEP chart, Vacra and La Rvfleuze's \"Fille à Papa\" sits at #3, and Tiakola has two songs in our top 6. Sampagne's \"365\" (#5 in Germany) is the only German rap song in the top 10. No song in this week's top 10 charts in more than one of our countries.\n\n🎧 Track: Acqua Santa – Shiva\n\nNext week's #1: Shiva or L2B? Comment 1 or 2.\n\nData: FIMI wk 50 (4–10 Dec 2026), Offizielle Deutsche Charts (chart of 11 Dec 2026), SNEP Top Singles wk 49 (latest available). UK not included this week. Rap only, 101 points minus chart position.\n\n#RADAR808 #Euro10 #EuropeanRap #RapItaliano #RapFrançais #Deutschrap #Shiva",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/TT_01.jpg",
+       "metadata": {
+        "altText": "Euro 10 week 50 cover: Shiva is the new number one with 100 points"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/TT_02.jpg",
+       "metadata": {
+        "altText": "Euro 10 positions 1 to 5 with points and national chart positions"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/TT_03.jpg",
+       "metadata": {
+        "altText": "Euro 10 positions 6 to 10, with ties at 6 and 10"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/TT_04.jpg",
+       "metadata": {
+        "altText": "Grid of the top 5 songs across Italy, France and Germany: each charts in one country only"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/TT_05.jpg",
+       "metadata": {
+        "altText": "The take and method: weekly singles charts of Italy, France and Germany, rap only, points by position"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Euro 10 week 50: Shiva goes straight in at #1"
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-euro10-wk50-story-newpost",
+   "post": "eu-euro10-wk50",
+   "kind": "story",
+   "network": "instagram",
+   "time": "13:10",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Shiva takes the Euro 10"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-euro10-wk50-story-vote",
+   "post": "eu-euro10-wk50",
+   "kind": "story",
+   "network": "instagram",
+   "time": "15:00",
+   "flagged": true,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-12/eu-euro10-wk50/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: who is number one next week, Shiva or L2B?"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
