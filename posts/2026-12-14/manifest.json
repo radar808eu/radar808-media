@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-14",
+  "status": "pending",
+  "items": [
+    {
+      "id": "lineup-story",
+      "post": "lineup",
+      "kind": "story",
+      "network": "instagram",
+      "time": "10:30",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/lineup/story_lineup.jpg",
+              "metadata": {
+                "altText": "Today on 808: The Radar Italy 18:00, The Radar Germany 21:00"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "it-radar-22simba-ig",
+      "post": "it-radar-22simba",
+      "kind": "post",
+      "network": "instagram",
+      "time": "18:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "text": "THE RADAR 🇮🇹 — 22simba\n\nAndrea Meazza, born 2002 in Saronno, is going to Sanremo. He was named among the 23 Big of Sanremo 2027 with \"Il vento\", his first time on the Ariston stage (16–20 February). It caps a huge year: \"Miria\" (18 tracks, guests from Guè to Tedua) debuted at #1 on the FIMI album chart, stayed there two weeks and went gold on 12 October, the same week his EP \"La Cura\" went platinum.\n\n🎧 Track: Arricchiti – 22simba, Guè\n\nRap at Sanremo: smart move or risky one? Tell us below.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Sanremo2027 #22simba #Miria",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/IG_01.jpg",
+              "metadata": {
+                "altText": "RADAR 808 The Radar cover: 22simba, Sanremo 2027 Big debut"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/IG_02.jpg",
+              "metadata": {
+                "altText": "Who is 22simba: Andrea Meazza from Saronno, born 2002, albums and EP"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/IG_03.jpg",
+              "metadata": {
+                "altText": "The run: V per Ventidue, La Cura, Miria at number one, Miria Tour, Sanremo 2027"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/IG_04.jpg",
+              "metadata": {
+                "altText": "The track: Arricchiti by 22simba featuring Guè"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/IG_05.jpg",
+              "metadata": {
+                "altText": "Why he's on the radar: three reasons and a call to comment"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "id": "it-radar-22simba-tt",
+      "post": "it-radar-22simba",
+      "kind": "post",
+      "network": "tiktok",
+      "time": "18:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc426ece6dfde5ff04a06",
+        "text": "THE RADAR 🇮🇹 — 22simba\n\nAndrea Meazza, born 2002 in Saronno, is going to Sanremo. He was named among the 23 Big of Sanremo 2027 with \"Il vento\", his first time on the Ariston stage (16–20 February). It caps a huge year: \"Miria\" (18 tracks, guests from Guè to Tedua) debuted at #1 on the FIMI album chart, stayed there two weeks and went gold on 12 October, the same week his EP \"La Cura\" went platinum.\n\n🎧 Track: Arricchiti – 22simba, Guè\n\nRap at Sanremo: smart move or risky one? Tell us below.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Sanremo2027 #22simba #Miria",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/TT_01.jpg",
+              "metadata": {
+                "altText": "RADAR 808 The Radar cover: 22simba, Sanremo 2027 Big debut"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/TT_02.jpg",
+              "metadata": {
+                "altText": "Who is 22simba: Andrea Meazza from Saronno, born 2002, albums and EP"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/TT_03.jpg",
+              "metadata": {
+                "altText": "The run: V per Ventidue, La Cura, Miria at number one, Miria Tour, Sanremo 2027"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/TT_04.jpg",
+              "metadata": {
+                "altText": "The track: Arricchiti by 22simba featuring Guè"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/TT_05.jpg",
+              "metadata": {
+                "altText": "Why he's on the radar: three reasons and a call to comment"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "tiktok": {
+            "title": "22simba: from a #1 album to Sanremo 2027"
+          }
+        }
+      }
+    },
+    {
+      "id": "it-radar-22simba-story-newpost",
+      "post": "it-radar-22simba",
+      "kind": "story",
+      "network": "instagram",
+      "time": "18:10",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/it-radar-22simba/story_newpost.jpg",
+              "metadata": {
+                "altText": "New post on RADAR 808: RADAR 808 The Radar cover: 22simba, Sanremo 2027 Big debut"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "de-radar-ikkimel-ig",
+      "post": "de-radar-ikkimel",
+      "kind": "post",
+      "network": "instagram",
+      "time": "21:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "text": "THE RADAR 🇩🇪 — Ikkimel\n\nIt's official: Germany's music industry association BVMI has named Berlin rapper Ikkimel its Domestic Newcomer Of The Year 2026, based on the year-end charts. The run so far: the \"Aszendent Bitch\" EP in 2023, debut album \"FOTZE\" in February 2025, then \"POPPSTAR\" in May 2026, straight in at #1 on the German album chart.\n\n🎧 Track: WHO'S THAT – Ikkimel\n\nWho should be next year's newcomer? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Ikkimel #Poppstar",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/IG_01.jpg",
+              "metadata": {
+                "altText": "RADAR 808 The Radar cover: Ikkimel, BVMI Domestic Newcomer of the Year 2026"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/IG_02.jpg",
+              "metadata": {
+                "altText": "Who is Ikkimel: Berlin rapper, Sony Music, EP and two albums"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/IG_03.jpg",
+              "metadata": {
+                "altText": "The run: Aszendent Bitch, FOTZE, POPPSTAR at number one, newcomer award"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/IG_04.jpg",
+              "metadata": {
+                "altText": "The track: WHO'S THAT by Ikkimel"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/IG_05.jpg",
+              "metadata": {
+                "altText": "Why she's on the radar: three reasons and a call to comment"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "id": "de-radar-ikkimel-tt",
+      "post": "de-radar-ikkimel",
+      "kind": "post",
+      "network": "tiktok",
+      "time": "21:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc426ece6dfde5ff04a06",
+        "text": "THE RADAR 🇩🇪 — Ikkimel\n\nIt's official: Germany's music industry association BVMI has named Berlin rapper Ikkimel its Domestic Newcomer Of The Year 2026, based on the year-end charts. The run so far: the \"Aszendent Bitch\" EP in 2023, debut album \"FOTZE\" in February 2025, then \"POPPSTAR\" in May 2026, straight in at #1 on the German album chart.\n\n🎧 Track: WHO'S THAT – Ikkimel\n\nWho should be next year's newcomer? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Ikkimel #Poppstar",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/TT_01.jpg",
+              "metadata": {
+                "altText": "RADAR 808 The Radar cover: Ikkimel, BVMI Domestic Newcomer of the Year 2026"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/TT_02.jpg",
+              "metadata": {
+                "altText": "Who is Ikkimel: Berlin rapper, Sony Music, EP and two albums"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/TT_03.jpg",
+              "metadata": {
+                "altText": "The run: Aszendent Bitch, FOTZE, POPPSTAR at number one, newcomer award"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/TT_04.jpg",
+              "metadata": {
+                "altText": "The track: WHO'S THAT by Ikkimel"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/TT_05.jpg",
+              "metadata": {
+                "altText": "Why she's on the radar: three reasons and a call to comment"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "tiktok": {
+            "title": "Ikkimel is Germany's newcomer of the year"
+          }
+        }
+      }
+    },
+    {
+      "id": "de-radar-ikkimel-story-newpost",
+      "post": "de-radar-ikkimel",
+      "kind": "story",
+      "network": "instagram",
+      "time": "21:10",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-14/de-radar-ikkimel/story_newpost.jpg",
+              "metadata": {
+                "altText": "New post on RADAR 808: RADAR 808 The Radar cover: Ikkimel, BVMI Domestic Newcomer of the Year 2026"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    }
+  ]
+}
