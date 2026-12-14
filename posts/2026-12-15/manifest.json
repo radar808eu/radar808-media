@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b206ef9cc96372284342480"
   },
   {
    "id": "fr-market-laylow-jul-verdict-ig",
@@ -37,10 +38,10 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
-    "text": "MARKET CHECK 🇫🇷 — Laylow vs Jul: the verdict\n\nSame Friday, two albums, one winner. Laylow's INTENSE, his third album and his first in five years, opens at No.1 on France's Top Albums with 28,560 copies (sales week 4–10 Dec). Jul's Rien à prouver, his 27th solo album, lands at No.2 with 24,752: a 3,808-copy gap. On Spotify France, the title track INTENSE is Laylow's highest new entry at #30 and \"Je pète les plombs\" is Jul's at #68, while the singles crown goes to Tiakola's \"Jet Lag\" with Jorja Smith.\n\nOn Dec 4 we asked which one you'd run first. The charts have answered.\n\n🎧 Track: INTENSE – Laylow\n\nWeek two: who sells more? Comment 1 for Laylow, 2 for Jul.\n\nData: Top Albums France (SNEP figures via Puremédias and Culturap), sales 4–10 Dec 2026 · Spotify Weekly France, week to 10 Dec 2026 (via kworb)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #Laylow #Jul #Intense #SNEP",
+    "text": "MARKET CHECK 🇫🇷 — Laylow vs Jul: the verdict\n\nSame Friday, two albums, one winner. Laylow's INTENSE, his third album and his first in five years, opens at No.1 on France's Top Albums with 28,560 copies (sales week 4–10 Dec). Jul's Rien à prouver, his 27th solo album, lands at No.2 with 24,752: a 3,808-copy gap. On Spotify France, the title track INTENSE is Laylow's highest new entry at No.30 and \"Je pète les plombs\" is Jul's at No.68, while the singles crown goes to Tiakola's \"Jet Lag\" with Jorja Smith.\n\nOn Dec 4 we asked which one you'd run first. The charts have answered.\n\n🎧 Track: INTENSE – Laylow\n\nWeek two: who sells more? Comment 1 for Laylow, 2 for Jul.\n\nData: Top Albums France (SNEP figures via Puremédias and Culturap), sales 4–10 Dec 2026 · Spotify Weekly France, week to 10 Dec 2026 (via kworb)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #Laylow #Jul #Intense #SNEP",
     "assets": [
      {
       "image": {
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b206ef9f00666398b8fffbe"
   },
   {
    "id": "fr-market-laylow-jul-verdict-tt",
@@ -98,10 +100,10 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
-    "text": "MARKET CHECK 🇫🇷 — Laylow vs Jul: the verdict\n\nSame Friday, two albums, one winner. Laylow's INTENSE, his third album and his first in five years, opens at No.1 on France's Top Albums with 28,560 copies (sales week 4–10 Dec). Jul's Rien à prouver, his 27th solo album, lands at No.2 with 24,752: a 3,808-copy gap. On Spotify France, the title track INTENSE is Laylow's highest new entry at #30 and \"Je pète les plombs\" is Jul's at #68, while the singles crown goes to Tiakola's \"Jet Lag\" with Jorja Smith.\n\nOn Dec 4 we asked which one you'd run first. The charts have answered.\n\n🎧 Track: INTENSE – Laylow\n\nWeek two: who sells more? Comment 1 for Laylow, 2 for Jul.\n\nData: Top Albums France (SNEP figures via Puremédias and Culturap), sales 4–10 Dec 2026 · Spotify Weekly France, week to 10 Dec 2026 (via kworb)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #Laylow #Jul #Intense #SNEP",
+    "text": "MARKET CHECK 🇫🇷 — Laylow vs Jul: the verdict\n\nSame Friday, two albums, one winner. Laylow's INTENSE, his third album and his first in five years, opens at No.1 on France's Top Albums with 28,560 copies (sales week 4–10 Dec). Jul's Rien à prouver, his 27th solo album, lands at No.2 with 24,752: a 3,808-copy gap. On Spotify France, the title track INTENSE is Laylow's highest new entry at No.30 and \"Je pète les plombs\" is Jul's at No.68, while the singles crown goes to Tiakola's \"Jet Lag\" with Jorja Smith.\n\nOn Dec 4 we asked which one you'd run first. The charts have answered.\n\n🎧 Track: INTENSE – Laylow\n\nWeek two: who sells more? Comment 1 for Laylow, 2 for Jul.\n\nData: Top Albums France (SNEP figures via Puremédias and Culturap), sales 4–10 Dec 2026 · Spotify Weekly France, week to 10 Dec 2026 (via kworb)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #Laylow #Jul #Intense #SNEP",
     "assets": [
      {
       "image": {
@@ -149,7 +151,8 @@
       "title": "Laylow vs Jul: who won the album battle in France?"
      }
     }
-   }
+   },
+   "buffer_id": "6b206efa8f61f5c2da392c4d"
   },
   {
    "id": "fr-market-laylow-jul-verdict-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b206efb8f61f5c2da392c5c"
   },
   {
    "id": "fr-market-laylow-jul-verdict-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b206efc48a3319c55010804"
   },
   {
    "id": "dk-market-ukendt-kunstner-kobenhavn-ig",
@@ -214,7 +219,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "MARKET CHECK 🇩🇰 — 14 years late, straight to No.1\n\n\"København\" was Ukendt Kunstner's first song: a 2012 YouTube video with Murro on the chorus, never on streaming. It finally landed on Nov 20, 2026 and went straight to No.1 on Spotify Denmark's daily chart, where it stayed eight days in a row. Week one: No.1 on the weekly chart with 1.21M streams, and it's still No.9 in a top 10 packed with Christmas songs. Then Hans Philip and Jens Ole McCoy's film SORT hit cinemas on Nov 26, and on Dec 9 all 26,000 tickets for their Refshaleøen show in Copenhagen (21 Aug 2027) went in about 30 minutes.\n\n🎧 Track: København (feat. Murro) – Ukendt Kunstner, Murro\n\nTheir biggest No.1? Comment 1 for København, 2 for Uden Dig.\n\nData: Spotify Daily & Weekly Denmark, 20 Nov–10 Dec 2026 (via kworb) · Ritzau, 9 Dec 2026\n\n#RADAR808 #MarketCheck #DanskRap #DanishRap #UkendtKunstner #København #Denmark",
@@ -266,7 +271,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b206efccc9637228434249e"
   },
   {
    "id": "dk-market-ukendt-kunstner-kobenhavn-tt",
@@ -275,7 +281,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "MARKET CHECK 🇩🇰 — 14 years late, straight to No.1\n\n\"København\" was Ukendt Kunstner's first song: a 2012 YouTube video with Murro on the chorus, never on streaming. It finally landed on Nov 20, 2026 and went straight to No.1 on Spotify Denmark's daily chart, where it stayed eight days in a row. Week one: No.1 on the weekly chart with 1.21M streams, and it's still No.9 in a top 10 packed with Christmas songs. Then Hans Philip and Jens Ole McCoy's film SORT hit cinemas on Nov 26, and on Dec 9 all 26,000 tickets for their Refshaleøen show in Copenhagen (21 Aug 2027) went in about 30 minutes.\n\n🎧 Track: København (feat. Murro) – Ukendt Kunstner, Murro\n\nTheir biggest No.1? Comment 1 for København, 2 for Uden Dig.\n\nData: Spotify Daily & Weekly Denmark, 20 Nov–10 Dec 2026 (via kworb) · Ritzau, 9 Dec 2026\n\n#RADAR808 #MarketCheck #DanskRap #DanishRap #UkendtKunstner #København #Denmark",
@@ -326,7 +332,8 @@
       "title": "A 2012 rap song just went straight to No.1 in Denmark"
      }
     }
-   }
+   },
+   "buffer_id": "6b206efd8f61f5c2da392d25"
   },
   {
    "id": "dk-market-ukendt-kunstner-kobenhavn-story-newpost",
@@ -335,7 +342,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -354,7 +361,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b206efe48a3319c55010868"
   },
   {
    "id": "dk-market-ukendt-kunstner-kobenhavn-story-vote",
@@ -363,7 +371,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -382,7 +390,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b206efe8f61f5c2da392d29"
   }
  ]
 }
