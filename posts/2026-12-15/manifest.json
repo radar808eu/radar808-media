@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-15",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: Market Check France 18:00, Market Check Denmark 21:00"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-laylow-jul-verdict-ig",
+   "post": "fr-market-laylow-jul-verdict",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "MARKET CHECK 🇫🇷 — Laylow vs Jul: the verdict\n\nSame Friday, two albums, one winner. Laylow's INTENSE, his third album and his first in five years, opens at No.1 on France's Top Albums with 28,560 copies (sales week 4–10 Dec). Jul's Rien à prouver, his 27th solo album, lands at No.2 with 24,752: a 3,808-copy gap. On Spotify France, the title track INTENSE is Laylow's highest new entry at #30 and \"Je pète les plombs\" is Jul's at #68, while the singles crown goes to Tiakola's \"Jet Lag\" with Jorja Smith.\n\nOn Dec 4 we asked which one you'd run first. The charts have answered.\n\n🎧 Track: INTENSE – Laylow\n\nWeek two: who sells more? Comment 1 for Laylow, 2 for Jul.\n\nData: Top Albums France (SNEP figures via Puremédias and Culturap), sales 4–10 Dec 2026 · Spotify Weekly France, week to 10 Dec 2026 (via kworb)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #Laylow #Jul #Intense #SNEP",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/IG_01.jpg",
+       "metadata": {
+        "altText": "Market Check France cover: Laylow's INTENSE is the new No.1 on Top Albums France with 28,560 copies, Jul's Rien à prouver No.2 with 24,752, sales 4 to 10 December 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/IG_02.jpg",
+       "metadata": {
+        "altText": "Bar chart: top 5 rap songs on Spotify Weekly France, week to 10 December 2026, led by Jet Lag by Tiakola and Jorja Smith"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/IG_03.jpg",
+       "metadata": {
+        "altText": "The new entries on Spotify France in album week: INTENSE at 30, EGLISE & GRILLZ at 32, MEGASTAR at 65, Jul's Je pète les plombs at 68"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: INTENSE by Laylow, title track of his third album"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/IG_05.jpg",
+       "metadata": {
+        "altText": "The take, and a vote: week two, who sells more? Comment 1 for Laylow, 2 for Jul"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-laylow-jul-verdict-tt",
+   "post": "fr-market-laylow-jul-verdict",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "MARKET CHECK 🇫🇷 — Laylow vs Jul: the verdict\n\nSame Friday, two albums, one winner. Laylow's INTENSE, his third album and his first in five years, opens at No.1 on France's Top Albums with 28,560 copies (sales week 4–10 Dec). Jul's Rien à prouver, his 27th solo album, lands at No.2 with 24,752: a 3,808-copy gap. On Spotify France, the title track INTENSE is Laylow's highest new entry at #30 and \"Je pète les plombs\" is Jul's at #68, while the singles crown goes to Tiakola's \"Jet Lag\" with Jorja Smith.\n\nOn Dec 4 we asked which one you'd run first. The charts have answered.\n\n🎧 Track: INTENSE – Laylow\n\nWeek two: who sells more? Comment 1 for Laylow, 2 for Jul.\n\nData: Top Albums France (SNEP figures via Puremédias and Culturap), sales 4–10 Dec 2026 · Spotify Weekly France, week to 10 Dec 2026 (via kworb)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #Laylow #Jul #Intense #SNEP",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/TT_01.jpg",
+       "metadata": {
+        "altText": "Market Check France cover: Laylow's INTENSE is the new No.1 on Top Albums France with 28,560 copies, Jul's Rien à prouver No.2 with 24,752, sales 4 to 10 December 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/TT_02.jpg",
+       "metadata": {
+        "altText": "Bar chart: top 5 rap songs on Spotify Weekly France, week to 10 December 2026, led by Jet Lag by Tiakola and Jorja Smith"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/TT_03.jpg",
+       "metadata": {
+        "altText": "The new entries on Spotify France in album week: INTENSE at 30, EGLISE & GRILLZ at 32, MEGASTAR at 65, Jul's Je pète les plombs at 68"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: INTENSE by Laylow, title track of his third album"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/TT_05.jpg",
+       "metadata": {
+        "altText": "The take, and a vote: week two, who sells more? Comment 1 for Laylow, 2 for Jul"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Laylow vs Jul: who won the album battle in France?"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-laylow-jul-verdict-story-newpost",
+   "post": "fr-market-laylow-jul-verdict",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Laylow vs Jul, the verdict"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-laylow-jul-verdict-story-vote",
+   "post": "fr-market-laylow-jul-verdict",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/fr-market-laylow-jul-verdict/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: week two, who sells more? 1 Laylow, 2 Jul"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "dk-market-ukendt-kunstner-kobenhavn-ig",
+   "post": "dk-market-ukendt-kunstner-kobenhavn",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "MARKET CHECK 🇩🇰 — 14 years late, straight to No.1\n\n\"København\" was Ukendt Kunstner's first song: a 2012 YouTube video with Murro on the chorus, never on streaming. It finally landed on Nov 20, 2026 and went straight to No.1 on Spotify Denmark's daily chart, where it stayed eight days in a row. Week one: No.1 on the weekly chart with 1.21M streams, and it's still No.9 in a top 10 packed with Christmas songs. Then Hans Philip and Jens Ole McCoy's film SORT hit cinemas on Nov 26, and on Dec 9 all 26,000 tickets for their Refshaleøen show in Copenhagen (21 Aug 2027) went in about 30 minutes.\n\n🎧 Track: København (feat. Murro) – Ukendt Kunstner, Murro\n\nTheir biggest No.1? Comment 1 for København, 2 for Uden Dig.\n\nData: Spotify Daily & Weekly Denmark, 20 Nov–10 Dec 2026 (via kworb) · Ritzau, 9 Dec 2026\n\n#RADAR808 #MarketCheck #DanskRap #DanishRap #UkendtKunstner #København #Denmark",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/IG_01.jpg",
+       "metadata": {
+        "altText": "Market Check Denmark cover: København by Ukendt Kunstner featuring Murro, first on YouTube in 2012, No.1 on Spotify Denmark on its first day on streaming"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/IG_02.jpg",
+       "metadata": {
+        "altText": "Bar chart: København on Spotify Weekly Denmark, No.1, No.4 and No.9 in its first three weeks"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/IG_03.jpg",
+       "metadata": {
+        "altText": "The run in six dates, from the 2012 YouTube video to 26,000 Copenhagen tickets sold in about 30 minutes"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: København by Ukendt Kunstner featuring Murro"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/IG_05.jpg",
+       "metadata": {
+        "altText": "The take, and a vote: their biggest No.1, comment 1 for København or 2 for Uden Dig"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "dk-market-ukendt-kunstner-kobenhavn-tt",
+   "post": "dk-market-ukendt-kunstner-kobenhavn",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "MARKET CHECK 🇩🇰 — 14 years late, straight to No.1\n\n\"København\" was Ukendt Kunstner's first song: a 2012 YouTube video with Murro on the chorus, never on streaming. It finally landed on Nov 20, 2026 and went straight to No.1 on Spotify Denmark's daily chart, where it stayed eight days in a row. Week one: No.1 on the weekly chart with 1.21M streams, and it's still No.9 in a top 10 packed with Christmas songs. Then Hans Philip and Jens Ole McCoy's film SORT hit cinemas on Nov 26, and on Dec 9 all 26,000 tickets for their Refshaleøen show in Copenhagen (21 Aug 2027) went in about 30 minutes.\n\n🎧 Track: København (feat. Murro) – Ukendt Kunstner, Murro\n\nTheir biggest No.1? Comment 1 for København, 2 for Uden Dig.\n\nData: Spotify Daily & Weekly Denmark, 20 Nov–10 Dec 2026 (via kworb) · Ritzau, 9 Dec 2026\n\n#RADAR808 #MarketCheck #DanskRap #DanishRap #UkendtKunstner #København #Denmark",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/TT_01.jpg",
+       "metadata": {
+        "altText": "Market Check Denmark cover: København by Ukendt Kunstner featuring Murro, first on YouTube in 2012, No.1 on Spotify Denmark on its first day on streaming"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/TT_02.jpg",
+       "metadata": {
+        "altText": "Bar chart: København on Spotify Weekly Denmark, No.1, No.4 and No.9 in its first three weeks"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/TT_03.jpg",
+       "metadata": {
+        "altText": "The run in six dates, from the 2012 YouTube video to 26,000 Copenhagen tickets sold in about 30 minutes"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: København by Ukendt Kunstner featuring Murro"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/TT_05.jpg",
+       "metadata": {
+        "altText": "The take, and a vote: their biggest No.1, comment 1 for København or 2 for Uden Dig"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "A 2012 rap song just went straight to No.1 in Denmark"
+     }
+    }
+   }
+  },
+  {
+   "id": "dk-market-ukendt-kunstner-kobenhavn-story-newpost",
+   "post": "dk-market-ukendt-kunstner-kobenhavn",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: 14 years late, straight to No.1"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "dk-market-ukendt-kunstner-kobenhavn-story-vote",
+   "post": "dk-market-ukendt-kunstner-kobenhavn",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-15/dk-market-ukendt-kunstner-kobenhavn/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: Ukendt Kunstner's biggest No.1? 1 København, 2 Uden Dig"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
