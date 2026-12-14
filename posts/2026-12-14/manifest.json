@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "status": "pending",
+  "status": "scheduled",
   "items": [
     {
       "id": "lineup-story",
@@ -9,7 +9,7 @@
       "network": "instagram",
       "time": "10:30",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -28,7 +28,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b1f4a57bee0e9daae15e374"
     },
     {
       "id": "it-radar-22simba-ig",
@@ -37,7 +38,7 @@
       "network": "instagram",
       "time": "18:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "text": "THE RADAR 🇮🇹 — 22simba\n\nAndrea Meazza, born 2002 in Saronno, is going to Sanremo. He was named among the 23 Big of Sanremo 2027 with \"Il vento\", his first time on the Ariston stage (16–20 February). It caps a huge year: \"Miria\" (18 tracks, guests from Guè to Tedua) debuted at #1 on the FIMI album chart, stayed there two weeks and went gold on 12 October, the same week his EP \"La Cura\" went platinum.\n\n🎧 Track: Arricchiti – 22simba, Guè\n\nRap at Sanremo: smart move or risky one? Tell us below.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Sanremo2027 #22simba #Miria",
@@ -89,7 +90,8 @@
             "shouldShareToFeed": true
           }
         }
-      }
+      },
+      "buffer_id": "6b1f4a77cc218f1d97dda7c6"
     },
     {
       "id": "it-radar-22simba-tt",
@@ -98,7 +100,7 @@
       "network": "tiktok",
       "time": "18:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc426ece6dfde5ff04a06",
         "text": "THE RADAR 🇮🇹 — 22simba\n\nAndrea Meazza, born 2002 in Saronno, is going to Sanremo. He was named among the 23 Big of Sanremo 2027 with \"Il vento\", his first time on the Ariston stage (16–20 February). It caps a huge year: \"Miria\" (18 tracks, guests from Guè to Tedua) debuted at #1 on the FIMI album chart, stayed there two weeks and went gold on 12 October, the same week his EP \"La Cura\" went platinum.\n\n🎧 Track: Arricchiti – 22simba, Guè\n\nRap at Sanremo: smart move or risky one? Tell us below.\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Sanremo2027 #22simba #Miria",
@@ -149,7 +151,8 @@
             "title": "22simba: from a #1 album to Sanremo 2027"
           }
         }
-      }
+      },
+      "buffer_id": "6b1f4a78cc218f1d97dda7ce"
     },
     {
       "id": "it-radar-22simba-story-newpost",
@@ -158,7 +161,7 @@
       "network": "instagram",
       "time": "18:10",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -177,7 +180,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b1f4a794e5641fbccf8af53"
     },
     {
       "id": "de-radar-ikkimel-ig",
@@ -186,7 +190,7 @@
       "network": "instagram",
       "time": "21:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "text": "THE RADAR 🇩🇪 — Ikkimel\n\nIt's official: Germany's music industry association BVMI has named Berlin rapper Ikkimel its Domestic Newcomer Of The Year 2026, based on the year-end charts. The run so far: the \"Aszendent Bitch\" EP in 2023, debut album \"FOTZE\" in February 2025, then \"POPPSTAR\" in May 2026, straight in at #1 on the German album chart.\n\n🎧 Track: WHO'S THAT – Ikkimel\n\nWho should be next year's newcomer? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Ikkimel #Poppstar",
@@ -238,7 +242,8 @@
             "shouldShareToFeed": true
           }
         }
-      }
+      },
+      "buffer_id": "6b1f4a7a5f81751efe4011b4"
     },
     {
       "id": "de-radar-ikkimel-tt",
@@ -247,7 +252,7 @@
       "network": "tiktok",
       "time": "21:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc426ece6dfde5ff04a06",
         "text": "THE RADAR 🇩🇪 — Ikkimel\n\nIt's official: Germany's music industry association BVMI has named Berlin rapper Ikkimel its Domestic Newcomer Of The Year 2026, based on the year-end charts. The run so far: the \"Aszendent Bitch\" EP in 2023, debut album \"FOTZE\" in February 2025, then \"POPPSTAR\" in May 2026, straight in at #1 on the German album chart.\n\n🎧 Track: WHO'S THAT – Ikkimel\n\nWho should be next year's newcomer? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Ikkimel #Poppstar",
@@ -298,7 +303,8 @@
             "title": "Ikkimel is Germany's newcomer of the year"
           }
         }
-      }
+      },
+      "buffer_id": "6b1f4a7acc218f1d97dda858"
     },
     {
       "id": "de-radar-ikkimel-story-newpost",
@@ -307,7 +313,7 @@
       "network": "instagram",
       "time": "21:10",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -326,7 +332,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b1f4a7b4e5641fbccf8b0dc"
     }
   ]
 }
