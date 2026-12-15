@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-16",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: The Radar UK 18:00, Behind the Beat Netherlands 21:00"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-finessekid-ig",
+   "post": "uk-radar-finessekid",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇬🇧 — Finessekid\n\nSouth London's Finessekid dropped CRASHIN' OUT on 4 December: 10 tracks, about 20 minutes, AJ Tracey and TR Gobrazy on the guest list. One week later, two of its songs are new on the Official UK Rap Chart (11–17 Dec): \"G6\" at #14 and \"Recognize\" at #28. That's two of the chart's eight new entries.\n\nNot bad for someone who surfaced in 2024 through viral snippets and cyphers, then put out his debut EP in July 2025.\n\n🎧 Track: G6 – Finessekid, TR Gobrazy\n\nWhich one lasts longer on the chart? Comment 1 for G6, 2 for Recognize. And who's next? Drop a name.\n\nData: Official UK Rap Chart, 11–17 December 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #SouthLondon #Finessekid #CrashinOut",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar UK cover: Finessekid, South London, two new entries on the Official UK Rap Chart, 11 to 17 December"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Finessekid: South London, active since 2024, co-signed by Skepta, debut EP July 2025, 621.1K monthly Spotify listeners"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: debut EP, Sirens (From Ireland), Mightjuss with Lancey Foux, CRASHIN' OUT, then G6 at 14 and Recognize at 28"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: G6 by Finessekid and TR Gobrazy, new at 14 on the UK Rap Chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and a vote: comment 1 for G6, 2 for Recognize"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-finessekid-tt",
+   "post": "uk-radar-finessekid",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇬🇧 — Finessekid\n\nSouth London's Finessekid dropped CRASHIN' OUT on 4 December: 10 tracks, about 20 minutes, AJ Tracey and TR Gobrazy on the guest list. One week later, two of its songs are new on the Official UK Rap Chart (11–17 Dec): \"G6\" at #14 and \"Recognize\" at #28. That's two of the chart's eight new entries.\n\nNot bad for someone who surfaced in 2024 through viral snippets and cyphers, then put out his debut EP in July 2025.\n\n🎧 Track: G6 – Finessekid, TR Gobrazy\n\nWhich one lasts longer on the chart? Comment 1 for G6, 2 for Recognize. And who's next? Drop a name.\n\nData: Official UK Rap Chart, 11–17 December 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #SouthLondon #Finessekid #CrashinOut",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar UK cover: Finessekid, South London, two new entries on the Official UK Rap Chart, 11 to 17 December"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Finessekid: South London, active since 2024, co-signed by Skepta, debut EP July 2025, 621.1K monthly Spotify listeners"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: debut EP, Sirens (From Ireland), Mightjuss with Lancey Foux, CRASHIN' OUT, then G6 at 14 and Recognize at 28"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: G6 by Finessekid and TR Gobrazy, new at 14 on the UK Rap Chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and a vote: comment 1 for G6, 2 for Recognize"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Finessekid: one drop, two new entries on the UK Rap Chart"
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-finessekid-story-newpost",
+   "post": "uk-radar-finessekid",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Finessekid, one drop, two new entries"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-finessekid-story-vote",
+   "post": "uk-radar-finessekid",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/uk-radar-finessekid/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: which one lasts longer? 1 G6, 2 Recognize"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "nl-beat-iliassopdebeat-ig",
+   "post": "nl-beat-iliassopdebeat",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "BEHIND THE BEAT 🇳🇱 — IliassOpDeBeat\n\nHe started making beats at 12, in an internet café in Morocco. Today his name sits right next to the rapper's: \"METEN & WEGEN\" by Mula feat. IliassOpDeBeat, produced with NickNamez, peaked at #10 on Spotify Netherlands' daily chart and was still there on day 66 (#64, 13 Dec).\n\nIt's not their first one, either: \"D2\" with Mula B goes back to 2018. And in June his own night at Simplon sold out. Yes, a producer's night.\n\n🎧 Track: METEN & WEGEN – Mula, IliassOpDeBeat\n\nWhich beat wins? Comment 1 for D2, 2 for METEN & WEGEN.\n\nData: Spotify Daily Netherlands, 13 December 2026 (via kworb)\n\n#RADAR808 #BehindTheBeat #DutchRap #NederHop #Producer #IliassOpDeBeat #Mula",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/IG_01.jpg",
+       "metadata": {
+        "altText": "Behind the Beat Netherlands cover: producer IliassOpDeBeat"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/IG_02.jpg",
+       "metadata": {
+        "altText": "The credits of METEN & WEGEN: Mula feat. IliassOpDeBeat, produced by IliassOpDeBeat and NickNamez, from the album DOMUS"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: FunX Music Award, D2 in 2018, Designers in 2019, a sold-out night at Simplon, METEN & WEGEN in 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/IG_04.jpg",
+       "metadata": {
+        "altText": "The sound: Dutch trap, with Timbaland and Scott Storch as influences"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/IG_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for D2, 2 for METEN & WEGEN"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "nl-beat-iliassopdebeat-tt",
+   "post": "nl-beat-iliassopdebeat",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "BEHIND THE BEAT 🇳🇱 — IliassOpDeBeat\n\nHe started making beats at 12, in an internet café in Morocco. Today his name sits right next to the rapper's: \"METEN & WEGEN\" by Mula feat. IliassOpDeBeat, produced with NickNamez, peaked at #10 on Spotify Netherlands' daily chart and was still there on day 66 (#64, 13 Dec).\n\nIt's not their first one, either: \"D2\" with Mula B goes back to 2018. And in June his own night at Simplon sold out. Yes, a producer's night.\n\n🎧 Track: METEN & WEGEN – Mula, IliassOpDeBeat\n\nWhich beat wins? Comment 1 for D2, 2 for METEN & WEGEN.\n\nData: Spotify Daily Netherlands, 13 December 2026 (via kworb)\n\n#RADAR808 #BehindTheBeat #DutchRap #NederHop #Producer #IliassOpDeBeat #Mula",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/TT_01.jpg",
+       "metadata": {
+        "altText": "Behind the Beat Netherlands cover: producer IliassOpDeBeat"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/TT_02.jpg",
+       "metadata": {
+        "altText": "The credits of METEN & WEGEN: Mula feat. IliassOpDeBeat, produced by IliassOpDeBeat and NickNamez, from the album DOMUS"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: FunX Music Award, D2 in 2018, Designers in 2019, a sold-out night at Simplon, METEN & WEGEN in 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/TT_04.jpg",
+       "metadata": {
+        "altText": "The sound: Dutch trap, with Timbaland and Scott Storch as influences"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/TT_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for D2, 2 for METEN & WEGEN"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "The producer behind Mula's METEN & WEGEN: IliassOpDeBeat"
+     }
+    }
+   }
+  },
+  {
+   "id": "nl-beat-iliassopdebeat-story-newpost",
+   "post": "nl-beat-iliassopdebeat",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: the man behind METEN & WEGEN"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "nl-beat-iliassopdebeat-story-vote",
+   "post": "nl-beat-iliassopdebeat",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-16/nl-beat-iliassopdebeat/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: which beat wins? 1 D2, 2 METEN & WEGEN"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
