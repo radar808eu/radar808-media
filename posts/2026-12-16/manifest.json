@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb38cb7ccd9377999b44"
   },
   {
    "id": "uk-radar-finessekid-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇬🇧 — Finessekid\n\nSouth London's Finessekid dropped CRASHIN' OUT on 4 December: 10 tracks, about 20 minutes, AJ Tracey and TR Gobrazy on the guest list. One week later, two of its songs are new on the Official UK Rap Chart (11–17 Dec): \"G6\" at #14 and \"Recognize\" at #28. That's two of the chart's eight new entries.\n\nNot bad for someone who surfaced in 2024 through viral snippets and cyphers, then put out his debut EP in July 2025.\n\n🎧 Track: G6 – Finessekid, TR Gobrazy\n\nWhich one lasts longer on the chart? Comment 1 for G6, 2 for Recognize. And who's next? Drop a name.\n\nData: Official UK Rap Chart, 11–17 December 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #SouthLondon #Finessekid #CrashinOut",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb63807eb274112a5a58"
   },
   {
    "id": "uk-radar-finessekid-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇬🇧 — Finessekid\n\nSouth London's Finessekid dropped CRASHIN' OUT on 4 December: 10 tracks, about 20 minutes, AJ Tracey and TR Gobrazy on the guest list. One week later, two of its songs are new on the Official UK Rap Chart (11–17 Dec): \"G6\" at #14 and \"Recognize\" at #28. That's two of the chart's eight new entries.\n\nNot bad for someone who surfaced in 2024 through viral snippets and cyphers, then put out his debut EP in July 2025.\n\n🎧 Track: G6 – Finessekid, TR Gobrazy\n\nWhich one lasts longer on the chart? Comment 1 for G6, 2 for Recognize. And who's next? Drop a name.\n\nData: Official UK Rap Chart, 11–17 December 2026\n\n#RADAR808 #TheRadar #UKRap #UKUnderground #SouthLondon #Finessekid #CrashinOut",
@@ -149,7 +151,8 @@
       "title": "Finessekid: one drop, two new entries on the UK Rap Chart"
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb64d284ad0ae0b94cfa"
   },
   {
    "id": "uk-radar-finessekid-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb64807eb274112a5a68"
   },
   {
    "id": "uk-radar-finessekid-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb65807eb274112a5a70"
   },
   {
    "id": "nl-beat-iliassopdebeat-ig",
@@ -214,7 +219,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "BEHIND THE BEAT 🇳🇱 — IliassOpDeBeat\n\nHe started making beats at 12, in an internet café in Morocco. Today his name sits right next to the rapper's: \"METEN & WEGEN\" by Mula feat. IliassOpDeBeat, produced with NickNamez, peaked at #10 on Spotify Netherlands' daily chart and was still there on day 66 (#64, 13 Dec).\n\nIt's not their first one, either: \"D2\" with Mula B goes back to 2018. And in June his own night at Simplon sold out. Yes, a producer's night.\n\n🎧 Track: METEN & WEGEN – Mula, IliassOpDeBeat\n\nWhich beat wins? Comment 1 for D2, 2 for METEN & WEGEN.\n\nData: Spotify Daily Netherlands, 13 December 2026 (via kworb)\n\n#RADAR808 #BehindTheBeat #DutchRap #NederHop #Producer #IliassOpDeBeat #Mula",
@@ -266,7 +271,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb6647f497f3275a7b94"
   },
   {
    "id": "nl-beat-iliassopdebeat-tt",
@@ -275,7 +281,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "BEHIND THE BEAT 🇳🇱 — IliassOpDeBeat\n\nHe started making beats at 12, in an internet café in Morocco. Today his name sits right next to the rapper's: \"METEN & WEGEN\" by Mula feat. IliassOpDeBeat, produced with NickNamez, peaked at #10 on Spotify Netherlands' daily chart and was still there on day 66 (#64, 13 Dec).\n\nIt's not their first one, either: \"D2\" with Mula B goes back to 2018. And in June his own night at Simplon sold out. Yes, a producer's night.\n\n🎧 Track: METEN & WEGEN – Mula, IliassOpDeBeat\n\nWhich beat wins? Comment 1 for D2, 2 for METEN & WEGEN.\n\nData: Spotify Daily Netherlands, 13 December 2026 (via kworb)\n\n#RADAR808 #BehindTheBeat #DutchRap #NederHop #Producer #IliassOpDeBeat #Mula",
@@ -326,7 +332,8 @@
       "title": "The producer behind Mula's METEN & WEGEN: IliassOpDeBeat"
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb66807eb274112a5a80"
   },
   {
    "id": "nl-beat-iliassopdebeat-story-newpost",
@@ -335,7 +342,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -354,7 +361,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb67c94a0731bfa07ad3"
   },
   {
    "id": "nl-beat-iliassopdebeat-story-vote",
@@ -363,7 +371,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -382,7 +390,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b21bb68807eb274112a5a81"
   }
  ]
 }
