@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-17",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: The Radar Finland 18:00, Viral Check Germany 21:00"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fi-radar-louna0nline-ig",
+   "post": "fi-radar-louna0nline",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇫🇮 — louna0nline\n\nSeven nominations at the Emmas, Finland's music awards: more than any other act this year, and she doesn't have a label. Louna Kukkonen, 24, mixes rap, alternative pop and electronic music, and put out her first song in November 2024.\n\nIn March 2026 came \"m0ti0n\": No.1 on Finland's official singles chart, the first self-released song by a Finnish female artist to get there. Debut album \"starseed\" followed on 30 October, with keiju and Paperi T as guests. The Emma Gala is on 6 March 2027.\n\n🎧 Track: m0ti0n – louna0nline\n\nWhich one wins? Comment 1 for m0ti0n, 2 for oikees (feat. keiju). And who's next? Drop a name.\n\n#RADAR808 #TheRadar #FinnishRap #SuomiRap #Finland #louna0nline #starseed",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Finland cover: louna0nline, 7 Emma nominations, no label"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is louna0nline: Louna Kukkonen, 24, Finland, rap, alternative pop and electronic, producer Onni Tuominen, self-released"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: sori bby in 2024, the WEB EP in 2025, m0ti0n No.1 in Finland, the album starseed, 7 Emma nominations"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: m0ti0n, No.1 in Finland in week 18, 2026, first self-released chart-topper by a Finnish female artist"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/IG_05.jpg",
+       "metadata": {
+        "altText": "Why she's on the radar, and a vote: comment 1 for m0ti0n, 2 for oikees"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fi-radar-louna0nline-tt",
+   "post": "fi-radar-louna0nline",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇫🇮 — louna0nline\n\nSeven nominations at the Emmas, Finland's music awards: more than any other act this year, and she doesn't have a label. Louna Kukkonen, 24, mixes rap, alternative pop and electronic music, and put out her first song in November 2024.\n\nIn March 2026 came \"m0ti0n\": No.1 on Finland's official singles chart, the first self-released song by a Finnish female artist to get there. Debut album \"starseed\" followed on 30 October, with keiju and Paperi T as guests. The Emma Gala is on 6 March 2027.\n\n🎧 Track: m0ti0n – louna0nline\n\nWhich one wins? Comment 1 for m0ti0n, 2 for oikees (feat. keiju). And who's next? Drop a name.\n\n#RADAR808 #TheRadar #FinnishRap #SuomiRap #Finland #louna0nline #starseed",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Finland cover: louna0nline, 7 Emma nominations, no label"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is louna0nline: Louna Kukkonen, 24, Finland, rap, alternative pop and electronic, producer Onni Tuominen, self-released"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: sori bby in 2024, the WEB EP in 2025, m0ti0n No.1 in Finland, the album starseed, 7 Emma nominations"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: m0ti0n, No.1 in Finland in week 18, 2026, first self-released chart-topper by a Finnish female artist"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/TT_05.jpg",
+       "metadata": {
+        "altText": "Why she's on the radar, and a vote: comment 1 for m0ti0n, 2 for oikees"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "louna0nline: no label, 7 Emma nominations"
+     }
+    }
+   }
+  },
+  {
+   "id": "fi-radar-louna0nline-story-newpost",
+   "post": "fi-radar-louna0nline",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: louna0nline, no label, 7 nominations"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fi-radar-louna0nline-story-vote",
+   "post": "fi-radar-louna0nline",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/fi-radar-louna0nline/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: which louna0nline? 1 m0ti0n, 2 oikees"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-skyline-ig",
+   "post": "de-viral-skyline",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "VIRAL CHECK 🇩🇪 — Skyline\n\nOut since 22 May, best new entry on Germany's TikTok Hot 50 in December. \"Skyline\" by 3robi, Mensa, Frsh and SRNO landed at #12 in the KW50 chart, published on 10 December. More than six months after release. No rush.\n\n3robi is a rapper from Amsterdam whose biggest hit at home is still \"Cartier\" (#5 in 2017, with Dopebwoy and Chivv). With Mensa and SRNO he had already dropped \"Sensa\" in April. Same chart: Sampagne's \"365\" holds #1 for a second week, Haftbefehl and Bazzazian jump from #45 to #10.\n\n🎧 Track: Skyline – 3robi, Mensa, Frsh, SRNO\n\nWhich one stays on? Comment 1 for Skyline, 2 for Sensa.\n\nData: TikTok DE Hot 50, KW50 2026 (via MusikWoche, 10 December 2026)\n\n#RADAR808 #ViralCheck #DutchRap #NederHop #Deutschrap #3robi #Skyline",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/IG_01.jpg",
+       "metadata": {
+        "altText": "Viral Check Germany cover: Skyline by 3robi, Mensa, Frsh and SRNO, new at 12 on the TikTok DE Hot 50, KW50"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/IG_02.jpg",
+       "metadata": {
+        "altText": "Who's behind it: 3robi, rapper from Amsterdam, Cartier number 5 in the Netherlands in 2017, Spow Business, Flex Mood with SRNO, Sensa with Mensa"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/IG_03.jpg",
+       "metadata": {
+        "altText": "TikTok DE Hot 50 KW50: 365 at 1, Tief in die Nacht 11 to 7, 1999 Pt. 6 45 to 10, Skyline new at 12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/IG_04.jpg",
+       "metadata": {
+        "altText": "The timeline: Skyline out 22 May 2026, best new entry in Germany more than six months later"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/IG_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for Skyline, 2 for Sensa"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-skyline-tt",
+   "post": "de-viral-skyline",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "VIRAL CHECK 🇩🇪 — Skyline\n\nOut since 22 May, best new entry on Germany's TikTok Hot 50 in December. \"Skyline\" by 3robi, Mensa, Frsh and SRNO landed at #12 in the KW50 chart, published on 10 December. More than six months after release. No rush.\n\n3robi is a rapper from Amsterdam whose biggest hit at home is still \"Cartier\" (#5 in 2017, with Dopebwoy and Chivv). With Mensa and SRNO he had already dropped \"Sensa\" in April. Same chart: Sampagne's \"365\" holds #1 for a second week, Haftbefehl and Bazzazian jump from #45 to #10.\n\n🎧 Track: Skyline – 3robi, Mensa, Frsh, SRNO\n\nWhich one stays on? Comment 1 for Skyline, 2 for Sensa.\n\nData: TikTok DE Hot 50, KW50 2026 (via MusikWoche, 10 December 2026)\n\n#RADAR808 #ViralCheck #DutchRap #NederHop #Deutschrap #3robi #Skyline",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/TT_01.jpg",
+       "metadata": {
+        "altText": "Viral Check Germany cover: Skyline by 3robi, Mensa, Frsh and SRNO, new at 12 on the TikTok DE Hot 50, KW50"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/TT_02.jpg",
+       "metadata": {
+        "altText": "Who's behind it: 3robi, rapper from Amsterdam, Cartier number 5 in the Netherlands in 2017, Spow Business, Flex Mood with SRNO, Sensa with Mensa"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/TT_03.jpg",
+       "metadata": {
+        "altText": "TikTok DE Hot 50 KW50: 365 at 1, Tief in die Nacht 11 to 7, 1999 Pt. 6 45 to 10, Skyline new at 12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/TT_04.jpg",
+       "metadata": {
+        "altText": "The timeline: Skyline out 22 May 2026, best new entry in Germany more than six months later"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/TT_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for Skyline, 2 for Sensa"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Skyline: out in May, new at #12 on TikTok Germany in December"
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-skyline-story-newpost",
+   "post": "de-viral-skyline",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Skyline, out in May, viral now"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-viral-skyline-story-vote",
+   "post": "de-viral-skyline",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-17/de-viral-skyline/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: which one stays on? 1 Skyline, 2 Sensa"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
