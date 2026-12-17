@@ -1,0 +1,388 @@
+{
+ "date": "2026-12-18",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: Release Friday Poland 18:00, Release Friday France 21:00"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-friday-molesta-jwpbc-ig",
+   "post": "pl-friday-molesta-jwpbc",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "RELEASE FRIDAY 🇵🇱 — Molesta Ewenement & JWP/BC\n\nTwo Warsaw crews mark 30 years, and both release on the same day. Molesta Ewenement put out XXX, a live album on Def Jam Recordings Poland: three hours recorded in Warsaw on 27 June, 33 tracks, with O.S.T.R., Tede, WWO, Otsochodzi and JWP/BC among the guests. JWP/BC answer with 96' Til Infinity, a mixtape of all-new material mixed by DJ Falcon1, with Pih, W.E.N.A., Miły ATZ and more. First single DEADSHOT is a cypher with seven guests.\n\n🎧 Track: DEADSHOT – JWP/BC\n\nWhich birthday are you going to? Comment 1 for Molesta's XXX, 2 for JWP/BC's mixtape.\n\n#RADAR808 #ReleaseFriday #PolskiRap #PolishRap #Molesta #JWPBC #Warszawa",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/IG_01.jpg",
+       "metadata": {
+        "altText": "Release Friday Poland cover: 30 years, twice. Molesta Ewenement and JWP/BC, 18.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/IG_02.jpg",
+       "metadata": {
+        "altText": "Molesta Ewenement, XXX: live album recorded in Warsaw on 27 June 2026, 3 LPs or 2 CDs, 33 tracks, Def Jam Recordings Poland"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/IG_03.jpg",
+       "metadata": {
+        "altText": "JWP/BC, 96' Til Infinity: a mixtape of all-new material, beats mostly by Szczur JWP and Siwers, mixed by DJ Falcon1"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: DEADSHOT by JWP/BC, a cypher with seven guests, produced by B4bel and Szczur JWP"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/IG_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for Molesta's XXX, 2 for JWP/BC's mixtape"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-friday-molesta-jwpbc-tt",
+   "post": "pl-friday-molesta-jwpbc",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "RELEASE FRIDAY 🇵🇱 — Molesta Ewenement & JWP/BC\n\nTwo Warsaw crews mark 30 years, and both release on the same day. Molesta Ewenement put out XXX, a live album on Def Jam Recordings Poland: three hours recorded in Warsaw on 27 June, 33 tracks, with O.S.T.R., Tede, WWO, Otsochodzi and JWP/BC among the guests. JWP/BC answer with 96' Til Infinity, a mixtape of all-new material mixed by DJ Falcon1, with Pih, W.E.N.A., Miły ATZ and more. First single DEADSHOT is a cypher with seven guests.\n\n🎧 Track: DEADSHOT – JWP/BC\n\nWhich birthday are you going to? Comment 1 for Molesta's XXX, 2 for JWP/BC's mixtape.\n\n#RADAR808 #ReleaseFriday #PolskiRap #PolishRap #Molesta #JWPBC #Warszawa",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/TT_01.jpg",
+       "metadata": {
+        "altText": "Release Friday Poland cover: 30 years, twice. Molesta Ewenement and JWP/BC, 18.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/TT_02.jpg",
+       "metadata": {
+        "altText": "Molesta Ewenement, XXX: live album recorded in Warsaw on 27 June 2026, 3 LPs or 2 CDs, 33 tracks, Def Jam Recordings Poland"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/TT_03.jpg",
+       "metadata": {
+        "altText": "JWP/BC, 96' Til Infinity: a mixtape of all-new material, beats mostly by Szczur JWP and Siwers, mixed by DJ Falcon1"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: DEADSHOT by JWP/BC, a cypher with seven guests, produced by B4bel and Szczur JWP"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/TT_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for Molesta's XXX, 2 for JWP/BC's mixtape"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Two Warsaw rap crews, 30 years each, one release day"
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-friday-molesta-jwpbc-story-newpost",
+   "post": "pl-friday-molesta-jwpbc",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Release Friday Poland, 30 years, twice"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "pl-friday-molesta-jwpbc-story-vote",
+   "post": "pl-friday-molesta-jwpbc",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/pl-friday-molesta-jwpbc/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: which 30th birthday? 1 Molesta Ewenement XXX, 2 JWP/BC 96' Til Infinity"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-isk-start-in-block-ig",
+   "post": "fr-friday-isk-start-in-block",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "RELEASE FRIDAY 🇫🇷 — ISK\n\nHis last album, Hannibal (May 2025), ran 33 tracks and 1 hour 43 minutes. Today ISK is back with Start in block, and it stops at 11. Born Kais Ben Baccar, he grew up between Montreal, Tunisia and La Ferté-sous-Jouarre, east of Paris, and got noticed with the Acharné freestyles he started at 15. Two of his singles, Le billet and Acharné 4, went gold in France in 2022.\n\n🎧 Track: Pas loupé – ISK\n\nHow long should a rap album be? Comment 1 for 33 tracks, 2 for 11.\n\n#RADAR808 #ReleaseFriday #RapFrancais #FrenchRap #ISK #StartInBlock",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/IG_01.jpg",
+       "metadata": {
+        "altText": "Release Friday France cover: ISK, Start in block, album, 11 tracks, 18.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is ISK: Kais Ben Baccar, from Montreal to La Ferté-sous-Jouarre, two gold singles, 766K monthly listeners on Spotify"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/IG_03.jpg",
+       "metadata": {
+        "altText": "From 33 tracks on Hannibal in May 2025 to 11 tracks on Start in block"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Pas loupé, single released on 27.11.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/IG_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for 33 tracks, 2 for 11 tracks"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-isk-start-in-block-tt",
+   "post": "fr-friday-isk-start-in-block",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "RELEASE FRIDAY 🇫🇷 — ISK\n\nHis last album, Hannibal (May 2025), ran 33 tracks and 1 hour 43 minutes. Today ISK is back with Start in block, and it stops at 11. Born Kais Ben Baccar, he grew up between Montreal, Tunisia and La Ferté-sous-Jouarre, east of Paris, and got noticed with the Acharné freestyles he started at 15. Two of his singles, Le billet and Acharné 4, went gold in France in 2022.\n\n🎧 Track: Pas loupé – ISK\n\nHow long should a rap album be? Comment 1 for 33 tracks, 2 for 11.\n\n#RADAR808 #ReleaseFriday #RapFrancais #FrenchRap #ISK #StartInBlock",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/TT_01.jpg",
+       "metadata": {
+        "altText": "Release Friday France cover: ISK, Start in block, album, 11 tracks, 18.12.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is ISK: Kais Ben Baccar, from Montreal to La Ferté-sous-Jouarre, two gold singles, 766K monthly listeners on Spotify"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/TT_03.jpg",
+       "metadata": {
+        "altText": "From 33 tracks on Hannibal in May 2025 to 11 tracks on Start in block"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Pas loupé, single released on 27.11.26"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/TT_05.jpg",
+       "metadata": {
+        "altText": "Why it matters, and a vote: comment 1 for 33 tracks, 2 for 11 tracks"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "ISK drops Start in block: from 33 tracks to 11"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-isk-start-in-block-story-newpost",
+   "post": "fr-friday-isk-start-in-block",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Release Friday France, ISK goes short"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-friday-isk-start-in-block-story-vote",
+   "post": "fr-friday-isk-start-in-block",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-18/fr-friday-isk-start-in-block/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote: how long is an album? 1 for 33 tracks, 2 for 11 tracks"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
