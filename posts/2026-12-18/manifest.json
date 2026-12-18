@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d293eccca857c05dfc"
   },
   {
    "id": "pl-friday-molesta-jwpbc-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "RELEASE FRIDAY 🇵🇱 — Molesta Ewenement & JWP/BC\n\nTwo Warsaw crews mark 30 years, and both release on the same day. Molesta Ewenement put out XXX, a live album on Def Jam Recordings Poland: three hours recorded in Warsaw on 27 June, 33 tracks, with O.S.T.R., Tede, WWO, Otsochodzi and JWP/BC among the guests. JWP/BC answer with 96' Til Infinity, a mixtape of all-new material mixed by DJ Falcon1, with Pih, W.E.N.A., Miły ATZ and more. First single DEADSHOT is a cypher with seven guests.\n\n🎧 Track: DEADSHOT – JWP/BC\n\nWhich birthday are you going to? Comment 1 for Molesta's XXX, 2 for JWP/BC's mixtape.\n\n#RADAR808 #ReleaseFriday #PolskiRap #PolishRap #Molesta #JWPBC #Warszawa",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d3081fd37b14b03491"
   },
   {
    "id": "pl-friday-molesta-jwpbc-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "RELEASE FRIDAY 🇵🇱 — Molesta Ewenement & JWP/BC\n\nTwo Warsaw crews mark 30 years, and both release on the same day. Molesta Ewenement put out XXX, a live album on Def Jam Recordings Poland: three hours recorded in Warsaw on 27 June, 33 tracks, with O.S.T.R., Tede, WWO, Otsochodzi and JWP/BC among the guests. JWP/BC answer with 96' Til Infinity, a mixtape of all-new material mixed by DJ Falcon1, with Pih, W.E.N.A., Miły ATZ and more. First single DEADSHOT is a cypher with seven guests.\n\n🎧 Track: DEADSHOT – JWP/BC\n\nWhich birthday are you going to? Comment 1 for Molesta's XXX, 2 for JWP/BC's mixtape.\n\n#RADAR808 #ReleaseFriday #PolskiRap #PolishRap #Molesta #JWPBC #Warszawa",
@@ -149,7 +151,8 @@
       "title": "Two Warsaw rap crews, 30 years each, one release day"
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d493eccca857c05e0c"
   },
   {
    "id": "pl-friday-molesta-jwpbc-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d453ff05cb290f6ac3"
   },
   {
    "id": "pl-friday-molesta-jwpbc-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d587fe2d6a4477dce2"
   },
   {
    "id": "fr-friday-isk-start-in-block-ig",
@@ -214,7 +219,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "RELEASE FRIDAY 🇫🇷 — ISK\n\nHis last album, Hannibal (May 2025), ran 33 tracks and 1 hour 43 minutes. Today ISK is back with Start in block, and it stops at 11. Born Kais Ben Baccar, he grew up between Montreal, Tunisia and La Ferté-sous-Jouarre, east of Paris, and got noticed with the Acharné freestyles he started at 15. Two of his singles, Le billet and Acharné 4, went gold in France in 2022.\n\n🎧 Track: Pas loupé – ISK\n\nHow long should a rap album be? Comment 1 for 33 tracks, 2 for 11.\n\n#RADAR808 #ReleaseFriday #RapFrancais #FrenchRap #ISK #StartInBlock",
@@ -266,7 +271,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d54242b7afb638585c"
   },
   {
    "id": "fr-friday-isk-start-in-block-tt",
@@ -275,7 +281,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "RELEASE FRIDAY 🇫🇷 — ISK\n\nHis last album, Hannibal (May 2025), ran 33 tracks and 1 hour 43 minutes. Today ISK is back with Start in block, and it stops at 11. Born Kais Ben Baccar, he grew up between Montreal, Tunisia and La Ferté-sous-Jouarre, east of Paris, and got noticed with the Acharné freestyles he started at 15. Two of his singles, Le billet and Acharné 4, went gold in France in 2022.\n\n🎧 Track: Pas loupé – ISK\n\nHow long should a rap album be? Comment 1 for 33 tracks, 2 for 11.\n\n#RADAR808 #ReleaseFriday #RapFrancais #FrenchRap #ISK #StartInBlock",
@@ -326,7 +332,8 @@
       "title": "ISK drops Start in block: from 33 tracks to 11"
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d693eccca857c05e18"
   },
   {
    "id": "fr-friday-isk-start-in-block-story-newpost",
@@ -335,7 +342,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -354,7 +361,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d787fe2d6a4477df78"
   },
   {
    "id": "fr-friday-isk-start-in-block-story-vote",
@@ -363,7 +371,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -382,7 +390,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b24e8d74242b7afb63858ec"
   }
  ]
 }
