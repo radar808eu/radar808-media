@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "eu-euro10-wk51-ig",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "13:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "EURO 10 🇪🇺 — Week 51\n\nShiva holds #1 in Italy for a second week with \"Acqua Santa\" (100 points), and he's also on #2: Sfera Ebbasta's \"Victory Lap\" with Geolier, tied with L2B's \"Dedans\" (#2 in France, 99). France takes 6 of the top 10, two of them by Tiakola. Season 25's \"SHOTTA'S.\" is the only song in two of our countries (UK #48, Germany #57, 97 points), and Sampagne's \"365\" holds #5 in Germany, right behind four Christmas classics.\n\n🎧 Track: Acqua Santa – Shiva\n\nNext week's #1: Shiva or L2B? Comment 1 or 2.\n\nData: FIMI wk 51 (11–17 Dec 2026), Offizielle Deutsche Charts (chart of 18 Dec 2026), SNEP Top Singles wk 50 (latest available), Official Singles Chart UK (chart of 11 Dec 2026). European rap only, 101 points minus chart position.\n\n#RADAR808 #Euro10 #EuropeanRap #RapItaliano #RapFrançais #Deutschrap #UKRap #Shiva",
@@ -61,7 +61,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b263a4126775268ff37a0ee"
   },
   {
    "id": "eu-euro10-wk51-tt",
@@ -70,7 +71,7 @@
    "network": "tiktok",
    "time": "13:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "EURO 10 🇪🇺 — Week 51\n\nShiva holds #1 in Italy for a second week with \"Acqua Santa\" (100 points), and he's also on #2: Sfera Ebbasta's \"Victory Lap\" with Geolier, tied with L2B's \"Dedans\" (#2 in France, 99). France takes 6 of the top 10, two of them by Tiakola. Season 25's \"SHOTTA'S.\" is the only song in two of our countries (UK #48, Germany #57, 97 points), and Sampagne's \"365\" holds #5 in Germany, right behind four Christmas classics.\n\n🎧 Track: Acqua Santa – Shiva\n\nNext week's #1: Shiva or L2B? Comment 1 or 2.\n\nData: FIMI wk 51 (11–17 Dec 2026), Offizielle Deutsche Charts (chart of 18 Dec 2026), SNEP Top Singles wk 50 (latest available), Official Singles Chart UK (chart of 11 Dec 2026). European rap only, 101 points minus chart position.\n\n#RADAR808 #Euro10 #EuropeanRap #RapItaliano #RapFrançais #Deutschrap #UKRap #Shiva",
@@ -121,7 +122,8 @@
       "title": "Euro 10 week 51: Shiva holds #1, France takes 6 of the top 10"
      }
     }
-   }
+   },
+   "buffer_id": "6b263a52a35e6e409dac9d6e"
   },
   {
    "id": "eu-euro10-wk51-story-newpost",
@@ -130,7 +132,7 @@
    "network": "instagram",
    "time": "13:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -149,7 +151,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b263a52d0c4ec9f2a46dec7"
   },
   {
    "id": "eu-euro10-wk51-story-vote",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "15:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b263a5326775268ff37a6b8"
   }
  ]
 }
