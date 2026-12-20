@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-21",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: The Radar Spain at 18:00, mvrk"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-mvrk-ig",
+   "post": "es-radar-mvrk",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇪🇸 — mvrk\n\n22 years old, from Vallecas in Madrid, and now at the top of Spotify Spain. \"PBR ELBAIFO\", his release with Quevedo, landed on 11 December: two songs, and they took No.1 and No.2 on Spotify's Top 50 Spain. His first time at the top. They also hit No.3 and No.6 on Spotify's global Top Songs Debut chart.\n\nPBR is Please Behave Radio, mvrk's own creative world; El Baifo is Quevedo's. Production by Nadddot, Nake and Saint Lowe, with Garabatto on \"Otro Hotel\".\n\n🎧 Track: Otro Hotel – mvrk, Quevedo\n\nWhich one wins? Comment 1 for Otro Hotel, 2 for YES. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapEspañol #TrapEspañol #Spain #mvrk #Quevedo #PBRELBAIFO",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Spain cover: mvrk from Vallecas, first No.1 on Spotify Spain with Quevedo"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is mvrk: from Vallecas, Madrid, 22, creator of Please Behave Radio, sold out Movistar Arena, new release PBR ELBAIFO with Quevedo"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: preview at PBR Live on 13 November, launch night 10 December, PBR ELBAIFO out 11 December, No.1 and No.2 on Spotify Top 50 Spain, No.3 and No.6 on the global Top Songs Debut chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Otro Hotel is No.1 on Spotify Top 50 Spain, YES is No.2; produced by Nadddot, Nake and Saint Lowe with Garabatto"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: first No.1, two songs in the top two spots, PBR meets El Baifo. Comment 1 for Otro Hotel, 2 for YES"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-mvrk-tt",
+   "post": "es-radar-mvrk",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇪🇸 — mvrk\n\n22 years old, from Vallecas in Madrid, and now at the top of Spotify Spain. \"PBR ELBAIFO\", his release with Quevedo, landed on 11 December: two songs, and they took No.1 and No.2 on Spotify's Top 50 Spain. His first time at the top. They also hit No.3 and No.6 on Spotify's global Top Songs Debut chart.\n\nPBR is Please Behave Radio, mvrk's own creative world; El Baifo is Quevedo's. Production by Nadddot, Nake and Saint Lowe, with Garabatto on \"Otro Hotel\".\n\n🎧 Track: Otro Hotel – mvrk, Quevedo\n\nWhich one wins? Comment 1 for Otro Hotel, 2 for YES. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapEspañol #TrapEspañol #Spain #mvrk #Quevedo #PBRELBAIFO",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Spain cover: mvrk from Vallecas, first No.1 on Spotify Spain with Quevedo"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is mvrk: from Vallecas, Madrid, 22, creator of Please Behave Radio, sold out Movistar Arena, new release PBR ELBAIFO with Quevedo"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: preview at PBR Live on 13 November, launch night 10 December, PBR ELBAIFO out 11 December, No.1 and No.2 on Spotify Top 50 Spain, No.3 and No.6 on the global Top Songs Debut chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Otro Hotel is No.1 on Spotify Top 50 Spain, YES is No.2; produced by Nadddot, Nake and Saint Lowe with Garabatto"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: first No.1, two songs in the top two spots, PBR meets El Baifo. Comment 1 for Otro Hotel, 2 for YES"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "mvrk's first No.1 on Spotify Spain, with Quevedo"
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-mvrk-story-newpost",
+   "post": "es-radar-mvrk",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: first No.1 for mvrk, The Radar Spain"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-mvrk-story-vote",
+   "post": "es-radar-mvrk",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-21/es-radar-mvrk/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: Otro Hotel or YES by mvrk and Quevedo, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
