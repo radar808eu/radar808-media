@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b28dd4a0a2e7b2b42cc3bfc"
   },
   {
    "id": "es-radar-mvrk-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇪🇸 — mvrk\n\n22 years old, from Vallecas in Madrid, and now at the top of Spotify Spain. \"PBR ELBAIFO\", his release with Quevedo, landed on 11 December: two songs, and they took No.1 and No.2 on Spotify's Top 50 Spain. His first time at the top. They also hit No.3 and No.6 on Spotify's global Top Songs Debut chart.\n\nPBR is Please Behave Radio, mvrk's own creative world; El Baifo is Quevedo's. Production by Nadddot, Nake and Saint Lowe, with Garabatto on \"Otro Hotel\".\n\n🎧 Track: Otro Hotel – mvrk, Quevedo\n\nWhich one wins? Comment 1 for Otro Hotel, 2 for YES. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapEspañol #TrapEspañol #Spain #mvrk #Quevedo #PBRELBAIFO",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b28dd62f2c012c1b7b50b46"
   },
   {
    "id": "es-radar-mvrk-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇪🇸 — mvrk\n\n22 years old, from Vallecas in Madrid, and now at the top of Spotify Spain. \"PBR ELBAIFO\", his release with Quevedo, landed on 11 December: two songs, and they took No.1 and No.2 on Spotify's Top 50 Spain. His first time at the top. They also hit No.3 and No.6 on Spotify's global Top Songs Debut chart.\n\nPBR is Please Behave Radio, mvrk's own creative world; El Baifo is Quevedo's. Production by Nadddot, Nake and Saint Lowe, with Garabatto on \"Otro Hotel\".\n\n🎧 Track: Otro Hotel – mvrk, Quevedo\n\nWhich one wins? Comment 1 for Otro Hotel, 2 for YES. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapEspañol #TrapEspañol #Spain #mvrk #Quevedo #PBRELBAIFO",
@@ -149,7 +151,8 @@
       "title": "mvrk's first No.1 on Spotify Spain, with Quevedo"
      }
     }
-   }
+   },
+   "buffer_id": "6b28dd630a2e7b2b42cc44ee"
   },
   {
    "id": "es-radar-mvrk-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b28dd641ade8fa540f66d6e"
   },
   {
    "id": "es-radar-mvrk-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b28dd64f2c012c1b7b50d66"
   }
  ]
 }
