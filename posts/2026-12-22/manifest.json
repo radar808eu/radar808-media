@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-22",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: The Radar UK at 18:00 with Tkandz, The Radar Italy at 21:00 with Don Pero"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-tkandz-ig",
+   "post": "uk-radar-tkandz",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇬🇧 — Tkandz\n\nBorn in Lagos, raised in Essex, self-taught on BandLab at 15. In 2025 \"Now Or Never\" with Cxsper took @tkandz_ to No.28 on the UK Official Singles Chart and into the official top 10 in Germany, Austria and Switzerland. Lil Baby jumped on \"Now Or Never II\" in February, the debut EP \"Prodigy\" followed in May.\n\nNow \"NOT DONE YET\" (out 11 December, prod. Kendox) is new at No.14 on the Official UK Rap Chart for 18–24 December. Not bad for a guy who once named a single \"One Hit Wonder\".\n\n🎧 Track: NOT DONE YET – Tkandz\n\nNow Or Never or Not Done Yet? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #UKRap #UKHipHop #Tkandz #NotDoneYet #NowOrNever",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar UK cover: Tkandz, new at No.14 on the Official UK Rap Chart",
+        "userTags": [
+         {
+          "handle": "tkandz_",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Tkandz: born in Lagos 2006, Essex, self-taught producer, Now Or Never"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: No Sleep 2022, Now Or Never UK peak 28 and top 10 in DE AT CH, Now Or Never II, Prodigy EP, Not Done Yet"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Not Done Yet new at No.14, Official UK Rap Chart 18-24 December 2026",
+        "userTags": [
+         {
+          "handle": "tkandz_",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and comment 1 or 2: Now Or Never or Not Done Yet"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-tkandz-tt",
+   "post": "uk-radar-tkandz",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇬🇧 — Tkandz\n\nBorn in Lagos, raised in Essex, self-taught on BandLab at 15. In 2025 \"Now Or Never\" with Cxsper took @kandzfr to No.28 on the UK Official Singles Chart and into the official top 10 in Germany, Austria and Switzerland. Lil Baby jumped on \"Now Or Never II\" in February, the debut EP \"Prodigy\" followed in May.\n\nNow \"NOT DONE YET\" (out 11 December, prod. Kendox) is new at No.14 on the Official UK Rap Chart for 18–24 December. Not bad for a guy who once named a single \"One Hit Wonder\".\n\n🎧 Track: NOT DONE YET – Tkandz\n\nNow Or Never or Not Done Yet? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #UKRap #UKHipHop #Tkandz #NotDoneYet #NowOrNever",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar UK cover: Tkandz, new at No.14 on the Official UK Rap Chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Tkandz: born in Lagos 2006, Essex, self-taught producer, Now Or Never"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: No Sleep 2022, Now Or Never UK peak 28 and top 10 in DE AT CH, Now Or Never II, Prodigy EP, Not Done Yet"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Not Done Yet new at No.14, Official UK Rap Chart 18-24 December 2026"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and comment 1 or 2: Now Or Never or Not Done Yet"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Tkandz is not done yet: new No.14 on the UK Rap Chart"
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-tkandz-story-newpost",
+   "post": "uk-radar-tkandz",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Tkandz is not done yet, The Radar UK"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-radar-tkandz-story-vote",
+   "post": "uk-radar-tkandz",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/uk-radar-tkandz/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: Now Or Never or Not Done Yet by Tkandz, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-don-pero-ig",
+   "post": "it-radar-don-pero",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇮🇹 — Don Pero\n\nGiampier Francesco Lateano, born in 2000, raised in Siracusa. \"Baby Mama\" (2022, prod. Achille G) went platinum in Italy and has spent 792 days on Spotify Italy's daily chart.\n\nHis new single \"ME LO MERITO\", out 4 December, peaked at No.16 on Spotify Italy's daily chart and sits at No.29 on the weekly chart (week to 17 December), in a top 50 packed with Sfera Ebbasta, Night Skinny and Christmas classics. A trap song about sacrifice and the dignity of work.\n\n🎧 Track: ME LO MERITO – Don Pero\n\nBaby Mama or Me lo merito? Comment 1 or 2. Who's next from the South? Drop a name.\n\n#RADAR808 #TheRadar #RapItaliano #TrapItaliana #Sicilia #DonPero #MeLoMerito",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Italy cover: Don Pero from Siracusa, Me lo merito in Spotify Italy's top 20"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Don Pero: Giampier Francesco Lateano, Siracusa, born 2000, Baby Mama platinum"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: Baby Mama 2022, platinum 2023, 792 days on Spotify Italy daily, Me lo merito peak 16, weekly 29"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Me lo merito, peak No.16 on Spotify Italy daily chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and comment 1 or 2: Baby Mama or Me lo merito"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-don-pero-tt",
+   "post": "it-radar-don-pero",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇮🇹 — Don Pero\n\nGiampier Francesco Lateano, born in 2000, raised in Siracusa. \"Baby Mama\" (2022, prod. Achille G) went platinum in Italy and has spent 792 days on Spotify Italy's daily chart.\n\nHis new single \"ME LO MERITO\", out 4 December, peaked at No.16 on Spotify Italy's daily chart and sits at No.29 on the weekly chart (week to 17 December), in a top 50 packed with Sfera Ebbasta, Night Skinny and Christmas classics. A trap song about sacrifice and the dignity of work.\n\n🎧 Track: ME LO MERITO – Don Pero\n\nBaby Mama or Me lo merito? Comment 1 or 2. Who's next from the South? Drop a name.\n\n#RADAR808 #TheRadar #RapItaliano #TrapItaliana #Sicilia #DonPero #MeLoMerito",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Italy cover: Don Pero from Siracusa, Me lo merito in Spotify Italy's top 20"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Don Pero: Giampier Francesco Lateano, Siracusa, born 2000, Baby Mama platinum"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: Baby Mama 2022, platinum 2023, 792 days on Spotify Italy daily, Me lo merito peak 16, weekly 29"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Me lo merito, peak No.16 on Spotify Italy daily chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar, and comment 1 or 2: Baby Mama or Me lo merito"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Don Pero: from Siracusa to Spotify Italy's top 20"
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-don-pero-story-newpost",
+   "post": "it-radar-don-pero",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Don Pero from Siracusa, The Radar Italy"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-don-pero-story-vote",
+   "post": "it-radar-don-pero",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-22/it-radar-don-pero/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: Baby Mama or Me lo merito by Don Pero, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
