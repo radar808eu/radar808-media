@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-23",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: The Radar Germany at 18:00 with Lacazette and Juju, The Radar France at 21:00 with Djaksparo"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lacazette-ig",
+   "post": "de-radar-lacazette",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇩🇪 — Lacazette\n\nBerlin-Steglitz, Greek roots, a thing for three-letter titles. @lac4ze1te's debut album LID entered the German albums chart at No.5 in January 2025, and CDY with Jazeek gave him his first No.1 single in March 2026.\n\nNow HER with Juju (out 18 December) is No.1 on YouTube's music trends in Germany and peaked at No.9 on Spotify Germany's daily chart, in a top 25 full of Christmas songs. It's the first single from LOV, an album with female features only.\n\n🎧 Track: HER – LACAZETTE, Juju\n\nCDY or HER? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Lacazette #Juju #HER",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Germany cover: Lacazette, new single HER with Juju, number one on YouTube music trends in Germany",
+        "userTags": [
+         {
+          "handle": "lac4ze1te",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Lacazette: Berlin-Steglitz, Greek roots, debut album LID at number 5, second album F20"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: H&K, LID, CDY with Jazeek number one, HER with Juju"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: HER by Lacazette and Juju, out 18.12.26, peak 9 on Spotify Germany daily",
+        "userTags": [
+         {
+          "handle": "lac4ze1te",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: LOV, an album with female features only. CDY or HER, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lacazette-tt",
+   "post": "de-radar-lacazette",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇩🇪 — Lacazette\n\nBerlin-Steglitz, Greek roots, a thing for three-letter titles. @lac4ze1te's debut album LID entered the German albums chart at No.5 in January 2025, and CDY with Jazeek gave him his first No.1 single in March 2026.\n\nNow HER with Juju (out 18 December) is No.1 on YouTube's music trends in Germany and peaked at No.9 on Spotify Germany's daily chart, in a top 25 full of Christmas songs. It's the first single from LOV, an album with female features only.\n\n🎧 Track: HER – LACAZETTE, Juju\n\nCDY or HER? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Lacazette #Juju #HER",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Germany cover: Lacazette, new single HER with Juju, number one on YouTube music trends in Germany"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Lacazette: Berlin-Steglitz, Greek roots, debut album LID at number 5, second album F20"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: H&K, LID, CDY with Jazeek number one, HER with Juju"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: HER by Lacazette and Juju, out 18.12.26, peak 9 on Spotify Germany daily"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: LOV, an album with female features only. CDY or HER, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Lacazette x Juju: HER is No.1 on YouTube music trends in Germany"
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lacazette-story-newpost",
+   "post": "de-radar-lacazette",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: HER went straight to number one on YouTube, The Radar Germany"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lacazette-story-vote",
+   "post": "de-radar-lacazette",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/de-radar-lacazette/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: CDY or HER by Lacazette, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-radar-djaksparo-ig",
+   "post": "fr-radar-djaksparo",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇫🇷 — Djaksparo\n\nPangor (Swalalala) was the breakout in April: three versions of it made Spotify France's chart. Seven months later Djaksparo has Gambi on Scuba, out 18 November on Black Pearl Records, with a Planète Rap exclusive on Skyrock the same day.\n\nScuba is No.40 on Spotify France's weekly chart (week of 17 December, 862K streams) and No.23 on the daily chart of 20 December, peak No.22 after 26 days. The follow-up, Shake It with BabyDaiz, is already out.\n\n🎧 Track: Scuba – Djaksparo, Gambi\n\nPangor or Scuba? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapFR #RapFrançais #Djaksparo #Gambi #Scuba",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar France cover: Djaksparo, Scuba featuring Gambi in Spotify France's top 25"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Djaksparo: first drop IYOH, breakout Pangor (Swalalala), Planète Rap guest, Black Pearl Records"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: Pangor, Scuba featuring Gambi, Shake It with BabyDaiz, number 23 on Spotify France"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Scuba by Djaksparo featuring Gambi, number 40 on Spotify France weekly, 862K streams"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: from Pangor to a Gambi feature in seven months. Pangor or Scuba, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-radar-djaksparo-tt",
+   "post": "fr-radar-djaksparo",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇫🇷 — Djaksparo\n\nPangor (Swalalala) was the breakout in April: three versions of it made Spotify France's chart. Seven months later Djaksparo has Gambi on Scuba, out 18 November on Black Pearl Records, with a Planète Rap exclusive on Skyrock the same day.\n\nScuba is No.40 on Spotify France's weekly chart (week of 17 December, 862K streams) and No.23 on the daily chart of 20 December, peak No.22 after 26 days. The follow-up, Shake It with BabyDaiz, is already out.\n\n🎧 Track: Scuba – Djaksparo, Gambi\n\nPangor or Scuba? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapFR #RapFrançais #Djaksparo #Gambi #Scuba",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar France cover: Djaksparo, Scuba featuring Gambi in Spotify France's top 25"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Djaksparo: first drop IYOH, breakout Pangor (Swalalala), Planète Rap guest, Black Pearl Records"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: Pangor, Scuba featuring Gambi, Shake It with BabyDaiz, number 23 on Spotify France"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Scuba by Djaksparo featuring Gambi, number 40 on Spotify France weekly, 862K streams"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: from Pangor to a Gambi feature in seven months. Pangor or Scuba, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Djaksparo ft. Gambi: Scuba holds a top 25 spot on Spotify France"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-radar-djaksparo-story-newpost",
+   "post": "fr-radar-djaksparo",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Djaksparo dives into the top 25, The Radar France"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-radar-djaksparo-story-vote",
+   "post": "fr-radar-djaksparo",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-23/fr-radar-djaksparo/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: Pangor or Scuba by Djaksparo, in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
