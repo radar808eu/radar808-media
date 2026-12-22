@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2ed663db521ce1334a97"
   },
   {
    "id": "uk-radar-tkandz-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇬🇧 — Tkandz\n\nBorn in Lagos, raised in Essex, self-taught on BandLab at 15. In 2025 \"Now Or Never\" with Cxsper took @tkandz_ to No.28 on the UK Official Singles Chart and into the official top 10 in Germany, Austria and Switzerland. Lil Baby jumped on \"Now Or Never II\" in February, the debut EP \"Prodigy\" followed in May.\n\nNow \"NOT DONE YET\" (out 11 December, prod. Kendox) is new at No.14 on the Official UK Rap Chart for 18–24 December. Not bad for a guy who once named a single \"One Hit Wonder\".\n\n🎧 Track: NOT DONE YET – Tkandz\n\nNow Or Never or Not Done Yet? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #UKRap #UKHipHop #Tkandz #NotDoneYet #NowOrNever",
@@ -103,7 +104,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2ed78ce2727aa1317099"
   },
   {
    "id": "uk-radar-tkandz-tt",
@@ -112,7 +114,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇬🇧 — Tkandz\n\nBorn in Lagos, raised in Essex, self-taught on BandLab at 15. In 2025 \"Now Or Never\" with Cxsper took @kandzfr to No.28 on the UK Official Singles Chart and into the official top 10 in Germany, Austria and Switzerland. Lil Baby jumped on \"Now Or Never II\" in February, the debut EP \"Prodigy\" followed in May.\n\nNow \"NOT DONE YET\" (out 11 December, prod. Kendox) is new at No.14 on the Official UK Rap Chart for 18–24 December. Not bad for a guy who once named a single \"One Hit Wonder\".\n\n🎧 Track: NOT DONE YET – Tkandz\n\nNow Or Never or Not Done Yet? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #UKRap #UKHipHop #Tkandz #NotDoneYet #NowOrNever",
@@ -163,7 +165,8 @@
       "title": "Tkandz is not done yet: new No.14 on the UK Rap Chart"
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2eddb3fbd43a63c5c5f0"
   },
   {
    "id": "uk-radar-tkandz-story-newpost",
@@ -172,7 +175,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -191,7 +194,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2ede8ce2727aa1317568"
   },
   {
    "id": "uk-radar-tkandz-story-vote",
@@ -200,7 +204,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -219,7 +223,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2edfb3fbd43a63c5c5f2"
   },
   {
    "id": "it-radar-don-pero-ig",
@@ -228,7 +233,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇮🇹 — Don Pero\n\nGiampier Francesco Lateano, born in 2000, raised in Siracusa. \"Baby Mama\" (2022, prod. Achille G) went platinum in Italy and has spent 792 days on Spotify Italy's daily chart.\n\nHis new single \"ME LO MERITO\", out 4 December, peaked at No.16 on Spotify Italy's daily chart and sits at No.29 on the weekly chart (week to 17 December), in a top 50 packed with Sfera Ebbasta, Night Skinny and Christmas classics. A trap song about sacrifice and the dignity of work.\n\n🎧 Track: ME LO MERITO – Don Pero\n\nBaby Mama or Me lo merito? Comment 1 or 2. Who's next from the South? Drop a name.\n\n#RADAR808 #TheRadar #RapItaliano #TrapItaliana #Sicilia #DonPero #MeLoMerito",
@@ -280,7 +285,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2ee08ce2727aa1317586"
   },
   {
    "id": "it-radar-don-pero-tt",
@@ -289,7 +295,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇮🇹 — Don Pero\n\nGiampier Francesco Lateano, born in 2000, raised in Siracusa. \"Baby Mama\" (2022, prod. Achille G) went platinum in Italy and has spent 792 days on Spotify Italy's daily chart.\n\nHis new single \"ME LO MERITO\", out 4 December, peaked at No.16 on Spotify Italy's daily chart and sits at No.29 on the weekly chart (week to 17 December), in a top 50 packed with Sfera Ebbasta, Night Skinny and Christmas classics. A trap song about sacrifice and the dignity of work.\n\n🎧 Track: ME LO MERITO – Don Pero\n\nBaby Mama or Me lo merito? Comment 1 or 2. Who's next from the South? Drop a name.\n\n#RADAR808 #TheRadar #RapItaliano #TrapItaliana #Sicilia #DonPero #MeLoMerito",
@@ -340,7 +346,8 @@
       "title": "Don Pero: from Siracusa to Spotify Italy's top 20"
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2ee163db521ce1335119"
   },
   {
    "id": "it-radar-don-pero-story-newpost",
@@ -349,7 +356,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -368,7 +375,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2ee18ce2727aa13176f9"
   },
   {
    "id": "it-radar-don-pero-story-vote",
@@ -377,7 +385,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -396,7 +404,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2a2ee257f52dcb110e2f7d"
   }
  ]
 }
