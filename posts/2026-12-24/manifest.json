@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-24",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: Market Check Europe at 18:00, rap vs Christmas in the Spotify charts"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-rap-vs-christmas-ig",
+   "post": "eu-market-rap-vs-christmas",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "MARKET CHECK 🇪🇺 — Rap vs Christmas\n\nChristmas week, Spotify daily charts. In France there's no Christmas song in the top 12: L2B's Dedans is still #1 and Mariah Carey shows up at #13. Spain has zero Christmas songs in its top 20, and in Italy Shiva's Acqua Santa and Sfera Ebbasta's Victory Lap hold #1 and #2, ahead of Mariah at #3.\n\nThe UK? 19 of the top 20 are Christmas songs, and the highest rap song, Season 25's Shotta's., sits at #79. Germany's best rap is Sampagne's 365 at #6, Poland's is Otsochodzi & lohleq at #3.\n\n🎧 Track: Dedans – L2B\n\nRap or Christmas songs on repeat tonight? Comment 1 or 2.\n\nData: Spotify daily charts via kworb.net, 21.12.26 (Italy: 20.12.26)\n\n#RADAR808 #MarketCheck #EuroRap #RapFrancais #L2B #SpotifyCharts #Christmas",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/IG_01.jpg",
+       "metadata": {
+        "altText": "Market Check Europe cover: Rap vs Xmas, who held the line? No Christmas song in France's Spotify top 12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/IG_02.jpg",
+       "metadata": {
+        "altText": "Border check: highest rap song and first Christmas song in the Spotify daily charts of France, Spain, Italy, Poland, Germany and the UK"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/IG_03.jpg",
+       "metadata": {
+        "altText": "Bar chart: Christmas songs in the Spotify daily top 20 on 21 December: UK 19, Germany 17, Poland 15, Italy 12, France 2, Spain 0"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Dedans by L2B, number 1 on Spotify France daily on 21 December, day 46 on the chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/IG_05.jpg",
+       "metadata": {
+        "altText": "What it means, three takeaways, and the question: comment 1 for rap or 2 for Christmas songs"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-rap-vs-christmas-tt",
+   "post": "eu-market-rap-vs-christmas",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "MARKET CHECK 🇪🇺 — Rap vs Christmas\n\nChristmas week, Spotify daily charts. In France there's no Christmas song in the top 12: L2B's Dedans is still #1 and Mariah Carey shows up at #13. Spain has zero Christmas songs in its top 20, and in Italy Shiva's Acqua Santa and Sfera Ebbasta's Victory Lap hold #1 and #2, ahead of Mariah at #3.\n\nThe UK? 19 of the top 20 are Christmas songs, and the highest rap song, Season 25's Shotta's., sits at #79. Germany's best rap is Sampagne's 365 at #6, Poland's is Otsochodzi & lohleq at #3.\n\n🎧 Track: Dedans – L2B\n\nRap or Christmas songs on repeat tonight? Comment 1 or 2.\n\nData: Spotify daily charts via kworb.net, 21.12.26 (Italy: 20.12.26)\n\n#RADAR808 #MarketCheck #EuroRap #RapFrancais #L2B #SpotifyCharts #Christmas",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/TT_01.jpg",
+       "metadata": {
+        "altText": "Market Check Europe cover: Rap vs Xmas, who held the line? No Christmas song in France's Spotify top 12"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/TT_02.jpg",
+       "metadata": {
+        "altText": "Border check: highest rap song and first Christmas song in the Spotify daily charts of France, Spain, Italy, Poland, Germany and the UK"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/TT_03.jpg",
+       "metadata": {
+        "altText": "Bar chart: Christmas songs in the Spotify daily top 20 on 21 December: UK 19, Germany 17, Poland 15, Italy 12, France 2, Spain 0"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Dedans by L2B, number 1 on Spotify France daily on 21 December, day 46 on the chart"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/TT_05.jpg",
+       "metadata": {
+        "altText": "What it means, three takeaways, and the question: comment 1 for rap or 2 for Christmas songs"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Rap vs Christmas: which European charts held the line?"
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-rap-vs-christmas-story-newpost",
+   "post": "eu-market-rap-vs-christmas",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Rap vs Xmas, Market Check Europe. Swipe the feed"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "eu-market-rap-vs-christmas-story-vote",
+   "post": "eu-market-rap-vs-christmas",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-24/eu-market-rap-vs-christmas/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 for rap or 2 for Christmas songs in the comments of our latest post"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
