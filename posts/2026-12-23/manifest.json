@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2b2274a7f3c17585a9d430"
   },
   {
    "id": "de-radar-lacazette-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇩🇪 — Lacazette\n\nBerlin-Steglitz, Greek roots, a thing for three-letter titles. @lac4ze1te's debut album LID entered the German albums chart at No.5 in January 2025, and CDY with Jazeek gave him his first No.1 single in March 2026.\n\nNow HER with Juju (out 18 December) is No.1 on YouTube's music trends in Germany and peaked at No.9 on Spotify Germany's daily chart, in a top 25 full of Christmas songs. It's the first single from LOV, an album with female features only.\n\n🎧 Track: HER – LACAZETTE, Juju\n\nCDY or HER? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Lacazette #Juju #HER",
@@ -103,7 +104,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b2b2275a30292cd8339e9c4"
   },
   {
    "id": "de-radar-lacazette-tt",
@@ -112,7 +114,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇩🇪 — Lacazette\n\nBerlin-Steglitz, Greek roots, a thing for three-letter titles. @lac4ze1te's debut album LID entered the German albums chart at No.5 in January 2025, and CDY with Jazeek gave him his first No.1 single in March 2026.\n\nNow HER with Juju (out 18 December) is No.1 on YouTube's music trends in Germany and peaked at No.9 on Spotify Germany's daily chart, in a top 25 full of Christmas songs. It's the first single from LOV, an album with female features only.\n\n🎧 Track: HER – LACAZETTE, Juju\n\nCDY or HER? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Lacazette #Juju #HER",
@@ -163,7 +165,8 @@
       "title": "Lacazette x Juju: HER is No.1 on YouTube music trends in Germany"
      }
     }
-   }
+   },
+   "buffer_id": "6b2b22760e2d6912ecc12696"
   },
   {
    "id": "de-radar-lacazette-story-newpost",
@@ -172,7 +175,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -191,7 +194,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2b22910e2d6912ecc13817"
   },
   {
    "id": "de-radar-lacazette-story-vote",
@@ -200,7 +204,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -219,7 +223,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2b229226d3a0dbe555e063"
   },
   {
    "id": "fr-radar-djaksparo-ig",
@@ -228,7 +233,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇫🇷 — Djaksparo\n\nPangor (Swalalala) was the breakout in April: three versions of it made Spotify France's chart. Seven months later Djaksparo has Gambi on Scuba, out 18 November on Black Pearl Records, with a Planète Rap exclusive on Skyrock the same day.\n\nScuba is No.40 on Spotify France's weekly chart (week of 17 December, 862K streams) and No.23 on the daily chart of 20 December, peak No.22 after 26 days. The follow-up, Shake It with BabyDaiz, is already out.\n\n🎧 Track: Scuba – Djaksparo, Gambi\n\nPangor or Scuba? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapFR #RapFrançais #Djaksparo #Gambi #Scuba",
@@ -280,7 +285,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b2b2292a7f3c17585a9e7b7"
   },
   {
    "id": "fr-radar-djaksparo-tt",
@@ -289,7 +295,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇫🇷 — Djaksparo\n\nPangor (Swalalala) was the breakout in April: three versions of it made Spotify France's chart. Seven months later Djaksparo has Gambi on Scuba, out 18 November on Black Pearl Records, with a Planète Rap exclusive on Skyrock the same day.\n\nScuba is No.40 on Spotify France's weekly chart (week of 17 December, 862K streams) and No.23 on the daily chart of 20 December, peak No.22 after 26 days. The follow-up, Shake It with BabyDaiz, is already out.\n\n🎧 Track: Scuba – Djaksparo, Gambi\n\nPangor or Scuba? Comment 1 or 2. And who's next? Drop a name.\n\n#RADAR808 #TheRadar #RapFR #RapFrançais #Djaksparo #Gambi #Scuba",
@@ -340,7 +346,8 @@
       "title": "Djaksparo ft. Gambi: Scuba holds a top 25 spot on Spotify France"
      }
     }
-   }
+   },
+   "buffer_id": "6b2b2293e4cc67a486d6c401"
   },
   {
    "id": "fr-radar-djaksparo-story-newpost",
@@ -349,7 +356,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -368,7 +375,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2b2294e4cc67a486d6c403"
   },
   {
    "id": "fr-radar-djaksparo-story-vote",
@@ -377,7 +385,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -396,7 +404,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2b2294a30292cd8339f520"
   }
  ]
 }
