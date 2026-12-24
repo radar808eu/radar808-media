@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-25",
+  "status": "pending",
+  "items": [
+    {
+      "id": "lineup-story",
+      "post": "lineup",
+      "kind": "story",
+      "network": "instagram",
+      "time": "10:30",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/lineup/story_lineup.jpg",
+              "metadata": {
+                "altText": "Today on 808: 18:00 Release Friday FR, CODE NOIR by Gazo & Freeze Corleone"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-friday-gazo-freeze-code-noir-ig",
+      "post": "fr-friday-gazo-freeze-code-noir",
+      "kind": "post",
+      "network": "instagram",
+      "time": "18:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "text": "RELEASE FRIDAY 🇫🇷 — Gazo & Freeze Corleone\n\nMerry drill-mas. CODE NOIR, the first joint album from Gazo and Freeze Corleone, is out today: 10 tracks, released by MMS Corp × MLGX Prod and distributed by The Orchard France. The date dropped on the night of 26–27 November, together with the first single SELECT, produced by Flem — the same producer behind the duo's 2020 link-up DRILL FR 4. Six years later, they go full length on Christmas Day.\n\n🎧 Track: SELECT – Gazo & Freeze Corleone\n\nDRILL FR 4 or SELECT? Comment 1 or 2.\n\n#RADAR808 #ReleaseFriday #RapFR #DrillFR #Gazo #FreezeCorleone #CodeNoir",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/IG_01.jpg",
+              "metadata": {
+                "altText": "Release Friday cover: CODE NOIR by Gazo & Freeze Corleone, out today on a cassette label"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/IG_02.jpg",
+              "metadata": {
+                "altText": "The drop: joint album, 10 tracks, out 25.12.2026, MMS Corp × MLGX Prod, The Orchard France"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/IG_03.jpg",
+              "metadata": {
+                "altText": "The rollout: DRILL FR 4 in 2020, date announced 26-27.11, SELECT on 27.11, album 25.12"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/IG_04.jpg",
+              "metadata": {
+                "altText": "The track: SELECT, produced by Flem, out 27.11.26"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/IG_05.jpg",
+              "metadata": {
+                "altText": "Why it matters, and the question: DRILL FR 4 or SELECT? Comment 1 or 2"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-friday-gazo-freeze-code-noir-tt",
+      "post": "fr-friday-gazo-freeze-code-noir",
+      "kind": "post",
+      "network": "tiktok",
+      "time": "18:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc426ece6dfde5ff04a06",
+        "text": "RELEASE FRIDAY 🇫🇷 — Gazo & Freeze Corleone\n\nMerry drill-mas. CODE NOIR, the first joint album from Gazo and Freeze Corleone, is out today: 10 tracks, released by MMS Corp × MLGX Prod and distributed by The Orchard France. The date dropped on the night of 26–27 November, together with the first single SELECT, produced by Flem — the same producer behind the duo's 2020 link-up DRILL FR 4. Six years later, they go full length on Christmas Day.\n\n🎧 Track: SELECT – Gazo & Freeze Corleone\n\nDRILL FR 4 or SELECT? Comment 1 or 2.\n\n#RADAR808 #ReleaseFriday #RapFR #DrillFR #Gazo #FreezeCorleone #CodeNoir",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/TT_01.jpg",
+              "metadata": {
+                "altText": "Release Friday cover: CODE NOIR by Gazo & Freeze Corleone, out today on a cassette label"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/TT_02.jpg",
+              "metadata": {
+                "altText": "The drop: joint album, 10 tracks, out 25.12.2026, MMS Corp × MLGX Prod, The Orchard France"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/TT_03.jpg",
+              "metadata": {
+                "altText": "The rollout: DRILL FR 4 in 2020, date announced 26-27.11, SELECT on 27.11, album 25.12"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/TT_04.jpg",
+              "metadata": {
+                "altText": "The track: SELECT, produced by Flem, out 27.11.26"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/TT_05.jpg",
+              "metadata": {
+                "altText": "Why it matters, and the question: DRILL FR 4 or SELECT? Comment 1 or 2"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "tiktok": {
+            "title": "Gazo & Freeze Corleone drop CODE NOIR on Christmas Day"
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-friday-gazo-freeze-code-noir-story-newpost",
+      "post": "fr-friday-gazo-freeze-code-noir",
+      "kind": "story",
+      "network": "instagram",
+      "time": "18:10",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/story_newpost.jpg",
+              "metadata": {
+                "altText": "New post: CODE NOIR is out. Swipe the feed"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-friday-gazo-freeze-code-noir-story-vote",
+      "post": "fr-friday-gazo-freeze-code-noir",
+      "kind": "story",
+      "network": "instagram",
+      "time": "20:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-25/fr-friday-gazo-freeze-code-noir/story_vote.jpg",
+              "metadata": {
+                "altText": "Vote: 1 DRILL FR 4 or 2 SELECT, in the comments of our latest post"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    }
+  ]
+}
