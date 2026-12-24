@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2cd1c7fbf01ead73fb9c1b"
   },
   {
    "id": "eu-market-rap-vs-christmas-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "MARKET CHECK 🇪🇺 — Rap vs Christmas\n\nChristmas week, Spotify daily charts. In France there's no Christmas song in the top 12: L2B's Dedans is still #1 and Mariah Carey shows up at #13. Spain has zero Christmas songs in its top 20, and in Italy Shiva's Acqua Santa and Sfera Ebbasta's Victory Lap hold #1 and #2, ahead of Mariah at #3.\n\nThe UK? 19 of the top 20 are Christmas songs, and the highest rap song, Season 25's Shotta's., sits at #79. Germany's best rap is Sampagne's 365 at #6, Poland's is Otsochodzi & lohleq at #3.\n\n🎧 Track: Dedans – L2B\n\nRap or Christmas songs on repeat tonight? Comment 1 or 2.\n\nData: Spotify daily charts via kworb.net, 21.12.26 (Italy: 20.12.26)\n\n#RADAR808 #MarketCheck #EuroRap #RapFrancais #L2B #SpotifyCharts #Christmas",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b2cd1c8b187c1e57ca90097"
   },
   {
    "id": "eu-market-rap-vs-christmas-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "MARKET CHECK 🇪🇺 — Rap vs Christmas\n\nChristmas week, Spotify daily charts. In France there's no Christmas song in the top 12: L2B's Dedans is still #1 and Mariah Carey shows up at #13. Spain has zero Christmas songs in its top 20, and in Italy Shiva's Acqua Santa and Sfera Ebbasta's Victory Lap hold #1 and #2, ahead of Mariah at #3.\n\nThe UK? 19 of the top 20 are Christmas songs, and the highest rap song, Season 25's Shotta's., sits at #79. Germany's best rap is Sampagne's 365 at #6, Poland's is Otsochodzi & lohleq at #3.\n\n🎧 Track: Dedans – L2B\n\nRap or Christmas songs on repeat tonight? Comment 1 or 2.\n\nData: Spotify daily charts via kworb.net, 21.12.26 (Italy: 20.12.26)\n\n#RADAR808 #MarketCheck #EuroRap #RapFrancais #L2B #SpotifyCharts #Christmas",
@@ -149,7 +151,8 @@
       "title": "Rap vs Christmas: which European charts held the line?"
      }
     }
-   }
+   },
+   "buffer_id": "6b2cd1c92880381f19421086"
   },
   {
    "id": "eu-market-rap-vs-christmas-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2cd1c9cf4001168b627127"
   },
   {
    "id": "eu-market-rap-vs-christmas-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b2cd1caf4651c6202e2d20c"
   }
  ]
 }
