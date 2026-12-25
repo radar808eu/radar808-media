@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "status": "pending",
+  "status": "auto_scheduled",
   "items": [
     {
       "id": "lineup-story",
@@ -9,7 +9,7 @@
       "network": "instagram",
       "time": "10:30",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -28,7 +28,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b2e233520526577bb414464"
     },
     {
       "id": "fr-friday-gazo-freeze-code-noir-ig",
@@ -37,7 +38,7 @@
       "network": "instagram",
       "time": "18:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "text": "RELEASE FRIDAY 🇫🇷 — Gazo & Freeze Corleone\n\nMerry drill-mas. CODE NOIR, the first joint album from Gazo and Freeze Corleone, is out today: 10 tracks, released by MMS Corp × MLGX Prod and distributed by The Orchard France. The date dropped on the night of 26–27 November, together with the first single SELECT, produced by Flem — the same producer behind the duo's 2020 link-up DRILL FR 4. Six years later, they go full length on Christmas Day.\n\n🎧 Track: SELECT – Gazo & Freeze Corleone\n\nDRILL FR 4 or SELECT? Comment 1 or 2.\n\n#RADAR808 #ReleaseFriday #RapFR #DrillFR #Gazo #FreezeCorleone #CodeNoir",
@@ -89,7 +90,8 @@
             "shouldShareToFeed": true
           }
         }
-      }
+      },
+      "buffer_id": "6b2e234c1444d0e1aa34cd87"
     },
     {
       "id": "fr-friday-gazo-freeze-code-noir-tt",
@@ -98,7 +100,7 @@
       "network": "tiktok",
       "time": "18:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc426ece6dfde5ff04a06",
         "text": "RELEASE FRIDAY 🇫🇷 — Gazo & Freeze Corleone\n\nMerry drill-mas. CODE NOIR, the first joint album from Gazo and Freeze Corleone, is out today: 10 tracks, released by MMS Corp × MLGX Prod and distributed by The Orchard France. The date dropped on the night of 26–27 November, together with the first single SELECT, produced by Flem — the same producer behind the duo's 2020 link-up DRILL FR 4. Six years later, they go full length on Christmas Day.\n\n🎧 Track: SELECT – Gazo & Freeze Corleone\n\nDRILL FR 4 or SELECT? Comment 1 or 2.\n\n#RADAR808 #ReleaseFriday #RapFR #DrillFR #Gazo #FreezeCorleone #CodeNoir",
@@ -149,7 +151,8 @@
             "title": "Gazo & Freeze Corleone drop CODE NOIR on Christmas Day"
           }
         }
-      }
+      },
+      "buffer_id": "6b2e234db153ef714d13a274"
     },
     {
       "id": "fr-friday-gazo-freeze-code-noir-story-newpost",
@@ -158,7 +161,7 @@
       "network": "instagram",
       "time": "18:10",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -177,7 +180,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b2e234eb153ef714d13a5dc"
     },
     {
       "id": "fr-friday-gazo-freeze-code-noir-story-vote",
@@ -186,7 +190,7 @@
       "network": "instagram",
       "time": "20:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -205,7 +209,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b2e234e3b7750b7ea772cca"
     }
   ]
 }
