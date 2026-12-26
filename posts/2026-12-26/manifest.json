@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "status": "pending",
+  "status": "auto_scheduled",
   "items": [
     {
       "id": "eu-euro10-wk52-ig",
@@ -9,7 +9,7 @@
       "network": "instagram",
       "time": "13:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "text": "EURO 10 🇪🇺 — Week 52\n\nSeason 25's \"SHOTTA'S.\" is back at #1 with 213 points, and it's all about reach: it's in the Spotify top 100 in Germany (#32), Poland (#36), the UK (#60) and the Netherlands (#63). No other European rap song makes the top 100 in even two of our six countries. Shiva's \"Acqua Santa\" (#1 Italy) and L2B's \"Dedans\" (#1 France) tie at #2 with 100. Last week we asked: Shiva or L2B? Answer: a dead heat. New this week: we count Spotify weekly charts, and the Netherlands and Poland join Italy, France, Germany and the UK.\n\n🎧 Track: SHOTTA'S. – Season 25\n\nTie at #2: Acqua Santa or Dedans? Comment 1 or 2.\n\nData: Spotify weekly charts of Italy, France, Germany, UK, Netherlands and Poland, 11–17 Dec 2026, via kworb.net. European rap only, 101 points minus chart position (top 100).\n\n#RADAR808 #Euro10 #EuropeanRap #UKRap #RapItaliano #RapFrançais #Deutschrap #Season25",
@@ -61,7 +61,8 @@
             "shouldShareToFeed": true
           }
         }
-      }
+      },
+      "buffer_id": "6b2f74c26a8dfd2bf71f8a87"
     },
     {
       "id": "eu-euro10-wk52-tt",
@@ -70,7 +71,7 @@
       "network": "tiktok",
       "time": "13:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc426ece6dfde5ff04a06",
         "text": "EURO 10 🇪🇺 — Week 52\n\nSeason 25's \"SHOTTA'S.\" is back at #1 with 213 points, and it's all about reach: it's in the Spotify top 100 in Germany (#32), Poland (#36), the UK (#60) and the Netherlands (#63). No other European rap song makes the top 100 in even two of our six countries. Shiva's \"Acqua Santa\" (#1 Italy) and L2B's \"Dedans\" (#1 France) tie at #2 with 100. Last week we asked: Shiva or L2B? Answer: a dead heat. New this week: we count Spotify weekly charts, and the Netherlands and Poland join Italy, France, Germany and the UK.\n\n🎧 Track: SHOTTA'S. – Season 25\n\nTie at #2: Acqua Santa or Dedans? Comment 1 or 2.\n\nData: Spotify weekly charts of Italy, France, Germany, UK, Netherlands and Poland, 11–17 Dec 2026, via kworb.net. European rap only, 101 points minus chart position (top 100).\n\n#RADAR808 #Euro10 #EuropeanRap #UKRap #RapItaliano #RapFrançais #Deutschrap #Season25",
@@ -121,7 +122,8 @@
             "title": "Euro 10: SHOTTA'S. back at #1, the only rap hit in four countries"
           }
         }
-      }
+      },
+      "buffer_id": "6b2f74d52b0a87107429a64f"
     },
     {
       "id": "eu-euro10-wk52-story-newpost",
@@ -130,7 +132,7 @@
       "network": "instagram",
       "time": "13:10",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -149,7 +151,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b2f74d52b0a87107429a650"
     },
     {
       "id": "eu-euro10-wk52-story-vote",
@@ -158,7 +161,7 @@
       "network": "instagram",
       "time": "15:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -177,7 +180,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b2f74d620526577bbb0d92e"
     }
   ]
 }
