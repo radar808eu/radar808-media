@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-28",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: The Radar Spain at 18:00 with Cyril Kamer, Market Check UK at 21:00 on the UK Rap Chart"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-cyril-kamer-ig",
+   "post": "es-radar-cyril-kamer",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇪🇸 — Cyril Kamer\n\nChristmas Day in Spain, and the No.1 on Spotify's daily chart wasn't Mariah. It was Megan Foxxx, a drill single by Barcelona's @cyril.kamer, out 18 December: 326,327 streams on 25.12, with All I Want for Christmas Is You at No.2 and Last Christmas at No.3.\n\nIt's his first No.1 on Spotify Spain (his best before: No.10 with Thalía). The track also entered the weekly chart at No.2 (18–24.12) and topped YouTube Spain's trending music videos. Until now, the biggest Spotify hit of the self-styled \"European 50 Cent\" was Cinderella (2022).\n\n🎧 Track: Megan Foxxx – Cyril Kamer\n\nMegan Foxxx or Mariah? Comment 1 or 2. And who's next? Drop a name.\n\nData: Spotify Spain daily 25.12.26 and weekly 18–24.12.26\n\n#RADAR808 #TheRadar #DrillEspañol #SpanishRap #Barcelona #CyrilKamer #MeganFoxxx",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Spain cover: Cyril Kamer, Barcelona drill. Christmas Day in Spain, the number one wasn't Mariah",
+        "userTags": [
+         {
+          "handle": "cyril.kamer",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Cyril Kamer: Barcelona, melodic drill and afrobeat, biggest hit so far Cinderella, album Compañero"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: peaks on Spotify Spain, Cinderella 15, Thalía 10, Megan Foxxx new at 2 weekly and number 1 daily on 25 December"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: Megan Foxxx number 1 on Spotify Spain daily on 25.12.26 with 326,327 streams, ahead of Mariah Carey and Wham!",
+        "userTags": [
+         {
+          "handle": "cyril.kamer",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: first number one on Spotify Spain. Megan Foxxx or Mariah, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-cyril-kamer-tt",
+   "post": "es-radar-cyril-kamer",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇪🇸 — Cyril Kamer\n\nChristmas Day in Spain, and the No.1 on Spotify's daily chart wasn't Mariah. It was Megan Foxxx, a drill single by Barcelona's @cyril_kamer, out 18 December: 326,327 streams on 25.12, with All I Want for Christmas Is You at No.2 and Last Christmas at No.3.\n\nIt's his first No.1 on Spotify Spain (his best before: No.10 with Thalía). The track also entered the weekly chart at No.2 (18–24.12) and topped YouTube Spain's trending music videos. Until now, the biggest Spotify hit of the self-styled \"European 50 Cent\" was Cinderella (2022).\n\n🎧 Track: Megan Foxxx – Cyril Kamer\n\nMegan Foxxx or Mariah? Comment 1 or 2. And who's next? Drop a name.\n\nData: Spotify Spain daily 25.12.26 and weekly 18–24.12.26\n\n#RADAR808 #TheRadar #DrillEspañol #SpanishRap #Barcelona #CyrilKamer #MeganFoxxx",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Spain cover: Cyril Kamer, Barcelona drill. Christmas Day in Spain, the number one wasn't Mariah"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Cyril Kamer: Barcelona, melodic drill and afrobeat, biggest hit so far Cinderella, album Compañero"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: peaks on Spotify Spain, Cinderella 15, Thalía 10, Megan Foxxx new at 2 weekly and number 1 daily on 25 December"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: Megan Foxxx number 1 on Spotify Spain daily on 25.12.26 with 326,327 streams, ahead of Mariah Carey and Wham!"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: first number one on Spotify Spain. Megan Foxxx or Mariah, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Christmas Day No.1 in Spain wasn't Mariah: Cyril Kamer's Megan Foxxx"
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-cyril-kamer-story-newpost",
+   "post": "es-radar-cyril-kamer",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: The Radar Spain cover: Cyril Kamer, Barcelona drill. Christmas Day in Spain, the number one wasn't Mariah"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "es-radar-cyril-kamer-story-vote",
+   "post": "es-radar-cyril-kamer",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/es-radar-cyril-kamer/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: The Radar Spain cover: Cyril Kamer, Barcelona drill. Christmas Day in Spain, the number one wasn't Mariah"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-market-rap-chart-xmas-ig",
+   "post": "uk-market-rap-chart-xmas",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "MARKET CHECK 🇬🇧 — UK Rap Chart, Christmas week\n\nBROKEN HEARTS by Skepta, Central Cee & Jorja Smith is still No.1 on the Official UK Rap Chart (25–31.12), and Nemzzz's GASS ft. Travis Scott climbs to No.2. The real action is underneath: 6 new entries and 3 re-entries in Christmas week.\n\nHighest new: ULTRA ATTACKING by LS (Lil Slipz) at No.16, out 10 December. Also new: TR's Trench Freestyle with Mixtape Madness (17), Headie One & Mavo's Make Money (20), EsDeeKid's Ferragamo (35), fakemink's Celebrity Deathmatch (36) and Marnz Malone's Penthouse Suite (38). Biggest climber: Teeway's 7PM, 38→31.\n\n🎧 Track: ULTRA ATTACKING – LS\n\nFirst chart of 2027: does BROKEN HEARTS hold (1) or does GASS take it (2)? Comment 1 or 2.\n\nData: Official UK Rap Chart, 25–31 December 2026\n\n#RADAR808 #MarketCheck #UKRap #UKDrill #OfficialCharts #LilSlipz #UltraAttacking",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/IG_01.jpg",
+       "metadata": {
+        "altText": "Market Check UK: Official UK Rap Chart 25 to 31 December 2026, 6 new entries and 3 re-entries"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/IG_02.jpg",
+       "metadata": {
+        "altText": "The new ones: LS Ultra Attacking 16, TR Trench Freestyle 17, Headie One and Mavo Make Money 20, EsDeeKid 35, fakemink 36, Marnz Malone 38"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/IG_03.jpg",
+       "metadata": {
+        "altText": "The one to watch: Ultra Attacking by LS, highest new entry at number 16"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/IG_04.jpg",
+       "metadata": {
+        "altText": "Two or more: Skepta with 4 songs in the top 21, EsDeeKid, fakemink and Marnz Malone with two each"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/IG_05.jpg",
+       "metadata": {
+        "altText": "The take: Broken Hearts still number 1, GASS climbs to 2. Comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-market-rap-chart-xmas-tt",
+   "post": "uk-market-rap-chart-xmas",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "MARKET CHECK 🇬🇧 — UK Rap Chart, Christmas week\n\nBROKEN HEARTS by Skepta, Central Cee & Jorja Smith is still No.1 on the Official UK Rap Chart (25–31.12), and Nemzzz's GASS ft. Travis Scott climbs to No.2. The real action is underneath: 6 new entries and 3 re-entries in Christmas week.\n\nHighest new: ULTRA ATTACKING by LS (Lil Slipz) at No.16, out 10 December. Also new: TR's Trench Freestyle with Mixtape Madness (17), Headie One & Mavo's Make Money (20), EsDeeKid's Ferragamo (35), fakemink's Celebrity Deathmatch (36) and Marnz Malone's Penthouse Suite (38). Biggest climber: Teeway's 7PM, 38→31.\n\n🎧 Track: ULTRA ATTACKING – LS\n\nFirst chart of 2027: does BROKEN HEARTS hold (1) or does GASS take it (2)? Comment 1 or 2.\n\nData: Official UK Rap Chart, 25–31 December 2026\n\n#RADAR808 #MarketCheck #UKRap #UKDrill #OfficialCharts #LilSlipz #UltraAttacking",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/TT_01.jpg",
+       "metadata": {
+        "altText": "Market Check UK: Official UK Rap Chart 25 to 31 December 2026, 6 new entries and 3 re-entries"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/TT_02.jpg",
+       "metadata": {
+        "altText": "The new ones: LS Ultra Attacking 16, TR Trench Freestyle 17, Headie One and Mavo Make Money 20, EsDeeKid 35, fakemink 36, Marnz Malone 38"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/TT_03.jpg",
+       "metadata": {
+        "altText": "The one to watch: Ultra Attacking by LS, highest new entry at number 16"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/TT_04.jpg",
+       "metadata": {
+        "altText": "Two or more: Skepta with 4 songs in the top 21, EsDeeKid, fakemink and Marnz Malone with two each"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/TT_05.jpg",
+       "metadata": {
+        "altText": "The take: Broken Hearts still number 1, GASS climbs to 2. Comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "UK Rap Chart, Christmas week: 6 new entries, LS highest at No.16"
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-market-rap-chart-xmas-story-newpost",
+   "post": "uk-market-rap-chart-xmas",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Market Check UK: Official UK Rap Chart 25 to 31 December 2026, 6 new entries and 3 re-entries"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "uk-market-rap-chart-xmas-story-vote",
+   "post": "uk-market-rap-chart-xmas",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-28/uk-market-rap-chart-xmas/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: Market Check UK: Official UK Rap Chart 25 to 31 December 2026, 6 new entries and 3 re-entries"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
