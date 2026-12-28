@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-29",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808: The Radar Germany at 18:00 with LENNSKO, The Radar Italy at 21:00 with Promessa"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lennsko-ig",
+   "post": "de-radar-lennsko",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇩🇪 — LENNSKO\n\nHis first official single came out on 5 April. Within two weeks, panzerknacker.wav was No.1 on the TikTok DE Hot 50 (KW16) and LENNSKO was Hot Artist of the Week.\n\nOn Spotify Germany's weekly chart it ran 62 → 23 → 22, and it spent 18 weeks in the Official German Singles Chart (peak No.38). Now Hiphop.de has nominated him twice for its 2026 Awards: Best Newcomer and Best Song.\n\n🎧 Track: panzerknacker.wav – LENNSKO\n\nWhich one does he take home? Comment 1 (Best Newcomer) or 2 (Best Song). And who's next? Drop a name.\n\nData: Spotify Germany weekly, weeks ending 16.04–07.05.26 (kworb); TikTok DE Hot 50 KW16/26 (MusikWoche); Offizielle Deutsche Charts\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Newcomer #LENNSKO #panzerknacker",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Germany cover: LENNSKO. A TikTok number one debut, now two Hiphop.de Awards nominations"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is LENNSKO: debut single panzerknacker.wav out 5 April 2026, produced by Yung Rox, Jroc, 808.swerve, Blanco Beatz, nominated Best Newcomer and Best Song"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: Spotify Germany weekly positions 62, 23, 22, 25 for weeks ending 16 April to 7 May 2026, peak 22"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: panzerknacker.wav number one on the TikTok DE Hot 50, week 16 2026, 18 weeks in the official German singles chart, peak 38"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: double Hiphop.de Awards nomination. Best Newcomer or Best Song, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lennsko-tt",
+   "post": "de-radar-lennsko",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇩🇪 — LENNSKO\n\nHis first official single came out on 5 April. Within two weeks, panzerknacker.wav was No.1 on the TikTok DE Hot 50 (KW16) and LENNSKO was Hot Artist of the Week.\n\nOn Spotify Germany's weekly chart it ran 62 → 23 → 22, and it spent 18 weeks in the Official German Singles Chart (peak No.38). Now Hiphop.de has nominated him twice for its 2026 Awards: Best Newcomer and Best Song.\n\n🎧 Track: panzerknacker.wav – LENNSKO\n\nWhich one does he take home? Comment 1 (Best Newcomer) or 2 (Best Song). And who's next? Drop a name.\n\nData: Spotify Germany weekly, weeks ending 16.04–07.05.26 (kworb); TikTok DE Hot 50 KW16/26 (MusikWoche); Offizielle Deutsche Charts\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Newcomer #LENNSKO #panzerknacker",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Germany cover: LENNSKO. A TikTok number one debut, now two Hiphop.de Awards nominations"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is LENNSKO: debut single panzerknacker.wav out 5 April 2026, produced by Yung Rox, Jroc, 808.swerve, Blanco Beatz, nominated Best Newcomer and Best Song"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: Spotify Germany weekly positions 62, 23, 22, 25 for weeks ending 16 April to 7 May 2026, peak 22"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: panzerknacker.wav number one on the TikTok DE Hot 50, week 16 2026, 18 weeks in the official German singles chart, peak 38"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: double Hiphop.de Awards nomination. Best Newcomer or Best Song, comment 1 or 2"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "His debut went TikTok No.1. Now: two Hiphop.de Awards nominations"
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lennsko-story-newpost",
+   "post": "de-radar-lennsko",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: The Radar Germany, LENNSKO, TikTok number one debut and two award nominations"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-radar-lennsko-story-vote",
+   "post": "de-radar-lennsko",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/de-radar-lennsko/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: which Hiphop.de Award does LENNSKO win, Best Newcomer or Best Song"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-promessa-ig",
+   "post": "it-radar-promessa",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "THE RADAR 🇮🇹 — Promessa\n\nBorn in 2003 and raised in Bicocca, north Milan, Promessa closes 2026 with a gold album. MORENDO AD OCCHI APERTI (March, 12 tracks, guests including Night Skinny, Ernia, Sayf, Franco126 and 22simba) debuted at No.3 on the FIMI albums chart, the week's highest new entry.\n\nThen the calls came the other way: he's on Night Skinny's SILK ROAD, Mace's SANGHA and 22simba's Miria. Next up is APPARTENGO, out 22 January, with a cover shot in front of a Bicocca building alongside the people who live there.\n\n🎧 Track: LA VITA CHE VIVO – Promessa\n\nWho's next? Drop a name in the comments.\n\nData: FIMI Top Albums, week 14/2026\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Milano #Promessa #Appartengo",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/IG_01.jpg",
+       "metadata": {
+        "altText": "The Radar Italy cover: Promessa, Bicocca, born 2003. A gold album in 2026, a new one on 22 January"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/IG_02.jpg",
+       "metadata": {
+        "altText": "Who is Promessa: from Bicocca in north Milan, albums Danza del grano and Morendo ad occhi aperti, EP Vite sgrammate"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/IG_03.jpg",
+       "metadata": {
+        "altText": "The run: 2024 Danza del grano, March 2026 Morendo ad occhi aperti number 3 on FIMI then gold, 2026 guest spots, 22 January 2027 Appartengo"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/IG_04.jpg",
+       "metadata": {
+        "altText": "The track: number 3 on FIMI Top Albums week 14 2026, 12 tracks and 7 guests"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/IG_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: number 3 debut and gold album, guest on Night Skinny, Mace and 22simba albums, Appartengo out 22 January 2027"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-promessa-tt",
+   "post": "it-radar-promessa",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "THE RADAR 🇮🇹 — Promessa\n\nBorn in 2003 and raised in Bicocca, north Milan, Promessa closes 2026 with a gold album. MORENDO AD OCCHI APERTI (March, 12 tracks, guests including Night Skinny, Ernia, Sayf, Franco126 and 22simba) debuted at No.3 on the FIMI albums chart, the week's highest new entry.\n\nThen the calls came the other way: he's on Night Skinny's SILK ROAD, Mace's SANGHA and 22simba's Miria. Next up is APPARTENGO, out 22 January, with a cover shot in front of a Bicocca building alongside the people who live there.\n\n🎧 Track: LA VITA CHE VIVO – Promessa\n\nWho's next? Drop a name in the comments.\n\nData: FIMI Top Albums, week 14/2026\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Milano #Promessa #Appartengo",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/TT_01.jpg",
+       "metadata": {
+        "altText": "The Radar Italy cover: Promessa, Bicocca, born 2003. A gold album in 2026, a new one on 22 January"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/TT_02.jpg",
+       "metadata": {
+        "altText": "Who is Promessa: from Bicocca in north Milan, albums Danza del grano and Morendo ad occhi aperti, EP Vite sgrammate"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/TT_03.jpg",
+       "metadata": {
+        "altText": "The run: 2024 Danza del grano, March 2026 Morendo ad occhi aperti number 3 on FIMI then gold, 2026 guest spots, 22 January 2027 Appartengo"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/TT_04.jpg",
+       "metadata": {
+        "altText": "The track: number 3 on FIMI Top Albums week 14 2026, 12 tracks and 7 guests"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/TT_05.jpg",
+       "metadata": {
+        "altText": "Why he's on the radar: number 3 debut and gold album, guest on Night Skinny, Mace and 22simba albums, Appartengo out 22 January 2027"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Bicocca's gold-album kid: Promessa's new album lands 22 January"
+     }
+    }
+   }
+  },
+  {
+   "id": "it-radar-promessa-story-newpost",
+   "post": "it-radar-promessa",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-29/it-radar-promessa/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: The Radar Italy, Promessa, gold album and a new one on 22 January"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
