@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "status": "pending",
+ "status": "scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b331780f01cea63a0c7ea36"
   },
   {
    "id": "de-radar-lennsko-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇩🇪 — LENNSKO\n\nHis first official single came out on 5 April. Within two weeks, panzerknacker.wav was No.1 on the TikTok DE Hot 50 (KW16) and LENNSKO was Hot Artist of the Week.\n\nOn Spotify Germany's weekly chart it ran 62 → 23 → 22, and it spent 18 weeks in the Official German Singles Chart (peak No.38). Now Hiphop.de has nominated him twice for its 2026 Awards: Best Newcomer and Best Song.\n\n🎧 Track: panzerknacker.wav – LENNSKO\n\nWhich one does he take home? Comment 1 (Best Newcomer) or 2 (Best Song). And who's next? Drop a name.\n\nData: Spotify Germany weekly, weeks ending 16.04–07.05.26 (kworb); TikTok DE Hot 50 KW16/26 (MusikWoche); Offizielle Deutsche Charts\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Newcomer #LENNSKO #panzerknacker",
@@ -89,7 +90,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b33178113c76ae062101f0d"
   },
   {
    "id": "de-radar-lennsko-tt",
@@ -98,7 +100,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇩🇪 — LENNSKO\n\nHis first official single came out on 5 April. Within two weeks, panzerknacker.wav was No.1 on the TikTok DE Hot 50 (KW16) and LENNSKO was Hot Artist of the Week.\n\nOn Spotify Germany's weekly chart it ran 62 → 23 → 22, and it spent 18 weeks in the Official German Singles Chart (peak No.38). Now Hiphop.de has nominated him twice for its 2026 Awards: Best Newcomer and Best Song.\n\n🎧 Track: panzerknacker.wav – LENNSKO\n\nWhich one does he take home? Comment 1 (Best Newcomer) or 2 (Best Song). And who's next? Drop a name.\n\nData: Spotify Germany weekly, weeks ending 16.04–07.05.26 (kworb); TikTok DE Hot 50 KW16/26 (MusikWoche); Offizielle Deutsche Charts\n\n#RADAR808 #TheRadar #Deutschrap #GermanRap #Newcomer #LENNSKO #panzerknacker",
@@ -149,7 +151,8 @@
       "title": "His debut went TikTok No.1. Now: two Hiphop.de Awards nominations"
      }
     }
-   }
+   },
+   "buffer_id": "6b331783f01cea63a0c7ebe9"
   },
   {
    "id": "de-radar-lennsko-story-newpost",
@@ -158,7 +161,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -177,7 +180,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b331783eb7d1987e4d84b39"
   },
   {
    "id": "de-radar-lennsko-story-vote",
@@ -186,7 +190,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -205,7 +209,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b3317847cf40506c86afc2c"
   },
   {
    "id": "it-radar-promessa-ig",
@@ -214,7 +219,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "THE RADAR 🇮🇹 — Promessa\n\nBorn in 2003 and raised in Bicocca, north Milan, Promessa closes 2026 with a gold album. MORENDO AD OCCHI APERTI (March, 12 tracks, guests including Night Skinny, Ernia, Sayf, Franco126 and 22simba) debuted at No.3 on the FIMI albums chart, the week's highest new entry.\n\nThen the calls came the other way: he's on Night Skinny's SILK ROAD, Mace's SANGHA and 22simba's Miria. Next up is APPARTENGO, out 22 January, with a cover shot in front of a Bicocca building alongside the people who live there.\n\n🎧 Track: LA VITA CHE VIVO – Promessa\n\nWho's next? Drop a name in the comments.\n\nData: FIMI Top Albums, week 14/2026\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Milano #Promessa #Appartengo",
@@ -266,7 +271,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b331784f01cea63a0c7efd4"
   },
   {
    "id": "it-radar-promessa-tt",
@@ -275,7 +281,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "THE RADAR 🇮🇹 — Promessa\n\nBorn in 2003 and raised in Bicocca, north Milan, Promessa closes 2026 with a gold album. MORENDO AD OCCHI APERTI (March, 12 tracks, guests including Night Skinny, Ernia, Sayf, Franco126 and 22simba) debuted at No.3 on the FIMI albums chart, the week's highest new entry.\n\nThen the calls came the other way: he's on Night Skinny's SILK ROAD, Mace's SANGHA and 22simba's Miria. Next up is APPARTENGO, out 22 January, with a cover shot in front of a Bicocca building alongside the people who live there.\n\n🎧 Track: LA VITA CHE VIVO – Promessa\n\nWho's next? Drop a name in the comments.\n\nData: FIMI Top Albums, week 14/2026\n\n#RADAR808 #TheRadar #RapItaliano #ItalianRap #Milano #Promessa #Appartengo",
@@ -326,7 +332,8 @@
       "title": "Bicocca's gold-album kid: Promessa's new album lands 22 January"
      }
     }
-   }
+   },
+   "buffer_id": "6b3317857cf40506c86afc35"
   },
   {
    "id": "it-radar-promessa-story-newpost",
@@ -335,7 +342,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -354,7 +361,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b33178628d8733306d73bf4"
   }
  ]
 }
