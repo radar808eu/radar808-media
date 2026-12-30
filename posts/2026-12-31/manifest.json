@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-31",
+  "status": "pending",
+  "items": [
+    {
+      "id": "lineup-story",
+      "post": "lineup",
+      "kind": "story",
+      "network": "instagram",
+      "time": "10:30",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/lineup/story_lineup.jpg",
+              "metadata": {
+                "altText": "Today on 808: Market Check France at 18:00, SNEP Christmas certifications. Market Check Italy at 21:00, FIMI Christmas week"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-market-snep-certs-xmas-ig",
+      "post": "fr-market-snep-certs-xmas",
+      "kind": "post",
+      "network": "instagram",
+      "time": "18:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "text": "MARKET CHECK 🇫🇷 — SNEP's Christmas certifications\n\nFrance's Christmas batch of certifications (SNEP, dated 25.12) is a rap haul. SCH's JVLIVS III: Ad Finem goes double platinum, PLK's Ténébreux goes platinum, and Le Crime (Casus Belli – Post Bellum) and Naza (Masta Dégât) take gold albums.\n\nOn singles, L2B & Franglish's Dans la chambre / Money hits diamond, while L2B's Dedans, No.1 on Spotify France's weekly chart (2.7M streams, week to 24.12), goes gold. New platinum for Werenoi (Déjà vu), Ninho (Freestyle LVL UP 2), SCH (La nuit) and Menace Santana (Skiboy). And SCH already has his next date: Souviens-toi demain, out 19.03.27, before two Stade de France nights on 23 and 24 April.\n\n🎧 Track: La nuit – SCH\n\nSCH (1) or L2B (2): who owns French rap in 2027? Comment 1 or 2.\n\nData: SNEP certifications, constat 25.12.26 · Spotify France weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #SNEP #SCH #L2B",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/IG_01.jpg",
+              "metadata": {
+                "altText": "Market Check France: SNEP certifications of 25 December 2026. SCH JVLIVS III double platinum, L2B and Franglish diamond, PLK platinum, Le Crime and Naza gold albums"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/IG_02.jpg",
+              "metadata": {
+                "altText": "New platinum singles: Werenoi Déjà vu, Ninho Freestyle LVL UP 2, SCH La nuit, Menace Santana Skiboy"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/IG_03.jpg",
+              "metadata": {
+                "altText": "New gold singles: L2B Dedans, Gazo and Tiakola Outro, Bouss Nowhere, Bello and Dallas Belvedere, Soso Maness featuring Maes Parapluie, SCH Ivresse et Hennessy"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/IG_04.jpg",
+              "metadata": {
+                "altText": "Top 5 rap on Spotify France weekly, week to 24 December 2026: Dedans 2.7 million, Jet Lag 2.4, Bodycount 2.1, Fille à Papa 2.0, Mélo Décalé 2.0"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/IG_05.jpg",
+              "metadata": {
+                "altText": "The take: SCH double platinum and new album 19 March 2027, L2B diamond and gold. SCH or L2B, comment 1 or 2"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-market-snep-certs-xmas-tt",
+      "post": "fr-market-snep-certs-xmas",
+      "kind": "post",
+      "network": "tiktok",
+      "time": "18:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc426ece6dfde5ff04a06",
+        "text": "MARKET CHECK 🇫🇷 — SNEP's Christmas certifications\n\nFrance's Christmas batch of certifications (SNEP, dated 25.12) is a rap haul. SCH's JVLIVS III: Ad Finem goes double platinum, PLK's Ténébreux goes platinum, and Le Crime (Casus Belli – Post Bellum) and Naza (Masta Dégât) take gold albums.\n\nOn singles, L2B & Franglish's Dans la chambre / Money hits diamond, while L2B's Dedans, No.1 on Spotify France's weekly chart (2.7M streams, week to 24.12), goes gold. New platinum for Werenoi (Déjà vu), Ninho (Freestyle LVL UP 2), SCH (La nuit) and Menace Santana (Skiboy). And SCH already has his next date: Souviens-toi demain, out 19.03.27, before two Stade de France nights on 23 and 24 April.\n\n🎧 Track: La nuit – SCH\n\nSCH (1) or L2B (2): who owns French rap in 2027? Comment 1 or 2.\n\nData: SNEP certifications, constat 25.12.26 · Spotify France weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #SNEP #SCH #L2B",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/TT_01.jpg",
+              "metadata": {
+                "altText": "Market Check France: SNEP certifications of 25 December 2026. SCH JVLIVS III double platinum, L2B and Franglish diamond, PLK platinum, Le Crime and Naza gold albums"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/TT_02.jpg",
+              "metadata": {
+                "altText": "New platinum singles: Werenoi Déjà vu, Ninho Freestyle LVL UP 2, SCH La nuit, Menace Santana Skiboy"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/TT_03.jpg",
+              "metadata": {
+                "altText": "New gold singles: L2B Dedans, Gazo and Tiakola Outro, Bouss Nowhere, Bello and Dallas Belvedere, Soso Maness featuring Maes Parapluie, SCH Ivresse et Hennessy"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/TT_04.jpg",
+              "metadata": {
+                "altText": "Top 5 rap on Spotify France weekly, week to 24 December 2026: Dedans 2.7 million, Jet Lag 2.4, Bodycount 2.1, Fille à Papa 2.0, Mélo Décalé 2.0"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/TT_05.jpg",
+              "metadata": {
+                "altText": "The take: SCH double platinum and new album 19 March 2027, L2B diamond and gold. SCH or L2B, comment 1 or 2"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "tiktok": {
+            "title": "France's Christmas certs: SCH double platinum, L2B diamond"
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-market-snep-certs-xmas-story-newpost",
+      "post": "fr-market-snep-certs-xmas",
+      "kind": "story",
+      "network": "instagram",
+      "time": "18:10",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/story_newpost.jpg",
+              "metadata": {
+                "altText": "New post: Market Check France, SNEP Christmas certifications are a rap haul"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "fr-market-snep-certs-xmas-story-vote",
+      "post": "fr-market-snep-certs-xmas",
+      "kind": "story",
+      "network": "instagram",
+      "time": "20:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/fr-market-snep-certs-xmas/story_vote.jpg",
+              "metadata": {
+                "altText": "Vote 1 or 2: who owns French rap in 2027, SCH or L2B"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "it-market-fimi-xmas-ig",
+      "post": "it-market-fimi-xmas",
+      "kind": "post",
+      "network": "instagram",
+      "time": "21:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "text": "MARKET CHECK 🇮🇹 — FIMI, Christmas week\n\nChristmas took the singles. Rap kept the albums. In FIMI's Christmas week chart (18–24.12), Sfera Ebbasta's Purosangue climbs 3→1 and is No.1 in physical formats too. Five rap albums sit in the top 7: Sfera Ebbasta, Geolier (Tutto è possibile – Atto II, 3), Night Skinny (Silk Road, 5), Kid Yugi (6) and 22simba (V per Ventidue, 7).\n\nOn the singles chart, 7 of the top 10 are Christmas songs, with Last Christmas at No.1. Only two rap tracks hold on: Shiva's Acqua Santa (1→7) and Victory Lap by Sfera Ebbasta, Shiva & Geolier (2→9). On Spotify Italy's weekly chart, Sfera Ebbasta is on 4 of the top 5 rap tracks.\n\n🎧 Track: Purosangue – Sfera Ebbasta\n\nAcqua Santa (1) or Victory Lap (2): which one ranks higher in the first FIMI chart of 2027? Comment 1 or 2.\n\nData: FIMI Top of the Music, week 52 (18–24.12.26) · Spotify Italy weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #FIMI #SferaEbbasta #Purosangue",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/IG_01.jpg",
+              "metadata": {
+                "altText": "Market Check Italy: FIMI week 52, 18 to 24 December 2026. Purosangue by Sfera Ebbasta number 1 album, 5 rap albums in the top 7, 7 Christmas songs in the singles top 10"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/IG_02.jpg",
+              "metadata": {
+                "altText": "FIMI albums: Purosangue 1, Geolier 3, Night Skinny Silk Road 5, Kid Yugi 6, 22simba V per Ventidue 7, Marco Mengoni 8"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/IG_03.jpg",
+              "metadata": {
+                "altText": "7 out of 10: Christmas songs in the FIMI singles top 10. Acqua Santa drops to 7, Victory Lap to 9"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/IG_04.jpg",
+              "metadata": {
+                "altText": "Top 5 rap on Spotify Italy weekly, week to 24 December 2026: Acqua Santa 2.5 million, Victory Lap 2.3, 800 cv 1.4, Lontano 1.3, Non guardarmi così 1.3"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/IG_05.jpg",
+              "metadata": {
+                "altText": "The take: Purosangue back at number 1. Acqua Santa or Victory Lap, comment 1 or 2"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "post",
+            "shouldShareToFeed": true
+          }
+        }
+      }
+    },
+    {
+      "id": "it-market-fimi-xmas-tt",
+      "post": "it-market-fimi-xmas",
+      "kind": "post",
+      "network": "tiktok",
+      "time": "21:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc426ece6dfde5ff04a06",
+        "text": "MARKET CHECK 🇮🇹 — FIMI, Christmas week\n\nChristmas took the singles. Rap kept the albums. In FIMI's Christmas week chart (18–24.12), Sfera Ebbasta's Purosangue climbs 3→1 and is No.1 in physical formats too. Five rap albums sit in the top 7: Sfera Ebbasta, Geolier (Tutto è possibile – Atto II, 3), Night Skinny (Silk Road, 5), Kid Yugi (6) and 22simba (V per Ventidue, 7).\n\nOn the singles chart, 7 of the top 10 are Christmas songs, with Last Christmas at No.1. Only two rap tracks hold on: Shiva's Acqua Santa (1→7) and Victory Lap by Sfera Ebbasta, Shiva & Geolier (2→9). On Spotify Italy's weekly chart, Sfera Ebbasta is on 4 of the top 5 rap tracks.\n\n🎧 Track: Purosangue – Sfera Ebbasta\n\nAcqua Santa (1) or Victory Lap (2): which one ranks higher in the first FIMI chart of 2027? Comment 1 or 2.\n\nData: FIMI Top of the Music, week 52 (18–24.12.26) · Spotify Italy weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #FIMI #SferaEbbasta #Purosangue",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/TT_01.jpg",
+              "metadata": {
+                "altText": "Market Check Italy: FIMI week 52, 18 to 24 December 2026. Purosangue by Sfera Ebbasta number 1 album, 5 rap albums in the top 7, 7 Christmas songs in the singles top 10"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/TT_02.jpg",
+              "metadata": {
+                "altText": "FIMI albums: Purosangue 1, Geolier 3, Night Skinny Silk Road 5, Kid Yugi 6, 22simba V per Ventidue 7, Marco Mengoni 8"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/TT_03.jpg",
+              "metadata": {
+                "altText": "7 out of 10: Christmas songs in the FIMI singles top 10. Acqua Santa drops to 7, Victory Lap to 9"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/TT_04.jpg",
+              "metadata": {
+                "altText": "Top 5 rap on Spotify Italy weekly, week to 24 December 2026: Acqua Santa 2.5 million, Victory Lap 2.3, 800 cv 1.4, Lontano 1.3, Non guardarmi così 1.3"
+              }
+            }
+          },
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/TT_05.jpg",
+              "metadata": {
+                "altText": "The take: Purosangue back at number 1. Acqua Santa or Victory Lap, comment 1 or 2"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "tiktok": {
+            "title": "Italy, Christmas week: Christmas took the singles, rap kept the albums"
+          }
+        }
+      }
+    },
+    {
+      "id": "it-market-fimi-xmas-story-newpost",
+      "post": "it-market-fimi-xmas",
+      "kind": "story",
+      "network": "instagram",
+      "time": "21:10",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/story_newpost.jpg",
+              "metadata": {
+                "altText": "New post: Market Check Italy, Christmas took the singles, rap kept the albums"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    },
+    {
+      "id": "it-market-fimi-xmas-story-vote",
+      "post": "it-market-fimi-xmas",
+      "kind": "story",
+      "network": "instagram",
+      "time": "23:00",
+      "flagged": false,
+      "status": "pending",
+      "buffer": {
+        "channelId": "6afbc706ece6dfde5ff0811b",
+        "assets": [
+          {
+            "image": {
+              "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2026-12-31/it-market-fimi-xmas/story_vote.jpg",
+              "metadata": {
+                "altText": "Vote 1 or 2: higher in the first FIMI chart of 2027, Acqua Santa or Victory Lap"
+              }
+            }
+          }
+        ],
+        "metadata": {
+          "instagram": {
+            "type": "story",
+            "shouldShareToFeed": false
+          }
+        }
+      }
+    }
+  ]
+}
