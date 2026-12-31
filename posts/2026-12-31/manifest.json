@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "status": "pending",
+  "status": "auto_scheduled",
   "items": [
     {
       "id": "lineup-story",
@@ -9,7 +9,7 @@
       "network": "instagram",
       "time": "10:30",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -28,7 +28,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b360c50066df54c82f33fc7"
     },
     {
       "id": "fr-market-snep-certs-xmas-ig",
@@ -37,7 +38,7 @@
       "network": "instagram",
       "time": "18:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "text": "MARKET CHECK 🇫🇷 — SNEP's Christmas certifications\n\nFrance's Christmas batch of certifications (SNEP, dated 25.12) is a rap haul. SCH's JVLIVS III: Ad Finem goes double platinum, PLK's Ténébreux goes platinum, and Le Crime (Casus Belli – Post Bellum) and Naza (Masta Dégât) take gold albums.\n\nOn singles, L2B & Franglish's Dans la chambre / Money hits diamond, while L2B's Dedans, No.1 on Spotify France's weekly chart (2.7M streams, week to 24.12), goes gold. New platinum for Werenoi (Déjà vu), Ninho (Freestyle LVL UP 2), SCH (La nuit) and Menace Santana (Skiboy). And SCH already has his next date: Souviens-toi demain, out 19.03.27, before two Stade de France nights on 23 and 24 April.\n\n🎧 Track: La nuit – SCH\n\nSCH (1) or L2B (2): who owns French rap in 2027? Comment 1 or 2.\n\nData: SNEP certifications, constat 25.12.26 · Spotify France weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #SNEP #SCH #L2B",
@@ -89,7 +90,8 @@
             "shouldShareToFeed": true
           }
         }
-      }
+      },
+      "buffer_id": "6b360c506fcef7f14c6b0f89"
     },
     {
       "id": "fr-market-snep-certs-xmas-tt",
@@ -98,7 +100,7 @@
       "network": "tiktok",
       "time": "18:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc426ece6dfde5ff04a06",
         "text": "MARKET CHECK 🇫🇷 — SNEP's Christmas certifications\n\nFrance's Christmas batch of certifications (SNEP, dated 25.12) is a rap haul. SCH's JVLIVS III: Ad Finem goes double platinum, PLK's Ténébreux goes platinum, and Le Crime (Casus Belli – Post Bellum) and Naza (Masta Dégât) take gold albums.\n\nOn singles, L2B & Franglish's Dans la chambre / Money hits diamond, while L2B's Dedans, No.1 on Spotify France's weekly chart (2.7M streams, week to 24.12), goes gold. New platinum for Werenoi (Déjà vu), Ninho (Freestyle LVL UP 2), SCH (La nuit) and Menace Santana (Skiboy). And SCH already has his next date: Souviens-toi demain, out 19.03.27, before two Stade de France nights on 23 and 24 April.\n\n🎧 Track: La nuit – SCH\n\nSCH (1) or L2B (2): who owns French rap in 2027? Comment 1 or 2.\n\nData: SNEP certifications, constat 25.12.26 · Spotify France weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #SNEP #SCH #L2B",
@@ -149,7 +151,8 @@
             "title": "France's Christmas certs: SCH double platinum, L2B diamond"
           }
         }
-      }
+      },
+      "buffer_id": "6b360c51897ea29066f2ec6b"
     },
     {
       "id": "fr-market-snep-certs-xmas-story-newpost",
@@ -158,7 +161,7 @@
       "network": "instagram",
       "time": "18:10",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -177,7 +180,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b360c715871fb99d5be166d"
     },
     {
       "id": "fr-market-snep-certs-xmas-story-vote",
@@ -186,7 +190,7 @@
       "network": "instagram",
       "time": "20:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -205,7 +209,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b360c725871fb99d5be166e"
     },
     {
       "id": "it-market-fimi-xmas-ig",
@@ -214,7 +219,7 @@
       "network": "instagram",
       "time": "21:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "text": "MARKET CHECK 🇮🇹 — FIMI, Christmas week\n\nChristmas took the singles. Rap kept the albums. In FIMI's Christmas week chart (18–24.12), Sfera Ebbasta's Purosangue climbs 3→1 and is No.1 in physical formats too. Five rap albums sit in the top 7: Sfera Ebbasta, Geolier (Tutto è possibile – Atto II, 3), Night Skinny (Silk Road, 5), Kid Yugi (6) and 22simba (V per Ventidue, 7).\n\nOn the singles chart, 7 of the top 10 are Christmas songs, with Last Christmas at No.1. Only two rap tracks hold on: Shiva's Acqua Santa (1→7) and Victory Lap by Sfera Ebbasta, Shiva & Geolier (2→9). On Spotify Italy's weekly chart, Sfera Ebbasta is on 4 of the top 5 rap tracks.\n\n🎧 Track: Purosangue – Sfera Ebbasta\n\nAcqua Santa (1) or Victory Lap (2): which one ranks higher in the first FIMI chart of 2027? Comment 1 or 2.\n\nData: FIMI Top of the Music, week 52 (18–24.12.26) · Spotify Italy weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #FIMI #SferaEbbasta #Purosangue",
@@ -266,7 +271,8 @@
             "shouldShareToFeed": true
           }
         }
-      }
+      },
+      "buffer_id": "6b360c73066df54c82f357df"
     },
     {
       "id": "it-market-fimi-xmas-tt",
@@ -275,7 +281,7 @@
       "network": "tiktok",
       "time": "21:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc426ece6dfde5ff04a06",
         "text": "MARKET CHECK 🇮🇹 — FIMI, Christmas week\n\nChristmas took the singles. Rap kept the albums. In FIMI's Christmas week chart (18–24.12), Sfera Ebbasta's Purosangue climbs 3→1 and is No.1 in physical formats too. Five rap albums sit in the top 7: Sfera Ebbasta, Geolier (Tutto è possibile – Atto II, 3), Night Skinny (Silk Road, 5), Kid Yugi (6) and 22simba (V per Ventidue, 7).\n\nOn the singles chart, 7 of the top 10 are Christmas songs, with Last Christmas at No.1. Only two rap tracks hold on: Shiva's Acqua Santa (1→7) and Victory Lap by Sfera Ebbasta, Shiva & Geolier (2→9). On Spotify Italy's weekly chart, Sfera Ebbasta is on 4 of the top 5 rap tracks.\n\n🎧 Track: Purosangue – Sfera Ebbasta\n\nAcqua Santa (1) or Victory Lap (2): which one ranks higher in the first FIMI chart of 2027? Comment 1 or 2.\n\nData: FIMI Top of the Music, week 52 (18–24.12.26) · Spotify Italy weekly, week to 24.12.26 (via Soundcharts)\n\n#RADAR808 #MarketCheck #RapItaliano #ItalianRap #FIMI #SferaEbbasta #Purosangue",
@@ -326,7 +332,8 @@
             "title": "Italy, Christmas week: Christmas took the singles, rap kept the albums"
           }
         }
-      }
+      },
+      "buffer_id": "6b360c742d966fc1e310fe17"
     },
     {
       "id": "it-market-fimi-xmas-story-newpost",
@@ -335,7 +342,7 @@
       "network": "instagram",
       "time": "21:10",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -354,7 +361,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b360c751ce30ac4b75b0084"
     },
     {
       "id": "it-market-fimi-xmas-story-vote",
@@ -363,7 +371,7 @@
       "network": "instagram",
       "time": "23:00",
       "flagged": false,
-      "status": "pending",
+      "status": "scheduled",
       "buffer": {
         "channelId": "6afbc706ece6dfde5ff0811b",
         "assets": [
@@ -382,7 +390,8 @@
             "shouldShareToFeed": false
           }
         }
-      }
+      },
+      "buffer_id": "6b360c751ce30ac4b75b008d"
     }
   ]
 }
