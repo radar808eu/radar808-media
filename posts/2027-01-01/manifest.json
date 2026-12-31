@@ -1,0 +1,418 @@
+{
+ "date": "2027-01-01",
+ "status": "pending",
+ "items": [
+  {
+   "id": "lineup-story",
+   "post": "lineup",
+   "kind": "story",
+   "network": "instagram",
+   "time": "10:30",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/lineup/story_lineup.jpg",
+       "metadata": {
+        "altText": "Today on 808, Friday 1 January: 18:00 Market Check France, France's albums of 2026; 21:00 Release Friday Germany, Samy Deluxe D&D"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-albums-2026-ig",
+   "post": "fr-market-albums-2026",
+   "kind": "post",
+   "network": "instagram",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "MARKET CHECK 🇫🇷 — France's albums of 2026\n\nPLK's Grand Garçon is the best-selling album of the year in France: 325,000 sales-equivalents in the SNEP year-end ranking. Gims (253K) and Werenoi (224K) complete the podium, with Bouss at No.4 ahead of Ninho.\n\nLa Rvfleuze's Numéro d'écrou lands at No.9, and Bad Bunny and BTS are the only foreign albums in the top 10.\n\n🎧 Track: Pocahontas – PLK\n\nBiggest flex of 2026? Comment 1 for Bouss at No.4, 2 for La Rvfleuze in the top 10.\n\nData: SNEP year-end album ranking 2026, sales-equivalents, data to 24.12.26 (via Skyrock, Generations)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #PLK #Bouss #LaRvfleuze",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/IG_01.jpg",
+       "metadata": {
+        "altText": "Market Check France: 2026 in albums. PLK Grand Garçon is album of the year with 325,000 sales-equivalents; Gims 253K, Werenoi 224K"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/IG_02.jpg",
+       "metadata": {
+        "altText": "SNEP year-end top 10, positions 1 to 5: PLK, Gims, Werenoi, Bouss, Ninho"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/IG_03.jpg",
+       "metadata": {
+        "altText": "SNEP year-end top 10, positions 6 to 10: Bad Bunny, Theodora, BTS, La Rvfleuze, Aya Nakamura"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/IG_04.jpg",
+       "metadata": {
+        "altText": "Bar chart: sales-equivalents 2026 to 24 December. Grand Garçon 325K, Le Nord se souvient 253K, Pyramide 2 224K"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/IG_05.jpg",
+       "metadata": {
+        "altText": "The take: Bouss at No.4 with Et si j'échoue, ahead of Ninho, Bad Bunny and BTS"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/IG_06.jpg",
+       "metadata": {
+        "altText": "Recap and question: comment 1 for Bouss at No.4 or 2 for La Rvfleuze in the top 10"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-albums-2026-tt",
+   "post": "fr-market-albums-2026",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "18:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "MARKET CHECK 🇫🇷 — France's albums of 2026\n\nPLK's Grand Garçon is the best-selling album of the year in France: 325,000 sales-equivalents in the SNEP year-end ranking. Gims (253K) and Werenoi (224K) complete the podium, with Bouss at No.4 ahead of Ninho.\n\nLa Rvfleuze's Numéro d'écrou lands at No.9, and Bad Bunny and BTS are the only foreign albums in the top 10.\n\n🎧 Track: Pocahontas – PLK\n\nBiggest flex of 2026? Comment 1 for Bouss at No.4, 2 for La Rvfleuze in the top 10.\n\nData: SNEP year-end album ranking 2026, sales-equivalents, data to 24.12.26 (via Skyrock, Generations)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #PLK #Bouss #LaRvfleuze",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/TT_01.jpg",
+       "metadata": {
+        "altText": "Market Check France: 2026 in albums. PLK Grand Garçon is album of the year with 325,000 sales-equivalents; Gims 253K, Werenoi 224K"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/TT_02.jpg",
+       "metadata": {
+        "altText": "SNEP year-end top 10, positions 1 to 5: PLK, Gims, Werenoi, Bouss, Ninho"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/TT_03.jpg",
+       "metadata": {
+        "altText": "SNEP year-end top 10, positions 6 to 10: Bad Bunny, Theodora, BTS, La Rvfleuze, Aya Nakamura"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/TT_04.jpg",
+       "metadata": {
+        "altText": "Bar chart: sales-equivalents 2026 to 24 December. Grand Garçon 325K, Le Nord se souvient 253K, Pyramide 2 224K"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/TT_05.jpg",
+       "metadata": {
+        "altText": "The take: Bouss at No.4 with Et si j'échoue, ahead of Ninho, Bad Bunny and BTS"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/TT_06.jpg",
+       "metadata": {
+        "altText": "Recap and question: comment 1 for Bouss at No.4 or 2 for La Rvfleuze in the top 10"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "France's albums of 2026: PLK No.1 with 325K, rap rules the podium"
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-albums-2026-story-newpost",
+   "post": "fr-market-albums-2026",
+   "kind": "story",
+   "network": "instagram",
+   "time": "18:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: France's albums of 2026, swipe the feed"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "fr-market-albums-2026-story-vote",
+   "post": "fr-market-albums-2026",
+   "kind": "story",
+   "network": "instagram",
+   "time": "20:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/fr-market-albums-2026/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: biggest flex of 2026, Bouss at No.4 or La Rvfleuze in the top 10"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-friday-samy-deluxe-dd-ig",
+   "post": "de-friday-samy-deluxe-dd",
+   "kind": "post",
+   "network": "instagram",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "text": "RELEASE FRIDAY 🇩🇪 — Samy Deluxe\n\n@samydeluxe opens 2027 on day one: D&D, his 10th solo album, is out today with 18 tracks and production by DJ Desue. The physical run: a 4LP box, a 2LP pop-up edition, CD and tape.\n\nThe warm-up was Brainstorm, a four-minute video with visuals by Davi.In that Samy calls one of his \"favorite songs ever made\".\n\n🎧 Track: Brainstorm – Samy Deluxe & DJ Desue\n\nClassic Samy, both No.2 albums in Germany: comment 1 for Samy Deluxe (2001), 2 for Verdammtnochma! (2004).\n\n#RADAR808 #ReleaseFriday #Deutschrap #HipHopDE #SamyDeluxe #DJDesue #Hamburg",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/IG_01.jpg",
+       "metadata": {
+        "altText": "Release Friday Germany: Samy Deluxe D&D, album out 01.01.27, 18 tracks, produced by DJ Desue",
+        "userTags": [
+         {
+          "handle": "samydeluxe",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/IG_02.jpg",
+       "metadata": {
+        "altText": "The drop: D&D, 18 tracks, production DJ Desue, 10th solo album, 4LP box, 2LP pop-up, CD and tape"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/IG_03.jpg",
+       "metadata": {
+        "altText": "The lead: Brainstorm by Samy Deluxe and DJ Desue, official video with visuals by Davi.In",
+        "userTags": [
+         {
+          "handle": "samydeluxe",
+          "x": 0.5,
+          "y": 0.5
+         }
+        ]
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/IG_04.jpg",
+       "metadata": {
+        "altText": "Why it matters: Samy Deluxe's debut album came out in 2001 and reached No.2 in Germany"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/IG_05.jpg",
+       "metadata": {
+        "altText": "Recap and question: comment 1 for Samy Deluxe (2001) or 2 for Verdammtnochma! (2004)"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "post",
+      "shouldShareToFeed": true
+     }
+    }
+   }
+  },
+  {
+   "id": "de-friday-samy-deluxe-dd-tt",
+   "post": "de-friday-samy-deluxe-dd",
+   "kind": "post",
+   "network": "tiktok",
+   "time": "21:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc426ece6dfde5ff04a06",
+    "text": "RELEASE FRIDAY 🇩🇪 — Samy Deluxe\n\nSamy Deluxe opens 2027 on day one: D&D, his 10th solo album, is out today with 18 tracks and production by DJ Desue. The physical run: a 4LP box, a 2LP pop-up edition, CD and tape.\n\nThe warm-up was Brainstorm, a four-minute video with visuals by Davi.In that Samy calls one of his \"favorite songs ever made\".\n\n🎧 Track: Brainstorm – Samy Deluxe & DJ Desue\n\nClassic Samy, both No.2 albums in Germany: comment 1 for Samy Deluxe (2001), 2 for Verdammtnochma! (2004).\n\n#RADAR808 #ReleaseFriday #Deutschrap #HipHopDE #SamyDeluxe #DJDesue #Hamburg",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/TT_01.jpg",
+       "metadata": {
+        "altText": "Release Friday Germany: Samy Deluxe D&D, album out 01.01.27, 18 tracks, produced by DJ Desue"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/TT_02.jpg",
+       "metadata": {
+        "altText": "The drop: D&D, 18 tracks, production DJ Desue, 10th solo album, 4LP box, 2LP pop-up, CD and tape"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/TT_03.jpg",
+       "metadata": {
+        "altText": "The lead: Brainstorm by Samy Deluxe and DJ Desue, official video with visuals by Davi.In"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/TT_04.jpg",
+       "metadata": {
+        "altText": "Why it matters: Samy Deluxe's debut album came out in 2001 and reached No.2 in Germany"
+       }
+      }
+     },
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/TT_05.jpg",
+       "metadata": {
+        "altText": "Recap and question: comment 1 for Samy Deluxe (2001) or 2 for Verdammtnochma! (2004)"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "tiktok": {
+      "title": "Samy Deluxe opens 2027: D&D, 18 tracks produced by DJ Desue"
+     }
+    }
+   }
+  },
+  {
+   "id": "de-friday-samy-deluxe-dd-story-newpost",
+   "post": "de-friday-samy-deluxe-dd",
+   "kind": "story",
+   "network": "instagram",
+   "time": "21:10",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/story_newpost.jpg",
+       "metadata": {
+        "altText": "New post: Samy Deluxe opens 2027 with D&D, swipe the feed"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  },
+  {
+   "id": "de-friday-samy-deluxe-dd-story-vote",
+   "post": "de-friday-samy-deluxe-dd",
+   "kind": "story",
+   "network": "instagram",
+   "time": "23:00",
+   "flagged": false,
+   "status": "pending",
+   "buffer": {
+    "channelId": "6afbc706ece6dfde5ff0811b",
+    "assets": [
+     {
+      "image": {
+       "url": "https://raw.githubusercontent.com/radar808eu/radar808-media/main/posts/2027-01-01/de-friday-samy-deluxe-dd/story_vote.jpg",
+       "metadata": {
+        "altText": "Vote 1 or 2: classic Samy Deluxe, Samy Deluxe (2001) or Verdammtnochma! (2004)"
+       }
+      }
+     }
+    ],
+    "metadata": {
+     "instagram": {
+      "type": "story",
+      "shouldShareToFeed": false
+     }
+    }
+   }
+  }
+ ]
+}
