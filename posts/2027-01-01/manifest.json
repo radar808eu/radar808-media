@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "status": "pending",
+ "status": "auto_scheduled",
  "items": [
   {
    "id": "lineup-story",
@@ -9,7 +9,7 @@
    "network": "instagram",
    "time": "10:30",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -28,7 +28,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b375dda392b2fb2d393f65e"
   },
   {
    "id": "fr-market-albums-2026-ig",
@@ -37,7 +38,7 @@
    "network": "instagram",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "MARKET CHECK 🇫🇷 — France's albums of 2026\n\nPLK's Grand Garçon is the best-selling album of the year in France: 325,000 sales-equivalents in the SNEP year-end ranking. Gims (253K) and Werenoi (224K) complete the podium, with Bouss at No.4 ahead of Ninho.\n\nLa Rvfleuze's Numéro d'écrou lands at No.9, and Bad Bunny and BTS are the only foreign albums in the top 10.\n\n🎧 Track: Pocahontas – PLK\n\nBiggest flex of 2026? Comment 1 for Bouss at No.4, 2 for La Rvfleuze in the top 10.\n\nData: SNEP year-end album ranking 2026, sales-equivalents, data to 24.12.26 (via Skyrock, Generations)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #PLK #Bouss #LaRvfleuze",
@@ -97,7 +98,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b375dda57624d7ef79f9ad9"
   },
   {
    "id": "fr-market-albums-2026-tt",
@@ -106,7 +108,7 @@
    "network": "tiktok",
    "time": "18:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "MARKET CHECK 🇫🇷 — France's albums of 2026\n\nPLK's Grand Garçon is the best-selling album of the year in France: 325,000 sales-equivalents in the SNEP year-end ranking. Gims (253K) and Werenoi (224K) complete the podium, with Bouss at No.4 ahead of Ninho.\n\nLa Rvfleuze's Numéro d'écrou lands at No.9, and Bad Bunny and BTS are the only foreign albums in the top 10.\n\n🎧 Track: Pocahontas – PLK\n\nBiggest flex of 2026? Comment 1 for Bouss at No.4, 2 for La Rvfleuze in the top 10.\n\nData: SNEP year-end album ranking 2026, sales-equivalents, data to 24.12.26 (via Skyrock, Generations)\n\n#RADAR808 #MarketCheck #RapFrançais #FrenchRap #PLK #Bouss #LaRvfleuze",
@@ -165,7 +167,8 @@
       "title": "France's albums of 2026: PLK No.1 with 325K, rap rules the podium"
      }
     }
-   }
+   },
+   "buffer_id": "6b375ddb85d68a419c15fba3"
   },
   {
    "id": "fr-market-albums-2026-story-newpost",
@@ -174,7 +177,7 @@
    "network": "instagram",
    "time": "18:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -193,7 +196,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b375ddc85d68a419c15fba4"
   },
   {
    "id": "fr-market-albums-2026-story-vote",
@@ -202,7 +206,7 @@
    "network": "instagram",
    "time": "20:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -221,7 +225,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b375ddc85d68a419c15fba5"
   },
   {
    "id": "de-friday-samy-deluxe-dd-ig",
@@ -230,7 +235,7 @@
    "network": "instagram",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "text": "RELEASE FRIDAY 🇩🇪 — Samy Deluxe\n\n@samydeluxe opens 2027 on day one: D&D, his 10th solo album, is out today with 18 tracks and production by DJ Desue. The physical run: a 4LP box, a 2LP pop-up edition, CD and tape.\n\nThe warm-up was Brainstorm, a four-minute video with visuals by Davi.In that Samy calls one of his \"favorite songs ever made\".\n\n🎧 Track: Brainstorm – Samy Deluxe & DJ Desue\n\nClassic Samy, both No.2 albums in Germany: comment 1 for Samy Deluxe (2001), 2 for Verdammtnochma! (2004).\n\n#RADAR808 #ReleaseFriday #Deutschrap #HipHopDE #SamyDeluxe #DJDesue #Hamburg",
@@ -296,7 +301,8 @@
       "shouldShareToFeed": true
      }
     }
-   }
+   },
+   "buffer_id": "6b375ddc1ce30ac4b7e86979"
   },
   {
    "id": "de-friday-samy-deluxe-dd-tt",
@@ -305,7 +311,7 @@
    "network": "tiktok",
    "time": "21:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc426ece6dfde5ff04a06",
     "text": "RELEASE FRIDAY 🇩🇪 — Samy Deluxe\n\nSamy Deluxe opens 2027 on day one: D&D, his 10th solo album, is out today with 18 tracks and production by DJ Desue. The physical run: a 4LP box, a 2LP pop-up edition, CD and tape.\n\nThe warm-up was Brainstorm, a four-minute video with visuals by Davi.In that Samy calls one of his \"favorite songs ever made\".\n\n🎧 Track: Brainstorm – Samy Deluxe & DJ Desue\n\nClassic Samy, both No.2 albums in Germany: comment 1 for Samy Deluxe (2001), 2 for Verdammtnochma! (2004).\n\n#RADAR808 #ReleaseFriday #Deutschrap #HipHopDE #SamyDeluxe #DJDesue #Hamburg",
@@ -356,7 +362,8 @@
       "title": "Samy Deluxe opens 2027: D&D, 18 tracks produced by DJ Desue"
      }
     }
-   }
+   },
+   "buffer_id": "6b375ddd57624d7ef79f9d8e"
   },
   {
    "id": "de-friday-samy-deluxe-dd-story-newpost",
@@ -365,7 +372,7 @@
    "network": "instagram",
    "time": "21:10",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -384,7 +391,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b375dde5871fb99d54cc3ff"
   },
   {
    "id": "de-friday-samy-deluxe-dd-story-vote",
@@ -393,7 +401,7 @@
    "network": "instagram",
    "time": "23:00",
    "flagged": false,
-   "status": "pending",
+   "status": "scheduled",
    "buffer": {
     "channelId": "6afbc706ece6dfde5ff0811b",
     "assets": [
@@ -412,7 +420,8 @@
       "shouldShareToFeed": false
      }
     }
-   }
+   },
+   "buffer_id": "6b375dde392b2fb2d393fa5e"
   }
  ]
 }
